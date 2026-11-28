@@ -2,6 +2,25 @@
   "history": [
     {
       "company": "Catawiki",
+      "id": "1b37427b3ce8eaa3",
+      "location": "Amsterdam, Netherlands",
+      "posted_at": "2026-11-20T01:07:45-05:00",
+      "published_at": "2026-11-28T18:58:11.966685+00:00",
+      "receipts": {
+        "telegram": "166"
+      },
+      "regions": [
+        "europe"
+      ],
+      "remote": false,
+      "signal": "Visa sponsorship",
+      "source": "ats:greenhouse",
+      "tags": [],
+      "title": "Platform Engineer",
+      "url": "https://job-boards.greenhouse.io/catawiki/jobs/8405079"
+    },
+    {
+      "company": "Catawiki",
       "id": "69b533e0025f2a06",
       "location": "Lisbon, Portugal",
       "posted_at": "2026-11-20T01:14:37-05:00",
@@ -3125,21 +3144,6 @@
   "items": [
     {
       "company": "Catawiki",
-      "id": "1b37427b3ce8eaa3",
-      "location": "Amsterdam, Netherlands",
-      "posted_at": "2026-11-20T01:07:45-05:00",
-      "regions": [
-        "europe"
-      ],
-      "remote": false,
-      "signal": "Visa sponsorship",
-      "source": "ats:greenhouse",
-      "tags": [],
-      "title": "Platform Engineer",
-      "url": "https://job-boards.greenhouse.io/catawiki/jobs/8405079"
-    },
-    {
-      "company": "Catawiki",
       "id": "31c5c427774d01c8",
       "location": "Lisbon, Portugal",
       "posted_at": "2026-11-20T00:32:18-05:00",
@@ -3903,7 +3907,7 @@
       "url": "https://www.samsara.com/company/careers/roles/8417295?gh_jid=8417295"
     }
   ],
-  "last_posted_at": "2026-11-28T11:09:51.658886+00:00",
+  "last_posted_at": "2026-11-28T18:58:11.966685+00:00",
   "posted": {
     "2026-11-14": 2,
     "2026-11-15": 2,
@@ -3919,6 +3923,6 @@
     "2026-11-25": 2,
     "2026-11-26": 2,
     "2026-11-27": 2,
-    "2026-11-28": 1
+    "2026-11-28": 2
   }
 }
