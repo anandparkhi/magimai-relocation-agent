@@ -2,6 +2,27 @@
   "history": [
     {
       "company": "Monzo",
+      "id": "3e03d752620b8a07",
+      "location": "UK",
+      "posted_at": "2026-11-21T03:15:28+00:00",
+      "published_at": "2026-11-29T19:16:16.305084+00:00",
+      "receipts": {
+        "telegram": "168"
+      },
+      "regions": [
+        "europe"
+      ],
+      "remote": true,
+      "signal": "Sponsor visa",
+      "source": "jobicy",
+      "tags": [
+        "Software Engineering"
+      ],
+      "title": "Engineering Manager",
+      "url": "https://jobicy.com/jobs/156122-engineering-manager-10"
+    },
+    {
+      "company": "Monzo",
       "id": "92736e65f4b5354a",
       "location": "UK",
       "posted_at": "2026-11-21T03:15:35+00:00",
@@ -3164,23 +3185,6 @@
   ],
   "items": [
     {
-      "company": "Monzo",
-      "id": "3e03d752620b8a07",
-      "location": "UK",
-      "posted_at": "2026-11-21T03:15:28+00:00",
-      "regions": [
-        "europe"
-      ],
-      "remote": true,
-      "signal": "Sponsor visa",
-      "source": "jobicy",
-      "tags": [
-        "Software Engineering"
-      ],
-      "title": "Engineering Manager",
-      "url": "https://jobicy.com/jobs/156122-engineering-manager-10"
-    },
-    {
       "company": "Pinterest",
       "id": "0503225d7155f6be",
       "location": "San Francisco, CA, US; Remote, US",
@@ -3704,7 +3708,7 @@
       "url": "https://www.samsara.com/company/careers/roles/8417295?gh_jid=8417295"
     }
   ],
-  "last_posted_at": "2026-11-29T11:15:08.787905+00:00",
+  "last_posted_at": "2026-11-29T19:16:16.305084+00:00",
   "posted": {
     "2026-11-15": 2,
     "2026-11-16": 2,
@@ -3720,6 +3724,6 @@
     "2026-11-26": 2,
     "2026-11-27": 2,
     "2026-11-28": 2,
-    "2026-11-29": 1
+    "2026-11-29": 2
   }
 }
