@@ -278,6 +278,17 @@
       "verified_by": []
     },
     {
+      "ats": "ashby",
+      "ats_token": "focus",
+      "careers_url": null,
+      "name": "Focus Consulting LLC",
+      "regions": [
+        "remote_us"
+      ],
+      "source": "observed",
+      "verified_by": []
+    },
+    {
       "ats": null,
       "ats_token": null,
       "careers_url": null,
@@ -312,6 +323,17 @@
     },
     {
       "ats": "ashby",
+      "ats_token": "neofinancial",
+      "careers_url": null,
+      "name": "Neo Financial",
+      "regions": [
+        "canada"
+      ],
+      "source": "observed",
+      "verified_by": []
+    },
+    {
+      "ats": "ashby",
       "ats_token": "openai",
       "careers_url": null,
       "name": "OpenAI",
@@ -319,6 +341,17 @@
         "europe",
         "remote_us",
         "singapore"
+      ],
+      "source": "observed",
+      "verified_by": []
+    },
+    {
+      "ats": "ashby",
+      "ats_token": "pear-vc",
+      "careers_url": null,
+      "name": "Pear VC",
+      "regions": [
+        "remote_us"
       ],
       "source": "observed",
       "verified_by": []
@@ -460,6 +493,17 @@
     },
     {
       "ats": "greenhouse",
+      "ats_token": "veriff",
+      "careers_url": null,
+      "name": "Veriff",
+      "regions": [
+        "europe"
+      ],
+      "source": "observed",
+      "verified_by": []
+    },
+    {
+      "ats": "greenhouse",
       "ats_token": "yipitdata",
       "careers_url": null,
       "name": "YipitData",
@@ -470,5 +514,5 @@
       "verified_by": []
     }
   ],
-  "refreshed_at": "2026-11-22T07:40:24.676373+00:00"
+  "refreshed_at": "2026-11-29T08:12:20.108329+00:00"
 }
