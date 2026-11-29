@@ -1,6 +1,27 @@
 {
   "history": [
     {
+      "company": "Monzo",
+      "id": "92736e65f4b5354a",
+      "location": "UK",
+      "posted_at": "2026-11-21T03:15:35+00:00",
+      "published_at": "2026-11-29T11:15:08.787905+00:00",
+      "receipts": {
+        "telegram": "167"
+      },
+      "regions": [
+        "europe"
+      ],
+      "remote": true,
+      "signal": "Sponsor visa",
+      "source": "jobicy",
+      "tags": [
+        "Data Science & Analytics"
+      ],
+      "title": "Lead Data Scientist",
+      "url": "https://jobicy.com/jobs/156125-lead-data-scientist-3"
+    },
+    {
       "company": "Catawiki",
       "id": "1b37427b3ce8eaa3",
       "location": "Amsterdam, Netherlands",
@@ -3144,23 +3165,6 @@
   "items": [
     {
       "company": "Monzo",
-      "id": "92736e65f4b5354a",
-      "location": "UK",
-      "posted_at": "2026-11-21T03:15:35+00:00",
-      "regions": [
-        "europe"
-      ],
-      "remote": true,
-      "signal": "Sponsor visa",
-      "source": "jobicy",
-      "tags": [
-        "Data Science & Analytics"
-      ],
-      "title": "Lead Data Scientist",
-      "url": "https://jobicy.com/jobs/156125-lead-data-scientist-3"
-    },
-    {
-      "company": "Monzo",
       "id": "3e03d752620b8a07",
       "location": "UK",
       "posted_at": "2026-11-21T03:15:28+00:00",
@@ -3700,9 +3704,8 @@
       "url": "https://www.samsara.com/company/careers/roles/8417295?gh_jid=8417295"
     }
   ],
-  "last_posted_at": "2026-11-28T18:58:11.966685+00:00",
+  "last_posted_at": "2026-11-29T11:15:08.787905+00:00",
   "posted": {
-    "2026-11-14": 2,
     "2026-11-15": 2,
     "2026-11-16": 2,
     "2026-11-17": 2,
@@ -3716,6 +3719,7 @@
     "2026-11-25": 2,
     "2026-11-26": 2,
     "2026-11-27": 2,
-    "2026-11-28": 2
+    "2026-11-28": 2,
+    "2026-11-29": 1
   }
 }
