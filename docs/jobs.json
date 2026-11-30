@@ -1,144 +1,5 @@
 [
   {
-    "company": "Monzo",
-    "id": "92736e65f4b5354a",
-    "location": "UK",
-    "posted_at": "2026-11-21T03:15:35+00:00",
-    "regions": [
-      "europe"
-    ],
-    "remote": true,
-    "signal": "Sponsor visa",
-    "source": "jobicy",
-    "tags": [
-      "Data Science & Analytics"
-    ],
-    "title": "Lead Data Scientist",
-    "url": "https://jobicy.com/jobs/156125-lead-data-scientist-3"
-  },
-  {
-    "company": "Monzo",
-    "id": "3e03d752620b8a07",
-    "location": "UK",
-    "posted_at": "2026-11-21T03:15:28+00:00",
-    "regions": [
-      "europe"
-    ],
-    "remote": true,
-    "signal": "Sponsor visa",
-    "source": "jobicy",
-    "tags": [
-      "Software Engineering"
-    ],
-    "title": "Engineering Manager",
-    "url": "https://jobicy.com/jobs/156122-engineering-manager-10"
-  },
-  {
-    "company": "Pinterest",
-    "id": "0503225d7155f6be",
-    "location": "San Francisco, CA, US; Remote, US",
-    "posted_at": "2026-11-20T17:34:55-05:00",
-    "regions": [
-      "remote_us"
-    ],
-    "remote": true,
-    "signal": "Relocation assistance",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "Solutions Engineer - Ads Product & Innovation",
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8356222"
-  },
-  {
-    "company": "Pinterest",
-    "id": "083be4ac16e648af",
-    "location": "Toronto, ON, CA",
-    "posted_at": "2026-11-20T11:17:47-05:00",
-    "regions": [
-      "canada"
-    ],
-    "remote": false,
-    "signal": "Relocation assistance",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "Engineering Manager II, Performance Ad Formats",
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8267725"
-  },
-  {
-    "company": "Samsara",
-    "id": "38a44903df9b8c0c",
-    "location": "Remote - Germany",
-    "posted_at": "2026-11-20T09:22:42-05:00",
-    "regions": [
-      "europe"
-    ],
-    "remote": true,
-    "signal": "Relocation assistance",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "Inbound Account Development Representative - DACH",
-    "url": "https://www.samsara.com/company/careers/roles/8392893?gh_jid=8392893"
-  },
-  {
-    "company": "Samsara",
-    "id": "e4f0fa668df005aa",
-    "location": "Remote - France",
-    "posted_at": "2026-11-20T09:22:26-05:00",
-    "regions": [
-      "europe"
-    ],
-    "remote": true,
-    "signal": "Relocation assistance",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "Inbound Account Development Representative - France",
-    "url": "https://www.samsara.com/company/careers/roles/8392915?gh_jid=8392915"
-  },
-  {
-    "company": "Samsara",
-    "id": "2e959669b4f02e34",
-    "location": "London - UK2",
-    "posted_at": "2026-11-20T09:22:02-05:00",
-    "regions": [
-      "europe"
-    ],
-    "remote": false,
-    "signal": "Relocation assistance",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "Inbound Account Development Representative - UK",
-    "url": "https://www.samsara.com/company/careers/roles/8392967?gh_jid=8392967"
-  },
-  {
-    "company": "Samsara",
-    "id": "2d34f0fb66979f61",
-    "location": "Remote - France",
-    "posted_at": "2026-11-20T09:21:11-05:00",
-    "regions": [
-      "europe"
-    ],
-    "remote": true,
-    "signal": "Relocation assistance",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "Outbound Account Development Representative - France",
-    "url": "https://www.samsara.com/company/careers/roles/8392928?gh_jid=8392928"
-  },
-  {
-    "company": "Catawiki",
-    "id": "0fca11839ecd94e2",
-    "location": "Lisbon, Portugal",
-    "posted_at": "2026-11-20T06:28:43-05:00",
-    "regions": [
-      "europe"
-    ],
-    "remote": false,
-    "signal": "Visa sponsorship",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "UX Designer",
-    "url": "https://job-boards.greenhouse.io/catawiki/jobs/8405557"
-  },
-  {
     "company": "Pear VC",
     "id": "ef41aab3dab6f613",
     "location": "USA",
@@ -555,6 +416,80 @@
     "tags": [],
     "title": "Enterprise Core Sales Engineer - France",
     "url": "https://www.samsara.com/company/careers/roles/8417295?gh_jid=8417295"
+  },
+  {
+    "title": "Senior Director, Commercial Operations",
+    "company": "Monzo",
+    "url": "https://job-boards.greenhouse.io/monzo/jobs/8213285",
+    "location": "London",
+    "posted_at": "2026-11-30T06:44:06-05:00",
+    "source": "ats:greenhouse",
+    "remote": false,
+    "tags": [],
+    "regions": [
+      "europe"
+    ],
+    "signal": "Sponsor your visa",
+    "id": "74e4b986a760baa1"
+  },
+  {
+    "title": "Senior Business Development Executive - Quant Sales",
+    "company": "YipitData",
+    "url": "https://jobicy.com/jobs/157756-senior-business-development-executive-quant-sales",
+    "location": "USA",
+    "posted_at": "2026-11-30T03:45:20+00:00",
+    "source": "jobicy",
+    "remote": true,
+    "tags": [
+      "Sales"
+    ],
+    "regions": [
+      "remote_us"
+    ],
+    "signal": "Visa sponsorship",
+    "id": "daf65ea90c8a2e50"
+  },
+  {
+    "company": "Monzo",
+    "id": "3e03d752620b8a07",
+    "location": "UK",
+    "posted_at": "2026-11-21T03:15:28+00:00",
+    "published_at": "2026-11-29T19:16:16.305084+00:00",
+    "receipts": {
+      "telegram": "168"
+    },
+    "regions": [
+      "europe"
+    ],
+    "remote": true,
+    "signal": "Sponsor visa",
+    "source": "jobicy",
+    "tags": [
+      "Software Engineering"
+    ],
+    "title": "Engineering Manager",
+    "url": "https://jobicy.com/jobs/156122-engineering-manager-10"
+  },
+  {
+    "company": "Monzo",
+    "id": "92736e65f4b5354a",
+    "location": "UK",
+    "posted_at": "2026-11-21T03:15:35+00:00",
+    "published_at": "2026-11-29T11:15:08.787905+00:00",
+    "receipts": {
+      "telegram": "167"
+    },
+    "regions": [
+      "europe"
+    ],
+    "remote": true,
+    "signal": "Sponsor visa",
+    "source": "jobicy",
+    "tags": [
+      "Data Science & Analytics"
+    ],
+    "title": "Lead Data Scientist",
+    "url": "https://jobicy.com/jobs/156125-lead-data-scientist-3"
   },
   {
     "company": "Catawiki",
@@ -1498,48 +1433,5 @@
     "tags": [],
     "title": "Staff Machine Learning Engineer",
     "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8240355"
-  },
-  {
-    "company": "YipitData",
-    "id": "f1e8cc657d6bb4c4",
-    "location": "USA",
-    "posted_at": "2026-10-26T04:06:58+00:00",
-    "published_at": "2026-11-03T17:54:42.718637+00:00",
-    "receipts": {
-      "telegram": "117"
-    },
-    "regions": [
-      "remote_us"
-    ],
-    "remote": true,
-    "signal": "Visa sponsorship",
-    "source": "jobicy",
-    "tags": [
-      "Software Engineering"
-    ],
-    "title": "Senior Data Engineering Manager",
-    "url": "https://jobicy.com/jobs/149665-senior-data-engineering-manager"
-  },
-  {
-    "company": "OpenAI",
-    "id": "df0488ff4843a66b",
-    "location": "Munich, Germany",
-    "posted_at": "2026-10-26T06:03:15.904000+00:00",
-    "published_at": "2026-11-03T10:18:55.044627+00:00",
-    "receipts": {
-      "telegram": "116"
-    },
-    "regions": [
-      "europe"
-    ],
-    "remote": true,
-    "signal": "Relocation assistance",
-    "source": "ats:ashby",
-    "tags": [
-      "OpenAI for Gov",
-      "OpenAI for Gov"
-    ],
-    "title": "Applied AI Architect, OpenAI for Government",
-    "url": "https://jobs.ashbyhq.com/openai/c8eda1e9-10f9-4fc8-b88a-042ea6751d5b"
   }
 ]
