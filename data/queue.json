@@ -1,6 +1,27 @@
 {
   "history": [
     {
+      "company": "YipitData",
+      "id": "8e379e3836a7037a",
+      "location": "USA",
+      "posted_at": "2026-11-23T03:40:36+00:00",
+      "published_at": "2026-12-01T20:10:25.170497+00:00",
+      "receipts": {
+        "telegram": "170"
+      },
+      "regions": [
+        "remote_us"
+      ],
+      "remote": true,
+      "signal": "Visa sponsorship",
+      "source": "jobicy",
+      "tags": [
+        "Data Science & Analytics"
+      ],
+      "title": "Insights Associate - Retail",
+      "url": "https://jobicy.com/jobs/156625-insights-associate-retail"
+    },
+    {
       "company": "Pear VC",
       "id": "ef41aab3dab6f613",
       "location": "USA",
@@ -3206,23 +3227,6 @@
   ],
   "items": [
     {
-      "company": "YipitData",
-      "id": "8e379e3836a7037a",
-      "location": "USA",
-      "posted_at": "2026-11-23T03:40:36+00:00",
-      "regions": [
-        "remote_us"
-      ],
-      "remote": true,
-      "signal": "Visa sponsorship",
-      "source": "jobicy",
-      "tags": [
-        "Data Science & Analytics"
-      ],
-      "title": "Insights Associate - Retail",
-      "url": "https://jobicy.com/jobs/156625-insights-associate-retail"
-    },
-    {
       "company": "Veriff",
       "id": "73766092fac99c8c",
       "location": "Spain",
@@ -3769,9 +3773,8 @@
       "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8219728"
     }
   ],
-  "last_posted_at": "2026-11-30T12:40:59.991417+00:00",
+  "last_posted_at": "2026-12-01T20:10:25.170497+00:00",
   "posted": {
-    "2026-11-16": 2,
     "2026-11-17": 2,
     "2026-11-18": 2,
     "2026-11-19": 2,
@@ -3785,6 +3788,7 @@
     "2026-11-27": 2,
     "2026-11-28": 2,
     "2026-11-29": 2,
-    "2026-11-30": 1
+    "2026-11-30": 1,
+    "2026-12-01": 1
   }
 }
