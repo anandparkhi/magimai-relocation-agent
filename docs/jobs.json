@@ -1,22 +1,5 @@
 [
   {
-    "company": "Pear VC",
-    "id": "ef41aab3dab6f613",
-    "location": "USA",
-    "posted_at": "2026-11-22T04:27:10+00:00",
-    "regions": [
-      "remote_us"
-    ],
-    "remote": true,
-    "signal": "LLM: Relocation compensation offered; remote US role",
-    "source": "jobicy",
-    "tags": [
-      "Software Engineering"
-    ],
-    "title": "Founding Software Engineer - Vimes",
-    "url": "https://jobicy.com/jobs/163768-founding-software-engineer-vimes"
-  },
-  {
     "company": "YipitData",
     "id": "8e379e3836a7037a",
     "location": "USA",
@@ -418,36 +401,187 @@
     "url": "https://www.samsara.com/company/careers/roles/8417295?gh_jid=8417295"
   },
   {
-    "title": "Senior Director, Commercial Operations",
     "company": "Monzo",
-    "url": "https://job-boards.greenhouse.io/monzo/jobs/8213285",
+    "id": "74e4b986a760baa1",
     "location": "London",
     "posted_at": "2026-11-30T06:44:06-05:00",
+    "regions": [
+      "europe"
+    ],
+    "remote": false,
+    "signal": "Sponsor your visa",
+    "source": "ats:greenhouse",
+    "tags": [],
+    "title": "Senior Director, Commercial Operations",
+    "url": "https://job-boards.greenhouse.io/monzo/jobs/8213285"
+  },
+  {
+    "company": "YipitData",
+    "id": "daf65ea90c8a2e50",
+    "location": "USA",
+    "posted_at": "2026-11-30T03:45:20+00:00",
+    "regions": [
+      "remote_us"
+    ],
+    "remote": true,
+    "signal": "Visa sponsorship",
+    "source": "jobicy",
+    "tags": [
+      "Sales"
+    ],
+    "title": "Senior Business Development Executive - Quant Sales",
+    "url": "https://jobicy.com/jobs/157756-senior-business-development-executive-quant-sales"
+  },
+  {
+    "title": "Applied AI Architect, Cyber",
+    "company": "OpenAI",
+    "url": "https://jobs.ashbyhq.com/openai/7ad26793-3f0d-4336-91e8-1aaf800cfdae",
+    "location": "Dublin, Ireland",
+    "posted_at": "2026-12-01T19:14:12.473000+00:00",
+    "source": "ats:ashby",
+    "remote": true,
+    "tags": [
+      "Go To Market",
+      "Technical Success"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "signal": "Relocation support",
+    "id": "63bf2bebbbeea6fe"
+  },
+  {
+    "title": "Account Director, Mid Market",
+    "company": "OpenAI",
+    "url": "https://jobs.ashbyhq.com/openai/1ca0d397-e17c-4cf5-83f0-89b51b942892",
+    "location": "Munich, Germany",
+    "posted_at": "2026-12-01T16:57:01.392000+00:00",
+    "source": "ats:ashby",
+    "remote": true,
+    "tags": [
+      "Go To Market",
+      "Go To Market"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "signal": "Relocation assistance",
+    "id": "31e6f52eb1a16dab"
+  },
+  {
+    "title": "Compliance and Prevention Associate (Complaints Management) (Fluent German)",
+    "company": "N26",
+    "url": "https://n26.com/en-eu/careers/positions/8433551?gh_jid=8433551",
+    "location": "Madrid",
+    "posted_at": "2026-12-01T10:12:18-05:00",
     "source": "ats:greenhouse",
     "remote": false,
     "tags": [],
     "regions": [
       "europe"
     ],
-    "signal": "Sponsor your visa",
-    "id": "74e4b986a760baa1"
+    "signal": "Relocation package",
+    "id": "407aba43813e15b2"
   },
   {
-    "title": "Senior Business Development Executive - Quant Sales",
-    "company": "YipitData",
-    "url": "https://jobicy.com/jobs/157756-senior-business-development-executive-quant-sales",
-    "location": "USA",
-    "posted_at": "2026-11-30T03:45:20+00:00",
+    "title": "Outbound Account Development Representative - BeNeLux",
+    "company": "Samsara",
+    "url": "https://jobicy.com/jobs/165302-outbound-account-development-representative-benelux",
+    "location": "France,  Germany,  Netherlands,  UK",
+    "posted_at": "2026-12-01T10:29:03+00:00",
     "source": "jobicy",
     "remote": true,
     "tags": [
-      "Sales"
+      "Business Development"
     ],
+    "regions": [
+      "europe"
+    ],
+    "signal": "Relocation assistance",
+    "id": "670dbdf202c88fcd"
+  },
+  {
+    "title": "Senior Data Scientist",
+    "company": "Monzo",
+    "url": "https://jobicy.com/jobs/165297-senior-data-scientist-10",
+    "location": "UK",
+    "posted_at": "2026-12-01T10:25:08+00:00",
+    "source": "jobicy",
+    "remote": true,
+    "tags": [
+      "Data Science & Analytics"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "signal": "Sponsor visa",
+    "id": "3c3ec8571d22a200"
+  },
+  {
+    "title": "Outbound Account Development Representative - BeNeLux",
+    "company": "Samsara",
+    "url": "https://www.samsara.com/company/careers/roles/8392962?gh_jid=8392962",
+    "location": "Remote - Netherlands",
+    "posted_at": "2026-12-01T05:03:51-05:00",
+    "source": "ats:greenhouse",
+    "remote": true,
+    "tags": [],
+    "regions": [
+      "europe"
+    ],
+    "signal": "Visa sponsorship",
+    "id": "c5955f0de498ec14"
+  },
+  {
+    "title": "Staff Product Manager, Privacy",
+    "company": "Pinterest",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8357828",
+    "location": "San Francisco, CA, US; Seattle, WA, US; Remote, US",
+    "posted_at": "2026-11-30T15:57:46-05:00",
+    "source": "ats:greenhouse",
+    "remote": true,
+    "tags": [],
     "regions": [
       "remote_us"
     ],
-    "signal": "Visa sponsorship",
-    "id": "daf65ea90c8a2e50"
+    "signal": "Relocation assistance",
+    "id": "4f32dff0e3cfed06"
+  },
+  {
+    "title": "Lead Ads Product Marketing Manager, RMNs & CPG",
+    "company": "Pinterest",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8219728",
+    "location": "San Francisco, CA, US; Remote, US",
+    "posted_at": "2026-11-30T12:55:28-05:00",
+    "source": "ats:greenhouse",
+    "remote": true,
+    "tags": [],
+    "regions": [
+      "remote_us"
+    ],
+    "signal": "Relocation assistance",
+    "id": "b8fcd43e0340bb77"
+  },
+  {
+    "company": "Pear VC",
+    "id": "ef41aab3dab6f613",
+    "location": "USA",
+    "posted_at": "2026-11-22T04:27:10+00:00",
+    "published_at": "2026-11-30T12:40:59.991417+00:00",
+    "receipts": {
+      "telegram": "169"
+    },
+    "regions": [
+      "remote_us"
+    ],
+    "remote": true,
+    "signal": "LLM: Relocation compensation offered; remote US role",
+    "source": "jobicy",
+    "tags": [
+      "Software Engineering"
+    ],
+    "title": "Founding Software Engineer - Vimes",
+    "url": "https://jobicy.com/jobs/163768-founding-software-engineer-vimes"
   },
   {
     "company": "Monzo",
@@ -1414,24 +1548,5 @@
     "tags": [],
     "title": "Sr. Data Scientist, Performance Marketing",
     "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8280111"
-  },
-  {
-    "company": "Pinterest",
-    "id": "e76681072a2c3dce",
-    "location": "San Francisco, CA, US; Remote, US",
-    "posted_at": "2026-10-26T15:44:30-04:00",
-    "published_at": "2026-11-04T17:59:28.489848+00:00",
-    "receipts": {
-      "telegram": "119"
-    },
-    "regions": [
-      "remote_us"
-    ],
-    "remote": true,
-    "signal": "Relocation assistance",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "Staff Machine Learning Engineer",
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8240355"
   }
 ]
