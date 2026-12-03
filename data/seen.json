@@ -20,6 +20,12 @@
       ],
       "seen_at": "2026-11-13T09:46:49.093337+00:00"
     },
+    "001ea6f18753c637": {
+      "accepted": false,
+      "company": "Cloudflare",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
+    },
     "002b73bc8fa9a6c7": {
       "accepted": false,
       "company": "LaunchDarkly",
@@ -110,12 +116,6 @@
       "regions": [],
       "seen_at": "2026-11-07T08:58:25.846582+00:00"
     },
-    "01469dbf3baa7275": {
-      "accepted": false,
-      "company": "Cloudbeds",
-      "regions": [],
-      "seen_at": "2026-10-18T07:19:16.775297+00:00"
-    },
     "0168a3a3b887df9a": {
       "accepted": false,
       "company": "Smartling",
@@ -169,6 +169,12 @@
       "company": "OpenAI",
       "regions": [],
       "seen_at": "2026-11-13T09:46:49.093337+00:00"
+    },
+    "01faad8a5b0b2850": {
+      "accepted": false,
+      "company": "Veeam Software",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
     },
     "02196da2f8b44efd": {
       "accepted": false,
@@ -284,6 +290,18 @@
       "regions": [],
       "seen_at": "2026-11-21T09:58:54.737991+00:00"
     },
+    "0306c9374dd43b47": {
+      "accepted": false,
+      "company": "Dropbox",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
+    },
+    "0321f1b223e1b4d3": {
+      "accepted": false,
+      "company": "Vonage",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
+    },
     "0323a8cf8b4a9eff": {
       "accepted": false,
       "company": "Datadog",
@@ -380,6 +398,12 @@
       "regions": [],
       "seen_at": "2026-11-04T09:32:14.848394+00:00"
     },
+    "044d50f846a43f67": {
+      "accepted": false,
+      "company": "CodePath",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
+    },
     "04530dfd75499f7b": {
       "accepted": false,
       "company": "Duolingo",
@@ -467,14 +491,6 @@
       "company": "Affirm",
       "regions": [],
       "seen_at": "2026-11-07T08:58:25.846582+00:00"
-    },
-    "050b790ae2d2d196": {
-      "accepted": true,
-      "company": "Monzo",
-      "regions": [
-        "europe"
-      ],
-      "seen_at": "2026-10-18T07:19:16.775297+00:00"
     },
     "052ab6fec5c364dd": {
       "accepted": false,
@@ -844,6 +860,12 @@
       "regions": [],
       "seen_at": "2026-11-21T09:58:54.737991+00:00"
     },
+    "0933f824b66b65f7": {
+      "accepted": false,
+      "company": "Lightspeed Commerce",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
+    },
     "0953a300a5d4b912": {
       "accepted": false,
       "company": "OpenAI",
@@ -978,17 +1000,17 @@
       "regions": [],
       "seen_at": "2026-11-30T11:56:54.085938+00:00"
     },
-    "0a8e901c1afcd0da": {
-      "accepted": false,
-      "company": "Zapier",
-      "regions": [],
-      "seen_at": "2026-10-18T07:19:16.775297+00:00"
-    },
     "0a9fb076921fafd4": {
       "accepted": false,
       "company": "Cloudbeds",
       "regions": [],
       "seen_at": "2026-11-22T09:58:20.573910+00:00"
+    },
+    "0aba47b1b5c4db0e": {
+      "accepted": false,
+      "company": "Sayari",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
     },
     "0afbc0ef31788c96": {
       "accepted": false,
@@ -1073,6 +1095,12 @@
       "company": "Affirm",
       "regions": [],
       "seen_at": "2026-11-18T10:24:25.016819+00:00"
+    },
+    "0bf5a806ec6d66be": {
+      "accepted": false,
+      "company": "CodePath",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
     },
     "0bfdda095a6a3219": {
       "accepted": false,
@@ -1175,6 +1203,12 @@
       "company": "Launch Potato",
       "regions": [],
       "seen_at": "2026-11-25T11:30:04.660092+00:00"
+    },
+    "0d1df1d119852183": {
+      "accepted": false,
+      "company": "OpenAI",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
     },
     "0d26b580ec7a0326": {
       "accepted": false,
@@ -1288,6 +1322,12 @@
       ],
       "seen_at": "2026-11-18T10:24:25.016819+00:00"
     },
+    "0eaa65e9215aff79": {
+      "accepted": false,
+      "company": "Cloudflare",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
+    },
     "0eb853555b8fc9a1": {
       "accepted": false,
       "company": "Samsara",
@@ -1336,6 +1376,12 @@
       "regions": [],
       "seen_at": "2026-11-14T09:09:14.302090+00:00"
     },
+    "0f69c2e0cd718df1": {
+      "accepted": false,
+      "company": "Veeam Software",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
+    },
     "0f762ceb5b5eb787": {
       "accepted": true,
       "company": "Samsara",
@@ -1343,6 +1389,12 @@
         "canada"
       ],
       "seen_at": "2026-11-07T08:58:25.846582+00:00"
+    },
+    "0f892fb1c0428e80": {
+      "accepted": false,
+      "company": "Cloudflare",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
     },
     "0f8fa3822a189d5e": {
       "accepted": false,
@@ -2080,6 +2132,12 @@
       "regions": [],
       "seen_at": "2026-11-18T10:24:25.016819+00:00"
     },
+    "1661b7fbd4803398": {
+      "accepted": false,
+      "company": "Palmetto Clean Technology",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
+    },
     "166874c17b9c3ba3": {
       "accepted": false,
       "company": "GitLab",
@@ -2134,6 +2192,12 @@
       "regions": [],
       "seen_at": "2026-11-25T11:30:04.660092+00:00"
     },
+    "16f63022cd50342d": {
+      "accepted": false,
+      "company": "Cloudflare",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
+    },
     "1707bb2cd46f0893": {
       "accepted": false,
       "company": "Samsara",
@@ -2151,6 +2215,12 @@
       "company": "Grafana Labs",
       "regions": [],
       "seen_at": "2026-11-22T09:58:20.573910+00:00"
+    },
+    "17201bbca3cfcb5c": {
+      "accepted": false,
+      "company": "Branch",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
     },
     "175330b732fb49e1": {
       "accepted": false,
@@ -2269,6 +2339,12 @@
         "europe"
       ],
       "seen_at": "2026-11-25T11:30:04.660092+00:00"
+    },
+    "18e326be33448041": {
+      "accepted": false,
+      "company": "OpenAI",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
     },
     "18ead481e5181229": {
       "accepted": false,
@@ -2400,12 +2476,6 @@
       "regions": [],
       "seen_at": "2026-11-06T09:33:55.885952+00:00"
     },
-    "1a1bd562d85af08c": {
-      "accepted": false,
-      "company": "Peerspace",
-      "regions": [],
-      "seen_at": "2026-10-18T07:19:16.775297+00:00"
-    },
     "1a23cf1cab496583": {
       "accepted": false,
       "company": "OpenAI",
@@ -2461,6 +2531,12 @@
       "company": "Litmus",
       "regions": [],
       "seen_at": "2026-10-26T07:57:00.908914+00:00"
+    },
+    "1a9e01c70778ce9d": {
+      "accepted": false,
+      "company": "GoFasti",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
     },
     "1ac46f7e5b12812e": {
       "accepted": false,
@@ -2594,6 +2670,12 @@
       "regions": [],
       "seen_at": "2026-11-27T11:03:11.174908+00:00"
     },
+    "1bb12340b6f2cac4": {
+      "accepted": false,
+      "company": "Monzo",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
+    },
     "1bbd34baade3e3b0": {
       "accepted": false,
       "company": "Udacity",
@@ -2611,6 +2693,12 @@
       "company": "Veeam Software",
       "regions": [],
       "seen_at": "2026-11-05T09:40:08.411860+00:00"
+    },
+    "1bf3fc8324b953e7": {
+      "accepted": false,
+      "company": "Branch",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
     },
     "1bfcf345b78507d7": {
       "accepted": false,
@@ -2647,6 +2735,18 @@
       "company": "GitLab",
       "regions": [],
       "seen_at": "2026-11-24T12:43:12.598149+00:00"
+    },
+    "1c20d9d37940ffd4": {
+      "accepted": false,
+      "company": "Datadog",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
+    },
+    "1c35736307800ad0": {
+      "accepted": false,
+      "company": "Datadog",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
     },
     "1c53287f20d1bff8": {
       "accepted": false,
@@ -2703,6 +2803,12 @@
       "company": "Datadog",
       "regions": [],
       "seen_at": "2026-10-31T08:35:18.475632+00:00"
+    },
+    "1cd191e95bf1dce0": {
+      "accepted": false,
+      "company": "Cloudflare",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
     },
     "1cd594896687b3c8": {
       "accepted": false,
@@ -2802,6 +2908,12 @@
       "regions": [],
       "seen_at": "2026-11-14T09:09:14.302090+00:00"
     },
+    "1d89030e70fc1836": {
+      "accepted": false,
+      "company": "Dandy",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
+    },
     "1dbed811bc001810": {
       "accepted": false,
       "company": "Notion",
@@ -2846,6 +2958,12 @@
       "regions": [],
       "seen_at": "2026-11-08T09:15:26.789582+00:00"
     },
+    "1e4e09e5bafc80bc": {
+      "accepted": false,
+      "company": "Brain Co.",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
+    },
     "1e518c4f6c017b4f": {
       "accepted": false,
       "company": "Samsara",
@@ -2857,12 +2975,6 @@
       "company": "Figma",
       "regions": [],
       "seen_at": "2026-11-04T09:32:14.848394+00:00"
-    },
-    "1e77c7f19a9bc4cd": {
-      "accepted": false,
-      "company": "Laminar Projects",
-      "regions": [],
-      "seen_at": "2026-10-18T07:19:16.775297+00:00"
     },
     "1e7874519cd1b119": {
       "accepted": true,
@@ -3030,6 +3142,12 @@
       "regions": [],
       "seen_at": "2026-10-28T08:45:53.725333+00:00"
     },
+    "20683e63ca7fd468": {
+      "accepted": false,
+      "company": "Masabi",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
+    },
     "206b96a60cf93f89": {
       "accepted": false,
       "company": "YipitData",
@@ -3166,6 +3284,12 @@
       "regions": [],
       "seen_at": "2026-11-19T10:31:49.604012+00:00"
     },
+    "22030e58aa39908c": {
+      "accepted": false,
+      "company": "Cloudflare",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
+    },
     "2210dcc10e3b838c": {
       "accepted": false,
       "company": "Cloudflare",
@@ -3228,6 +3352,12 @@
       "regions": [],
       "seen_at": "2026-11-20T10:13:27.327414+00:00"
     },
+    "227793d2402f64c6": {
+      "accepted": false,
+      "company": "Samsara",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
+    },
     "22915464d721747d": {
       "accepted": false,
       "company": "GitLab",
@@ -3251,6 +3381,12 @@
       "company": "Affirm",
       "regions": [],
       "seen_at": "2026-11-13T09:46:49.093337+00:00"
+    },
+    "22cd11bfeacc166d": {
+      "accepted": false,
+      "company": "Affirm",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
     },
     "22d2ee861024fb0c": {
       "accepted": false,
@@ -3410,14 +3546,6 @@
       "regions": [],
       "seen_at": "2026-11-12T09:58:44.696368+00:00"
     },
-    "24a3dee81ac1d25d": {
-      "accepted": true,
-      "company": "Catawiki",
-      "regions": [
-        "europe"
-      ],
-      "seen_at": "2026-10-18T07:19:16.775297+00:00"
-    },
     "24a6f866c4ed8eac": {
       "accepted": false,
       "company": "infisical",
@@ -3441,6 +3569,12 @@
       "company": "Jobber",
       "regions": [],
       "seen_at": "2026-11-09T09:58:08.428626+00:00"
+    },
+    "24df34a3bcba717e": {
+      "accepted": false,
+      "company": "Cloudflare",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
     },
     "24dfe2f9e030ddbc": {
       "accepted": false,
@@ -3802,6 +3936,12 @@
       "regions": [],
       "seen_at": "2026-11-21T09:58:54.737991+00:00"
     },
+    "2849ecfef8982ad3": {
+      "accepted": false,
+      "company": "Cloudflare",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
+    },
     "2866bcc4eaabe6be": {
       "accepted": false,
       "company": "Apollo.io",
@@ -3982,6 +4122,12 @@
       "regions": [],
       "seen_at": "2026-11-12T09:58:44.696368+00:00"
     },
+    "2a6f8d276f55e32f": {
+      "accepted": false,
+      "company": "Sonatype",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
+    },
     "2a7b93a76968ac8a": {
       "accepted": false,
       "company": "Socket",
@@ -4065,12 +4211,6 @@
       "company": "OpenAI",
       "regions": [],
       "seen_at": "2026-11-06T09:33:55.885952+00:00"
-    },
-    "2b00853a644c645f": {
-      "accepted": false,
-      "company": "Ramp",
-      "regions": [],
-      "seen_at": "2026-10-18T07:19:16.775297+00:00"
     },
     "2b1d879aa00f60f8": {
       "accepted": false,
@@ -4221,6 +4361,12 @@
       "company": "OpenAI",
       "regions": [],
       "seen_at": "2026-11-14T09:09:14.302090+00:00"
+    },
+    "2cb0fa7f99e4acd7": {
+      "accepted": false,
+      "company": "Affirm",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
     },
     "2cc022bc4375947d": {
       "accepted": false,
@@ -4454,6 +4600,12 @@
       "regions": [],
       "seen_at": "2026-11-11T09:38:42.071531+00:00"
     },
+    "2ee73357a2bfd0a6": {
+      "accepted": false,
+      "company": "GitLab",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
+    },
     "2ef3b9d9592c4e4c": {
       "accepted": false,
       "company": "Veeam Software",
@@ -4519,12 +4671,6 @@
       "company": "Flex",
       "regions": [],
       "seen_at": "2026-11-18T10:24:25.016819+00:00"
-    },
-    "2fcbf2bbc5bb9c7d": {
-      "accepted": false,
-      "company": "Cribl",
-      "regions": [],
-      "seen_at": "2026-10-18T07:19:16.775297+00:00"
     },
     "2fe1b2224b6475f3": {
       "accepted": false,
@@ -4635,6 +4781,12 @@
       "company": "Toptal",
       "regions": [],
       "seen_at": "2026-11-30T11:56:54.085938+00:00"
+    },
+    "30ea510c09287a99": {
+      "accepted": false,
+      "company": "Datadog",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
     },
     "30ee1ea0b5e19b96": {
       "accepted": false,
@@ -5022,6 +5174,12 @@
       "regions": [],
       "seen_at": "2026-11-11T09:38:42.071531+00:00"
     },
+    "351b38bf856c16eb": {
+      "accepted": false,
+      "company": "YipitData",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
+    },
     "3522834378314b91": {
       "accepted": false,
       "company": "OpenAI",
@@ -5153,12 +5311,6 @@
       "company": "Affirm",
       "regions": [],
       "seen_at": "2026-11-13T09:46:49.093337+00:00"
-    },
-    "3634cfcd09b9885b": {
-      "accepted": false,
-      "company": "Phantom",
-      "regions": [],
-      "seen_at": "2026-10-18T07:19:16.775297+00:00"
     },
     "363649e7a6699833": {
       "accepted": false,
@@ -5359,12 +5511,6 @@
       "company": "CourseCareers",
       "regions": [],
       "seen_at": "2026-11-12T09:58:44.696368+00:00"
-    },
-    "387adb1173a288af": {
-      "accepted": false,
-      "company": "PerfectServe",
-      "regions": [],
-      "seen_at": "2026-10-18T07:19:16.775297+00:00"
     },
     "38880195a25f0281": {
       "accepted": false,
@@ -5578,6 +5724,12 @@
       "regions": [],
       "seen_at": "2026-11-30T11:56:54.085938+00:00"
     },
+    "3ab01d5a3cfa8478": {
+      "accepted": false,
+      "company": "Datadog",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
+    },
     "3ae1585cc998d245": {
       "accepted": false,
       "company": "Monzo",
@@ -5708,6 +5860,12 @@
       "regions": [],
       "seen_at": "2026-10-28T08:45:53.725333+00:00"
     },
+    "3c13ae5a3f90fa53": {
+      "accepted": false,
+      "company": "OpenAI",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
+    },
     "3c325fb804b081d5": {
       "accepted": true,
       "company": "Flex",
@@ -5799,6 +5957,12 @@
         "europe"
       ],
       "seen_at": "2026-10-29T08:41:49.302746+00:00"
+    },
+    "3d017e8934238e09": {
+      "accepted": false,
+      "company": "Cyware",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
     },
     "3d1238be4e5d725f": {
       "accepted": false,
@@ -6266,12 +6430,6 @@
       "regions": [],
       "seen_at": "2026-10-29T08:41:49.302746+00:00"
     },
-    "423bbd8d1a601160": {
-      "accepted": false,
-      "company": "Catawiki",
-      "regions": [],
-      "seen_at": "2026-10-18T07:19:16.775297+00:00"
-    },
     "423f781b516c1cca": {
       "accepted": false,
       "company": "Cloudflare",
@@ -6379,12 +6537,6 @@
       "company": "Zuora",
       "regions": [],
       "seen_at": "2026-11-02T09:41:35.148688+00:00"
-    },
-    "4372943c8dd644ad": {
-      "accepted": false,
-      "company": "Montu UK",
-      "regions": [],
-      "seen_at": "2026-10-18T07:19:16.775297+00:00"
     },
     "4379ba4a82f720b1": {
       "accepted": false,
@@ -6531,6 +6683,12 @@
       "company": "Ramp",
       "regions": [],
       "seen_at": "2026-11-01T09:26:14.290757+00:00"
+    },
+    "450586cd0f45e698": {
+      "accepted": false,
+      "company": "Aypa Power",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
     },
     "4518efd75b1ac516": {
       "accepted": false,
@@ -7024,6 +7182,12 @@
       "regions": [],
       "seen_at": "2026-11-23T10:56:58.578520+00:00"
     },
+    "4b0d9c17f9acbf72": {
+      "accepted": false,
+      "company": "Dropbox",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
+    },
     "4b2c513bc4911926": {
       "accepted": true,
       "company": "OpenAI",
@@ -7226,6 +7390,12 @@
       "regions": [],
       "seen_at": "2026-10-30T08:48:18.295768+00:00"
     },
+    "4d0d150d1b530814": {
+      "accepted": false,
+      "company": "Branch",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
+    },
     "4d3fe7e2a61a9519": {
       "accepted": false,
       "company": "Binance",
@@ -7351,6 +7521,18 @@
       "company": "Nash",
       "regions": [],
       "seen_at": "2026-10-31T08:35:18.475632+00:00"
+    },
+    "4ecd54b8d78ccb2e": {
+      "accepted": false,
+      "company": "Focus Consulting LLC",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
+    },
+    "4ed3fffc525ca243": {
+      "accepted": false,
+      "company": "Cloudflare",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
     },
     "4eeb10e3160c0153": {
       "accepted": false,
@@ -7512,6 +7694,12 @@
       "regions": [],
       "seen_at": "2026-10-28T08:45:53.725333+00:00"
     },
+    "50b57d3fe34ba03d": {
+      "accepted": false,
+      "company": "Branch",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
+    },
     "50b5f95aca6cb2ef": {
       "accepted": false,
       "company": "Nebius",
@@ -7584,6 +7772,12 @@
       "regions": [],
       "seen_at": "2026-10-22T07:47:00.952457+00:00"
     },
+    "51a8fc4edb855f96": {
+      "accepted": false,
+      "company": "OpenAI",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
+    },
     "51aecdd71a56d872": {
       "accepted": false,
       "company": "Cloudflare",
@@ -7613,6 +7807,12 @@
       "company": "Samsara",
       "regions": [],
       "seen_at": "2026-11-07T08:58:25.846582+00:00"
+    },
+    "51e072054d0a488a": {
+      "accepted": false,
+      "company": "Aypa Power",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
     },
     "51eb8d46df18fd69": {
       "accepted": false,
@@ -7776,6 +7976,12 @@
       "regions": [],
       "seen_at": "2026-11-11T09:38:42.071531+00:00"
     },
+    "5388b79ad78f5215": {
+      "accepted": false,
+      "company": "OpenAI",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
+    },
     "53949e93c8db0351": {
       "accepted": false,
       "company": "Cloudflare",
@@ -7820,12 +8026,6 @@
       "regions": [],
       "seen_at": "2026-10-23T07:45:33.158919+00:00"
     },
-    "53ef17d529ce8f61": {
-      "accepted": false,
-      "company": "Zapier",
-      "regions": [],
-      "seen_at": "2026-10-18T07:19:16.775297+00:00"
-    },
     "53f3de88771f234f": {
       "accepted": false,
       "company": "Dandy",
@@ -7868,6 +8068,12 @@
       "regions": [],
       "seen_at": "2026-11-02T09:41:35.148688+00:00"
     },
+    "542e78c13919add1": {
+      "accepted": false,
+      "company": "Cloudflare",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
+    },
     "54312223853d3bc4": {
       "accepted": false,
       "company": "Samsara",
@@ -7885,6 +8091,12 @@
       "company": "Figma",
       "regions": [],
       "seen_at": "2026-10-27T08:04:40.607174+00:00"
+    },
+    "54597f899f497a51": {
+      "accepted": false,
+      "company": "OpenAI",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
     },
     "546e9395ea30422b": {
       "accepted": false,
@@ -7966,6 +8178,12 @@
       ],
       "seen_at": "2026-10-31T08:35:18.475632+00:00"
     },
+    "55288f0fafdca5a8": {
+      "accepted": false,
+      "company": "Flex",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
+    },
     "554aa45625e0cc7f": {
       "accepted": false,
       "company": "Halter",
@@ -7997,12 +8215,6 @@
       "company": "Affirm",
       "regions": [],
       "seen_at": "2026-11-18T10:24:25.016819+00:00"
-    },
-    "55ab9e6057ab5c4f": {
-      "accepted": false,
-      "company": "Aescape",
-      "regions": [],
-      "seen_at": "2026-10-18T07:19:16.775297+00:00"
     },
     "55ad74d592eab4bc": {
       "accepted": true,
@@ -8179,12 +8391,6 @@
       "company": "Veeam Software",
       "regions": [],
       "seen_at": "2026-11-01T09:26:14.290757+00:00"
-    },
-    "5772eae9ea2f7969": {
-      "accepted": false,
-      "company": "Phantom",
-      "regions": [],
-      "seen_at": "2026-10-18T07:19:16.775297+00:00"
     },
     "57766932bee913e2": {
       "accepted": false,
@@ -8532,6 +8738,12 @@
       "regions": [],
       "seen_at": "2026-10-29T08:41:49.302746+00:00"
     },
+    "5a51a218deac0999": {
+      "accepted": false,
+      "company": "Duolingo",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
+    },
     "5a5ef832923b5b40": {
       "accepted": false,
       "company": "OpenAI",
@@ -8575,20 +8787,6 @@
         "europe"
       ],
       "seen_at": "2026-11-07T08:58:25.846582+00:00"
-    },
-    "5af2ca4491dd17e8": {
-      "accepted": false,
-      "company": "WorkWhile",
-      "regions": [],
-      "seen_at": "2026-10-18T07:19:16.775297+00:00"
-    },
-    "5b16a47147edc33a": {
-      "accepted": true,
-      "company": "Monzo",
-      "regions": [
-        "europe"
-      ],
-      "seen_at": "2026-10-18T07:19:16.775297+00:00"
     },
     "5b28a71565473ded": {
       "accepted": false,
@@ -8665,12 +8863,6 @@
       "company": "SOCi",
       "regions": [],
       "seen_at": "2026-11-24T12:43:12.598149+00:00"
-    },
-    "5c47e5f8ed5b90c5": {
-      "accepted": false,
-      "company": "Zapier",
-      "regions": [],
-      "seen_at": "2026-10-18T07:19:16.775297+00:00"
     },
     "5c4b6aa33faf088f": {
       "accepted": false,
@@ -8873,6 +9065,12 @@
       "company": "Veeam Software",
       "regions": [],
       "seen_at": "2026-11-19T10:31:49.604012+00:00"
+    },
+    "5ea4c23689fb577a": {
+      "accepted": false,
+      "company": "Pear VC",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
     },
     "5ea986292a72d530": {
       "accepted": false,
@@ -9204,6 +9402,12 @@
       "regions": [],
       "seen_at": "2026-11-15T09:38:54.633959+00:00"
     },
+    "623464486c6d736b": {
+      "accepted": false,
+      "company": "Cloudflare",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
+    },
     "62376fe3d114840c": {
       "accepted": false,
       "company": "Affirm",
@@ -9216,11 +9420,23 @@
       "regions": [],
       "seen_at": "2026-10-21T07:50:57.993894+00:00"
     },
+    "624b2b7aaf1763a3": {
+      "accepted": false,
+      "company": "Notion",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
+    },
     "6257f3f8cd42383f": {
       "accepted": false,
       "company": "Samsara",
       "regions": [],
       "seen_at": "2026-11-07T08:58:25.846582+00:00"
+    },
+    "625dbbd66fcd374a": {
+      "accepted": false,
+      "company": "OpenAI",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
     },
     "627eec4090b352cd": {
       "accepted": false,
@@ -9257,6 +9473,12 @@
       "company": "OpenAI",
       "regions": [],
       "seen_at": "2026-11-17T10:53:18.612045+00:00"
+    },
+    "62c25149038e4e9e": {
+      "accepted": false,
+      "company": "Datadog",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
     },
     "62d601a94dd5f015": {
       "accepted": false,
@@ -9311,6 +9533,12 @@
       "company": "Figma",
       "regions": [],
       "seen_at": "2026-11-24T12:43:12.598149+00:00"
+    },
+    "635737a635a33e32": {
+      "accepted": false,
+      "company": "Cloudflare",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
     },
     "637ef7d502965d3e": {
       "accepted": false,
@@ -9406,6 +9634,12 @@
       "regions": [],
       "seen_at": "2026-10-21T07:50:57.993894+00:00"
     },
+    "6455e42c4676bead": {
+      "accepted": false,
+      "company": "GitLab",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
+    },
     "645df9e496eb6a57": {
       "accepted": false,
       "company": "Carrot",
@@ -9460,12 +9694,6 @@
       "regions": [],
       "seen_at": "2026-10-28T08:45:53.725333+00:00"
     },
-    "655b9a668d87a157": {
-      "accepted": false,
-      "company": "Language Services Associates",
-      "regions": [],
-      "seen_at": "2026-10-18T07:19:16.775297+00:00"
-    },
     "656d662f1f5d250c": {
       "accepted": false,
       "company": "Cloudflare",
@@ -9496,6 +9724,12 @@
       "regions": [],
       "seen_at": "2026-11-06T09:33:55.885952+00:00"
     },
+    "65a61581aef1bcf8": {
+      "accepted": false,
+      "company": "Sonatype",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
+    },
     "65a97627367ae648": {
       "accepted": false,
       "company": "Figma",
@@ -9514,6 +9748,12 @@
       "regions": [],
       "seen_at": "2026-11-29T10:43:11.437453+00:00"
     },
+    "65c804f0658b9258": {
+      "accepted": false,
+      "company": "Sonatype",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
+    },
     "65e0f0b5632a90c4": {
       "accepted": false,
       "company": "OpenAI",
@@ -9525,6 +9765,12 @@
       "company": "Liftoff",
       "regions": [],
       "seen_at": "2026-10-31T08:35:18.475632+00:00"
+    },
+    "66174519a5106058": {
+      "accepted": false,
+      "company": "Keyfactor, Inc.",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
     },
     "6634388708e51f57": {
       "accepted": false,
@@ -9575,12 +9821,6 @@
       "company": "Notion",
       "regions": [],
       "seen_at": "2026-11-06T09:33:55.885952+00:00"
-    },
-    "66d2b538861eefa9": {
-      "accepted": false,
-      "company": "dscout",
-      "regions": [],
-      "seen_at": "2026-10-18T07:19:16.775297+00:00"
     },
     "67037a576936a342": {
       "accepted": true,
@@ -9790,12 +10030,6 @@
       "regions": [],
       "seen_at": "2026-10-27T08:04:40.607174+00:00"
     },
-    "6946c73c39f35f57": {
-      "accepted": false,
-      "company": "SeatGeek",
-      "regions": [],
-      "seen_at": "2026-10-18T07:19:16.775297+00:00"
-    },
     "6949965d90bb90df": {
       "accepted": false,
       "company": "Defense Unicorns",
@@ -9813,12 +10047,6 @@
       "company": "Samsara",
       "regions": [],
       "seen_at": "2026-11-26T11:11:28.829636+00:00"
-    },
-    "694d9a200ce152c5": {
-      "accepted": false,
-      "company": "infisical",
-      "regions": [],
-      "seen_at": "2026-10-18T07:19:16.775297+00:00"
     },
     "695b39f1e662af7e": {
       "accepted": false,
@@ -10378,6 +10606,12 @@
       "regions": [],
       "seen_at": "2026-10-24T07:27:24.464052+00:00"
     },
+    "6ffd3ad0e79c22a2": {
+      "accepted": false,
+      "company": "Affirm",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
+    },
     "70104074473811e7": {
       "accepted": false,
       "company": "Toptal",
@@ -10395,6 +10629,12 @@
       "company": "GitLab",
       "regions": [],
       "seen_at": "2026-11-04T09:32:14.848394+00:00"
+    },
+    "702530d76b4154d7": {
+      "accepted": false,
+      "company": "BigID",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
     },
     "704f0ed8ef93c2bb": {
       "accepted": false,
@@ -10917,14 +11157,6 @@
       ],
       "seen_at": "2026-11-30T11:56:54.085938+00:00"
     },
-    "74f76058300e14c4": {
-      "accepted": true,
-      "company": "Monzo",
-      "regions": [
-        "europe"
-      ],
-      "seen_at": "2026-10-18T07:19:16.775297+00:00"
-    },
     "74fd4b932720587f": {
       "accepted": false,
       "company": "Samsara",
@@ -11034,6 +11266,12 @@
       "company": "OpenAI",
       "regions": [],
       "seen_at": "2026-11-03T09:45:20.665660+00:00"
+    },
+    "760b504beb0afdf9": {
+      "accepted": false,
+      "company": "Cloudflare",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
     },
     "7619f2f1cfb67ae2": {
       "accepted": false,
@@ -11199,12 +11437,6 @@
       "regions": [],
       "seen_at": "2026-11-18T10:24:25.016819+00:00"
     },
-    "7764e4cc92a2b88a": {
-      "accepted": false,
-      "company": "Ramp",
-      "regions": [],
-      "seen_at": "2026-10-18T07:19:16.775297+00:00"
-    },
     "7790d4dba2c57a8c": {
       "accepted": false,
       "company": "Harness",
@@ -11315,12 +11547,6 @@
       "regions": [],
       "seen_at": "2026-10-23T07:45:33.158919+00:00"
     },
-    "78fd4bc5d0eb96f4": {
-      "accepted": false,
-      "company": "Ramp",
-      "regions": [],
-      "seen_at": "2026-10-18T07:19:16.775297+00:00"
-    },
     "79111b6c04a6b8ab": {
       "accepted": false,
       "company": "Duolingo",
@@ -11374,6 +11600,12 @@
       "company": "Veeam Software",
       "regions": [],
       "seen_at": "2026-11-11T09:38:42.071531+00:00"
+    },
+    "79a424d371914a31": {
+      "accepted": false,
+      "company": "Cloudflare",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
     },
     "79b4696b5c4fed6b": {
       "accepted": false,
@@ -11637,17 +11869,17 @@
       "regions": [],
       "seen_at": "2026-11-16T09:57:09.502346+00:00"
     },
+    "7c4b934e16f8651c": {
+      "accepted": false,
+      "company": "OpenAI",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
+    },
     "7c587f10f9587f2e": {
       "accepted": false,
       "company": "Truelogic",
       "regions": [],
       "seen_at": "2026-11-24T12:43:12.598149+00:00"
-    },
-    "7c5b763255656446": {
-      "accepted": false,
-      "company": "Baylor College of Medicine",
-      "regions": [],
-      "seen_at": "2026-10-18T07:19:16.775297+00:00"
     },
     "7c63b23bc5ce6712": {
       "accepted": false,
@@ -11720,6 +11952,12 @@
       "company": "KnowBe4, Inc.",
       "regions": [],
       "seen_at": "2026-11-20T10:13:27.327414+00:00"
+    },
+    "7d6793d1557dc130": {
+      "accepted": false,
+      "company": "GitLab",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
     },
     "7d68700d64886b81": {
       "accepted": false,
@@ -12171,6 +12409,12 @@
       "regions": [],
       "seen_at": "2026-12-01T19:37:32.317219+00:00"
     },
+    "829cf1ce4011247f": {
+      "accepted": false,
+      "company": "Cloudflare",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
+    },
     "829d70f2032d5180": {
       "accepted": false,
       "company": "Halter",
@@ -12245,6 +12489,12 @@
       "regions": [],
       "seen_at": "2026-11-05T09:40:08.411860+00:00"
     },
+    "83a692e1e71c54e5": {
+      "accepted": false,
+      "company": "brightwheel",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
+    },
     "83a81b0b71c335c4": {
       "accepted": false,
       "company": "Notion",
@@ -12281,6 +12531,18 @@
       "regions": [],
       "seen_at": "2026-11-10T10:07:20.686058+00:00"
     },
+    "841a03b42fb8ff3b": {
+      "accepted": false,
+      "company": "OpenAI",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
+    },
+    "842bf85a27d147a3": {
+      "accepted": false,
+      "company": "Affirm",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
+    },
     "843f075fec0c9f7d": {
       "accepted": false,
       "company": "Datadog",
@@ -12298,6 +12560,12 @@
       "company": "Cloudflare",
       "regions": [],
       "seen_at": "2026-10-27T08:04:40.607174+00:00"
+    },
+    "848edb0dc244cce4": {
+      "accepted": false,
+      "company": "Veeam Software",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
     },
     "84905e20e0e8bc70": {
       "accepted": false,
@@ -12352,12 +12620,6 @@
       "company": "Veeam Software",
       "regions": [],
       "seen_at": "2026-11-19T10:31:49.604012+00:00"
-    },
-    "854520888fda2988": {
-      "accepted": false,
-      "company": "Ramp",
-      "regions": [],
-      "seen_at": "2026-10-18T07:19:16.775297+00:00"
     },
     "8555b4dfd71aee49": {
       "accepted": false,
@@ -12643,6 +12905,12 @@
       "regions": [],
       "seen_at": "2026-11-25T11:30:04.660092+00:00"
     },
+    "87be5ec65a2dce9f": {
+      "accepted": false,
+      "company": "Focus Consulting LLC",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
+    },
     "87bf1d031d87f54d": {
       "accepted": false,
       "company": "Flex",
@@ -12736,6 +13004,12 @@
       "company": "Datadog",
       "regions": [],
       "seen_at": "2026-11-14T09:09:14.302090+00:00"
+    },
+    "892b8971e6154184": {
+      "accepted": false,
+      "company": "Cloudflare",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
     },
     "8935528b8872e1d5": {
       "accepted": false,
@@ -12840,6 +13114,12 @@
       "company": "Affirm",
       "regions": [],
       "seen_at": "2026-10-23T07:45:33.158919+00:00"
+    },
+    "89faaf0451b6a75b": {
+      "accepted": false,
+      "company": "Samsara",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
     },
     "89ffc987e210299f": {
       "accepted": false,
@@ -12948,6 +13228,12 @@
       "company": "Precision Medicine Group",
       "regions": [],
       "seen_at": "2026-11-03T09:45:20.665660+00:00"
+    },
+    "8ad35292e4010426": {
+      "accepted": false,
+      "company": "OLLY",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
     },
     "8ad48ba1efb71fb5": {
       "accepted": false,
@@ -13135,6 +13421,12 @@
       "regions": [],
       "seen_at": "2026-11-18T10:24:25.016819+00:00"
     },
+    "8d22d719a079f5dd": {
+      "accepted": false,
+      "company": "Cloudflare",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
+    },
     "8d2edf5092767298": {
       "accepted": false,
       "company": "Binance",
@@ -13311,12 +13603,6 @@
       "regions": [],
       "seen_at": "2026-11-06T09:33:55.885952+00:00"
     },
-    "8ed626b3f0d1d9c4": {
-      "accepted": false,
-      "company": "Catawiki",
-      "regions": [],
-      "seen_at": "2026-10-18T07:19:16.775297+00:00"
-    },
     "8edc3f509dcac4c8": {
       "accepted": false,
       "company": "Discord",
@@ -13435,12 +13721,6 @@
       "regions": [],
       "seen_at": "2026-11-24T12:43:12.598149+00:00"
     },
-    "8fefeec3e17987af": {
-      "accepted": false,
-      "company": "GoFasti",
-      "regions": [],
-      "seen_at": "2026-10-18T07:19:16.775297+00:00"
-    },
     "8ff20b5710725643": {
       "accepted": false,
       "company": "Cloudflare",
@@ -13549,12 +13829,6 @@
       "regions": [],
       "seen_at": "2026-11-14T09:09:14.302090+00:00"
     },
-    "917c07d4860686a0": {
-      "accepted": false,
-      "company": "GoFasti",
-      "regions": [],
-      "seen_at": "2026-10-18T07:19:16.775297+00:00"
-    },
     "918b111486e23f05": {
       "accepted": false,
       "company": "OpenAI",
@@ -13578,6 +13852,12 @@
       "company": "Notion",
       "regions": [],
       "seen_at": "2026-10-19T07:57:02.205230+00:00"
+    },
+    "91c1cf6943473fd7": {
+      "accepted": false,
+      "company": "Affirm",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
     },
     "91e0bbad3b0b9151": {
       "accepted": false,
@@ -13608,6 +13888,12 @@
       "company": "Datadog",
       "regions": [],
       "seen_at": "2026-11-10T10:07:20.686058+00:00"
+    },
+    "921deac875716b85": {
+      "accepted": false,
+      "company": "OpenAI",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
     },
     "922cdbce3c6a0b98": {
       "accepted": false,
@@ -13989,14 +14275,6 @@
       "regions": [],
       "seen_at": "2026-11-19T10:31:49.604012+00:00"
     },
-    "962236b5eaca8fb3": {
-      "accepted": true,
-      "company": "Monzo",
-      "regions": [
-        "europe"
-      ],
-      "seen_at": "2026-10-18T07:19:16.775297+00:00"
-    },
     "962457f50044001c": {
       "accepted": false,
       "company": "TrustedHousesitters",
@@ -14211,6 +14489,12 @@
       "regions": [],
       "seen_at": "2026-11-08T09:15:26.789582+00:00"
     },
+    "985a953e327d1625": {
+      "accepted": false,
+      "company": "Fieldguide",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
+    },
     "987a1f18f8065d7b": {
       "accepted": false,
       "company": "Canonical",
@@ -14276,6 +14560,12 @@
       "company": "Ramp",
       "regions": [],
       "seen_at": "2026-11-10T10:07:20.686058+00:00"
+    },
+    "9959efa03bf1cb58": {
+      "accepted": false,
+      "company": "OpenAI",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
     },
     "996954d7d0abaf2e": {
       "accepted": false,
@@ -14441,6 +14731,12 @@
       "regions": [],
       "seen_at": "2026-11-18T10:24:25.016819+00:00"
     },
+    "9aeab8bd7fc12893": {
+      "accepted": false,
+      "company": "OLLY",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
+    },
     "9af309025da60d40": {
       "accepted": false,
       "company": "Cloudflare",
@@ -14458,6 +14754,12 @@
       "company": "impact.com",
       "regions": [],
       "seen_at": "2026-11-02T09:41:35.148688+00:00"
+    },
+    "9b0b913c5595cea9": {
+      "accepted": false,
+      "company": "Sayari",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
     },
     "9b181c3c7afdb664": {
       "accepted": false,
@@ -14741,12 +15043,6 @@
       "regions": [],
       "seen_at": "2026-11-04T09:32:14.848394+00:00"
     },
-    "9e96674c5a0f394b": {
-      "accepted": false,
-      "company": "dscout",
-      "regions": [],
-      "seen_at": "2026-10-18T07:19:16.775297+00:00"
-    },
     "9eb52617a58347f0": {
       "accepted": false,
       "company": "Defense Unicorns",
@@ -14863,6 +15159,12 @@
       "regions": [],
       "seen_at": "2026-11-19T10:31:49.604012+00:00"
     },
+    "a01e3f6d7353de82": {
+      "accepted": false,
+      "company": "Veeam Software",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
+    },
     "a060214299da8059": {
       "accepted": false,
       "company": "Samsara",
@@ -14936,6 +15238,12 @@
       "company": "GitLab",
       "regions": [],
       "seen_at": "2026-11-15T09:38:54.633959+00:00"
+    },
+    "a1d36bf3f39a410f": {
+      "accepted": false,
+      "company": "LastPass",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
     },
     "a1e583c62f81148e": {
       "accepted": false,
@@ -15246,12 +15554,6 @@
       "regions": [],
       "seen_at": "2026-11-13T09:46:49.093337+00:00"
     },
-    "a44f067d1ebbb076": {
-      "accepted": false,
-      "company": "Language Services Associates",
-      "regions": [],
-      "seen_at": "2026-10-18T07:19:16.775297+00:00"
-    },
     "a45917684fdeaa50": {
       "accepted": false,
       "company": "TELUS Digital",
@@ -15394,6 +15696,14 @@
       "regions": [],
       "seen_at": "2026-11-03T09:45:20.665660+00:00"
     },
+    "a60f75244d66330b": {
+      "accepted": true,
+      "company": "YipitData",
+      "regions": [
+        "remote_us"
+      ],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
+    },
     "a6164a393c4ebe6a": {
       "accepted": false,
       "company": "OpenAI",
@@ -15459,12 +15769,6 @@
       "company": "OpenAI",
       "regions": [],
       "seen_at": "2026-10-21T07:50:57.993894+00:00"
-    },
-    "a6dcf343e2790e26": {
-      "accepted": false,
-      "company": "Catawiki",
-      "regions": [],
-      "seen_at": "2026-10-18T07:19:16.775297+00:00"
     },
     "a716422dacb9c019": {
       "accepted": false,
@@ -15637,6 +15941,12 @@
       "company": "Datadog",
       "regions": [],
       "seen_at": "2026-11-12T09:58:44.696368+00:00"
+    },
+    "a8f755ca4f6e8fa5": {
+      "accepted": false,
+      "company": "Datadog",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
     },
     "a904a67fdf95ab00": {
       "accepted": false,
@@ -15822,12 +16132,6 @@
       "regions": [],
       "seen_at": "2026-11-07T08:58:25.846582+00:00"
     },
-    "aaf3bbfe9671f760": {
-      "accepted": false,
-      "company": "SeatGeek",
-      "regions": [],
-      "seen_at": "2026-10-18T07:19:16.775297+00:00"
-    },
     "ab22a126a3c022f2": {
       "accepted": false,
       "company": "OpenAI",
@@ -15903,6 +16207,12 @@
       "company": "OpenAI",
       "regions": [],
       "seen_at": "2026-11-05T09:40:08.411860+00:00"
+    },
+    "abbc861b0b9d409a": {
+      "accepted": false,
+      "company": "Palmetto Clean Technology",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
     },
     "abd97ccf3c793059": {
       "accepted": false,
@@ -16070,12 +16380,6 @@
       "regions": [],
       "seen_at": "2026-10-19T07:57:02.205230+00:00"
     },
-    "ad3d199175bee795": {
-      "accepted": false,
-      "company": "Oddball",
-      "regions": [],
-      "seen_at": "2026-10-18T07:19:16.775297+00:00"
-    },
     "ad41cd105eb40637": {
       "accepted": false,
       "company": "Cresta",
@@ -16107,12 +16411,6 @@
       "company": "Cloudflare",
       "regions": [],
       "seen_at": "2026-11-26T11:11:28.829636+00:00"
-    },
-    "ad6ac8ae0e4d5bb6": {
-      "accepted": false,
-      "company": "Oddball",
-      "regions": [],
-      "seen_at": "2026-10-18T07:19:16.775297+00:00"
     },
     "ad6d55e41a56eabd": {
       "accepted": false,
@@ -16181,12 +16479,6 @@
       "company": "Juniper Square",
       "regions": [],
       "seen_at": "2026-11-28T10:40:07.726046+00:00"
-    },
-    "ade09a9b7c032d90": {
-      "accepted": false,
-      "company": "GoFasti",
-      "regions": [],
-      "seen_at": "2026-10-18T07:19:16.775297+00:00"
     },
     "adf2097055657760": {
       "accepted": false,
@@ -16266,6 +16558,12 @@
       "regions": [],
       "seen_at": "2026-10-29T08:41:49.302746+00:00"
     },
+    "aed590a4a83b97e7": {
+      "accepted": false,
+      "company": "OpenAI",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
+    },
     "aef2cf47aadc0627": {
       "accepted": false,
       "company": "Luxury Presence",
@@ -16278,11 +16576,11 @@
       "regions": [],
       "seen_at": "2026-11-25T11:30:04.660092+00:00"
     },
-    "af1cf14c44c20431": {
+    "af103c5c443655a8": {
       "accepted": false,
-      "company": "Appen",
+      "company": "Lightspeed Commerce",
       "regions": [],
-      "seen_at": "2026-10-18T07:19:16.775297+00:00"
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
     },
     "af288d1530087d58": {
       "accepted": false,
@@ -16337,12 +16635,6 @@
       "company": "KnowBe4, Inc.",
       "regions": [],
       "seen_at": "2026-11-20T10:13:27.327414+00:00"
-    },
-    "af96b753de36d193": {
-      "accepted": false,
-      "company": "Laminar Projects",
-      "regions": [],
-      "seen_at": "2026-10-18T07:19:16.775297+00:00"
     },
     "afb7338bc13c415f": {
       "accepted": false,
@@ -16610,6 +16902,12 @@
       ],
       "seen_at": "2026-11-01T09:26:14.290757+00:00"
     },
+    "b32d80c4062f1f66": {
+      "accepted": false,
+      "company": "OpenAI",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
+    },
     "b337d95d14cecfb8": {
       "accepted": false,
       "company": "Notion",
@@ -16874,12 +17172,6 @@
       "regions": [],
       "seen_at": "2026-11-21T09:58:54.737991+00:00"
     },
-    "b5f888a782133fcc": {
-      "accepted": false,
-      "company": "PerfectServe",
-      "regions": [],
-      "seen_at": "2026-10-18T07:19:16.775297+00:00"
-    },
     "b600c19002ef4c38": {
       "accepted": false,
       "company": "Reddit",
@@ -16962,12 +17254,6 @@
       "regions": [],
       "seen_at": "2026-11-22T09:58:20.573910+00:00"
     },
-    "b6bba10e81486d32": {
-      "accepted": false,
-      "company": "Ramp",
-      "regions": [],
-      "seen_at": "2026-10-18T07:19:16.775297+00:00"
-    },
     "b6becced2b6f98ec": {
       "accepted": false,
       "company": "Playson",
@@ -17024,12 +17310,6 @@
       "regions": [],
       "seen_at": "2026-12-01T19:37:32.317219+00:00"
     },
-    "b79c7d6db92c54e8": {
-      "accepted": false,
-      "company": "Ramp",
-      "regions": [],
-      "seen_at": "2026-10-18T07:19:16.775297+00:00"
-    },
     "b7a4ab89e2b2c29a": {
       "accepted": false,
       "company": "Catawiki",
@@ -17053,12 +17333,6 @@
       "company": "Homebound",
       "regions": [],
       "seen_at": "2026-10-28T08:45:53.725333+00:00"
-    },
-    "b81acff865ae9ca5": {
-      "accepted": false,
-      "company": "Samsara",
-      "regions": [],
-      "seen_at": "2026-10-18T07:19:16.775297+00:00"
     },
     "b837776533c22796": {
       "accepted": false,
@@ -17140,6 +17414,12 @@
       "regions": [],
       "seen_at": "2026-11-05T09:40:08.411860+00:00"
     },
+    "b8d42c409708a7a9": {
+      "accepted": false,
+      "company": "Affirm",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
+    },
     "b8f6fca754e84355": {
       "accepted": false,
       "company": "Envato",
@@ -17153,6 +17433,18 @@
         "remote_us"
       ],
       "seen_at": "2026-12-01T19:37:32.317219+00:00"
+    },
+    "b8fe3115eda9b4fd": {
+      "accepted": false,
+      "company": "Branch",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
+    },
+    "b90c7941ec46e1bb": {
+      "accepted": false,
+      "company": "OpenAI",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
     },
     "b92fcde1675906ee": {
       "accepted": false,
@@ -17237,6 +17529,12 @@
       "company": "Ramp",
       "regions": [],
       "seen_at": "2026-11-21T09:58:54.737991+00:00"
+    },
+    "b9d0742383595bb6": {
+      "accepted": false,
+      "company": "Glydways",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
     },
     "b9d438c7c301d095": {
       "accepted": false,
@@ -17360,6 +17658,12 @@
       "regions": [],
       "seen_at": "2026-12-01T19:37:32.317219+00:00"
     },
+    "bb15d3364df458b8": {
+      "accepted": false,
+      "company": "Dropbox",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
+    },
     "bb33e16a17db1437": {
       "accepted": false,
       "company": "Datadog",
@@ -17396,6 +17700,14 @@
       "regions": [],
       "seen_at": "2026-11-18T10:24:25.016819+00:00"
     },
+    "bb6e41c8442e6daa": {
+      "accepted": true,
+      "company": "Samsara",
+      "regions": [
+        "remote_us"
+      ],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
+    },
     "bb982e54f6c91cc3": {
       "accepted": false,
       "company": "CentralReach",
@@ -17419,6 +17731,14 @@
       "company": "OpenAI",
       "regions": [],
       "seen_at": "2026-10-28T08:45:53.725333+00:00"
+    },
+    "bbe87af8ba147b66": {
+      "accepted": true,
+      "company": "OpenAI",
+      "regions": [
+        "remote_us"
+      ],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
     },
     "bc037603df01281e": {
       "accepted": false,
@@ -17660,12 +17980,6 @@
       "regions": [],
       "seen_at": "2026-11-06T09:33:55.885952+00:00"
     },
-    "be2a4ff1ce10c5cb": {
-      "accepted": false,
-      "company": "Phantom",
-      "regions": [],
-      "seen_at": "2026-10-18T07:19:16.775297+00:00"
-    },
     "be3344f4b1d07887": {
       "accepted": false,
       "company": "Canonical",
@@ -17705,6 +18019,12 @@
       "company": "Ramp",
       "regions": [],
       "seen_at": "2026-11-05T09:40:08.411860+00:00"
+    },
+    "bee4ac925a16aa1d": {
+      "accepted": false,
+      "company": "Ramp",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
     },
     "bf155f3356c27095": {
       "accepted": false,
@@ -17876,12 +18196,6 @@
       "regions": [],
       "seen_at": "2026-10-24T07:27:24.464052+00:00"
     },
-    "c05d2a45e09b626e": {
-      "accepted": false,
-      "company": "Ramp",
-      "regions": [],
-      "seen_at": "2026-10-18T07:19:16.775297+00:00"
-    },
     "c05eaf2aa26a68f3": {
       "accepted": true,
       "company": "Monzo",
@@ -18024,11 +18338,11 @@
       "regions": [],
       "seen_at": "2026-11-18T10:24:25.016819+00:00"
     },
-    "c1cc98d30e662a4b": {
+    "c1be31ee9909103d": {
       "accepted": false,
-      "company": "Montu UK",
+      "company": "Cloudflare",
       "regions": [],
-      "seen_at": "2026-10-18T07:19:16.775297+00:00"
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
     },
     "c1cefb98c00ed29c": {
       "accepted": false,
@@ -18047,6 +18361,12 @@
       "company": "Precision Medicine Group",
       "regions": [],
       "seen_at": "2026-11-19T10:31:49.604012+00:00"
+    },
+    "c2117377b315951d": {
+      "accepted": false,
+      "company": "Monzo",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
     },
     "c2172c31c19dede3": {
       "accepted": false,
@@ -18209,6 +18529,12 @@
       "company": "Discord",
       "regions": [],
       "seen_at": "2026-11-08T09:15:26.789582+00:00"
+    },
+    "c31fc28519876234": {
+      "accepted": false,
+      "company": "GitLab",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
     },
     "c3444201df9f3520": {
       "accepted": false,
@@ -18378,6 +18704,12 @@
       "regions": [],
       "seen_at": "2026-11-12T09:58:44.696368+00:00"
     },
+    "c4ea888ab5f94cdf": {
+      "accepted": false,
+      "company": "GoFasti",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
+    },
     "c4f16d5bb0dd471e": {
       "accepted": false,
       "company": "RenoFi",
@@ -18453,12 +18785,6 @@
         "europe"
       ],
       "seen_at": "2026-12-01T19:37:32.317219+00:00"
-    },
-    "c5c0d0bef0946372": {
-      "accepted": false,
-      "company": "infisical",
-      "regions": [],
-      "seen_at": "2026-10-18T07:19:16.775297+00:00"
     },
     "c5cc49b060925e5b": {
       "accepted": false,
@@ -18624,6 +18950,12 @@
       "regions": [],
       "seen_at": "2026-11-13T09:46:49.093337+00:00"
     },
+    "c7027b6a6652b60a": {
+      "accepted": false,
+      "company": "Flourish",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
+    },
     "c70766ac79ac005e": {
       "accepted": false,
       "company": "Cloudflare",
@@ -18695,12 +19027,6 @@
       "company": "Figma",
       "regions": [],
       "seen_at": "2026-12-01T19:37:32.317219+00:00"
-    },
-    "c803a01aedbbcd90": {
-      "accepted": false,
-      "company": "Ramp",
-      "regions": [],
-      "seen_at": "2026-10-18T07:19:16.775297+00:00"
     },
     "c8077104a7c34fdf": {
       "accepted": false,
@@ -18872,23 +19198,11 @@
       "regions": [],
       "seen_at": "2026-11-07T08:58:25.846582+00:00"
     },
-    "c94dd7a5f12012b9": {
-      "accepted": false,
-      "company": "Welo Global",
-      "regions": [],
-      "seen_at": "2026-10-18T07:19:16.775297+00:00"
-    },
     "c95e50ce56c38097": {
       "accepted": false,
       "company": "Future PLC",
       "regions": [],
       "seen_at": "2026-11-15T09:38:54.633959+00:00"
-    },
-    "c964ada98f098ad8": {
-      "accepted": false,
-      "company": "Cribl",
-      "regions": [],
-      "seen_at": "2026-10-18T07:19:16.775297+00:00"
     },
     "c974c82c02e26df9": {
       "accepted": false,
@@ -18901,12 +19215,6 @@
       "company": "Cloudflare",
       "regions": [],
       "seen_at": "2026-10-21T07:50:57.993894+00:00"
-    },
-    "c9832fd63a0da8ad": {
-      "accepted": false,
-      "company": "PerfectServe",
-      "regions": [],
-      "seen_at": "2026-10-18T07:19:16.775297+00:00"
     },
     "c985f86e3f871fc3": {
       "accepted": false,
@@ -19212,6 +19520,12 @@
       "regions": [],
       "seen_at": "2026-11-06T09:33:55.885952+00:00"
     },
+    "ccdfe47ea98b51c6": {
+      "accepted": false,
+      "company": "GitLab",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
+    },
     "cce59cfde11733fd": {
       "accepted": false,
       "company": "OpenAI",
@@ -19321,6 +19635,12 @@
       "company": "Jamf",
       "regions": [],
       "seen_at": "2026-11-22T09:58:20.573910+00:00"
+    },
+    "ce5f0745f0ff5fdc": {
+      "accepted": false,
+      "company": "OpenAI",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
     },
     "ce683b2f18d2ccca": {
       "accepted": false,
@@ -19466,6 +19786,12 @@
       "regions": [],
       "seen_at": "2026-11-20T10:13:27.327414+00:00"
     },
+    "d0273be8bb10498e": {
+      "accepted": false,
+      "company": "Samsara",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
+    },
     "d03ed0658f9f3f59": {
       "accepted": false,
       "company": "Samsara",
@@ -19543,6 +19869,12 @@
       "company": "Docplanner",
       "regions": [],
       "seen_at": "2026-11-02T09:41:35.148688+00:00"
+    },
+    "d1073c8cfb3d8391": {
+      "accepted": false,
+      "company": "Cloudflare",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
     },
     "d11007f12ab4413e": {
       "accepted": false,
@@ -19672,6 +20004,12 @@
       "regions": [],
       "seen_at": "2026-11-05T09:40:08.411860+00:00"
     },
+    "d28c5299bfb202a4": {
+      "accepted": false,
+      "company": "Tenable",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
+    },
     "d2957d7a56bc1946": {
       "accepted": false,
       "company": "OpenAI",
@@ -19758,6 +20096,12 @@
       "regions": [],
       "seen_at": "2026-11-14T09:09:14.302090+00:00"
     },
+    "d30372011ea8c641": {
+      "accepted": false,
+      "company": "Sayari",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
+    },
     "d30e7ff2a931b6b6": {
       "accepted": false,
       "company": "Superside",
@@ -19829,6 +20173,12 @@
       "company": "Samsara",
       "regions": [],
       "seen_at": "2026-10-27T08:04:40.607174+00:00"
+    },
+    "d3f1b454e2de6808": {
+      "accepted": false,
+      "company": "Cloudflare",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
     },
     "d3f4a18fcbb0b41c": {
       "accepted": false,
@@ -20000,11 +20350,11 @@
       "regions": [],
       "seen_at": "2026-11-19T10:31:49.604012+00:00"
     },
-    "d5cd1690bd570500": {
+    "d5888c0dcfc6e89a": {
       "accepted": false,
-      "company": "Zapier",
+      "company": "Samsara",
       "regions": [],
-      "seen_at": "2026-10-18T07:19:16.775297+00:00"
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
     },
     "d5d42e36e45374d3": {
       "accepted": false,
@@ -20029,6 +20379,12 @@
       "company": "Alma",
       "regions": [],
       "seen_at": "2026-10-30T08:48:18.295768+00:00"
+    },
+    "d62df4ce0a10870d": {
+      "accepted": false,
+      "company": "Cloudflare",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
     },
     "d630607078277cd5": {
       "accepted": false,
@@ -20207,6 +20563,12 @@
       "company": "Reddit",
       "regions": [],
       "seen_at": "2026-11-05T09:40:08.411860+00:00"
+    },
+    "d7e18f96173f1170": {
+      "accepted": false,
+      "company": "Dropbox",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
     },
     "d7e7c26230fc0a21": {
       "accepted": false,
@@ -20466,12 +20828,6 @@
       "regions": [],
       "seen_at": "2026-10-23T07:45:33.158919+00:00"
     },
-    "da84918ff82f89a2": {
-      "accepted": false,
-      "company": "Language Services Associates",
-      "regions": [],
-      "seen_at": "2026-10-18T07:19:16.775297+00:00"
-    },
     "da96ac8688a00850": {
       "accepted": false,
       "company": "Dandy",
@@ -20483,12 +20839,6 @@
       "company": "MaintainX",
       "regions": [],
       "seen_at": "2026-10-19T07:57:02.205230+00:00"
-    },
-    "daab2bc622396a42": {
-      "accepted": false,
-      "company": "Oddball",
-      "regions": [],
-      "seen_at": "2026-10-18T07:19:16.775297+00:00"
     },
     "daac63fa04402002": {
       "accepted": false,
@@ -20942,6 +21292,12 @@
       "regions": [],
       "seen_at": "2026-11-01T09:26:14.290757+00:00"
     },
+    "df79eeb56f6a80c9": {
+      "accepted": false,
+      "company": "Dropbox",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
+    },
     "df82a1ea6bc82e58": {
       "accepted": true,
       "company": "Pinterest",
@@ -21060,6 +21416,12 @@
       "regions": [],
       "seen_at": "2026-11-06T09:33:55.885952+00:00"
     },
+    "e03cf3edc71677c2": {
+      "accepted": false,
+      "company": "OpenAI",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
+    },
     "e03e60a0aa95cf5b": {
       "accepted": false,
       "company": "OpenAI",
@@ -21089,6 +21451,12 @@
       "company": "Affirm",
       "regions": [],
       "seen_at": "2026-10-27T08:04:40.607174+00:00"
+    },
+    "e0c9ac39ad8a2a54": {
+      "accepted": false,
+      "company": "Notion",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
     },
     "e0d9fbea1f3ef9d6": {
       "accepted": false,
@@ -21276,6 +21644,12 @@
       "regions": [],
       "seen_at": "2026-11-15T09:38:54.633959+00:00"
     },
+    "e331a0dcd0d0e0b6": {
+      "accepted": false,
+      "company": "OLLY",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
+    },
     "e34bcabc6a9d19ff": {
       "accepted": true,
       "company": "Catawiki",
@@ -21358,6 +21732,12 @@
       "regions": [],
       "seen_at": "2026-11-30T11:56:54.085938+00:00"
     },
+    "e41733e321df6f33": {
+      "accepted": false,
+      "company": "Affirm",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
+    },
     "e4385476723aa771": {
       "accepted": false,
       "company": "GitLab",
@@ -21399,6 +21779,12 @@
       "company": "Mercury",
       "regions": [],
       "seen_at": "2026-11-15T09:38:54.633959+00:00"
+    },
+    "e493667495e9b2ca": {
+      "accepted": false,
+      "company": "GoFasti",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
     },
     "e4aa96ed2fec11a1": {
       "accepted": false,
@@ -21451,12 +21837,6 @@
       "company": "Pear VC",
       "regions": [],
       "seen_at": "2026-11-22T09:58:20.573910+00:00"
-    },
-    "e52c337884d8b48a": {
-      "accepted": false,
-      "company": "Reformation",
-      "regions": [],
-      "seen_at": "2026-10-18T07:19:16.775297+00:00"
     },
     "e55a77fdd5fc53e3": {
       "accepted": false,
@@ -21580,6 +21960,12 @@
       "regions": [],
       "seen_at": "2026-10-31T08:35:18.475632+00:00"
     },
+    "e727faeacc42d9b0": {
+      "accepted": false,
+      "company": "Monzo",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
+    },
     "e76681072a2c3dce": {
       "accepted": true,
       "company": "Pinterest",
@@ -21697,12 +22083,6 @@
       "company": "Goodleap",
       "regions": [],
       "seen_at": "2026-10-23T07:45:33.158919+00:00"
-    },
-    "e82aa942b008d782": {
-      "accepted": false,
-      "company": "Moss",
-      "regions": [],
-      "seen_at": "2026-10-18T07:19:16.775297+00:00"
     },
     "e83bd9b034de1f40": {
       "accepted": false,
@@ -21910,6 +22290,12 @@
       "regions": [],
       "seen_at": "2026-11-19T10:31:49.604012+00:00"
     },
+    "ea5e673b48b2a910": {
+      "accepted": false,
+      "company": "Alan",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
+    },
     "ea60b1ff7fa5e8d6": {
       "accepted": false,
       "company": "Firework",
@@ -22068,6 +22454,30 @@
       "regions": [],
       "seen_at": "2026-11-21T09:58:54.737991+00:00"
     },
+    "ecc50082d8b622b8": {
+      "accepted": false,
+      "company": "Eleos Health",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
+    },
+    "ecc59101e7070b71": {
+      "accepted": false,
+      "company": "Affirm",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
+    },
+    "ecc7da850542e831": {
+      "accepted": false,
+      "company": "Samsara",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
+    },
+    "ecc925af84596324": {
+      "accepted": false,
+      "company": "Keyfactor, Inc.",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
+    },
     "eceb8ca388432458": {
       "accepted": false,
       "company": "Qualtrics",
@@ -22136,6 +22546,12 @@
       "regions": [],
       "seen_at": "2026-11-21T09:58:54.737991+00:00"
     },
+    "ed78b90e55c1f80c": {
+      "accepted": false,
+      "company": "OpenAI",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
+    },
     "ed7ee91cb365276e": {
       "accepted": false,
       "company": "Oowlish Technology",
@@ -22153,12 +22569,6 @@
       "company": "Canonical",
       "regions": [],
       "seen_at": "2026-10-20T07:47:07.594181+00:00"
-    },
-    "ed9905b7a641405b": {
-      "accepted": false,
-      "company": "GoFasti",
-      "regions": [],
-      "seen_at": "2026-10-18T07:19:16.775297+00:00"
     },
     "eda69ac08858245e": {
       "accepted": false,
@@ -22299,6 +22709,12 @@
       "company": "OpenAI",
       "regions": [],
       "seen_at": "2026-11-12T09:58:44.696368+00:00"
+    },
+    "ef2e4190cb73e920": {
+      "accepted": false,
+      "company": "OpenAI",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
     },
     "ef41aab3dab6f613": {
       "accepted": true,
@@ -22508,14 +22924,6 @@
       "regions": [],
       "seen_at": "2026-11-07T08:58:25.846582+00:00"
     },
-    "f1d75c1ebc821686": {
-      "accepted": true,
-      "company": "Monzo",
-      "regions": [
-        "europe"
-      ],
-      "seen_at": "2026-10-18T07:19:16.775297+00:00"
-    },
     "f1ddb6c49da2963b": {
       "accepted": false,
       "company": "MaintainX",
@@ -22607,6 +23015,12 @@
       "company": "DISQO",
       "regions": [],
       "seen_at": "2026-11-26T11:11:28.829636+00:00"
+    },
+    "f27a52b24b3b79b8": {
+      "accepted": false,
+      "company": "Linear",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
     },
     "f27e1cd10badbecf": {
       "accepted": false,
@@ -22844,6 +23258,12 @@
       "regions": [],
       "seen_at": "2026-11-30T11:56:54.085938+00:00"
     },
+    "f502bc88024f4b07": {
+      "accepted": false,
+      "company": "OpenAI",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
+    },
     "f5036c08954e68ef": {
       "accepted": false,
       "company": "Notion",
@@ -23072,12 +23492,6 @@
       "regions": [],
       "seen_at": "2026-11-30T11:56:54.085938+00:00"
     },
-    "f708535bcca4db72": {
-      "accepted": false,
-      "company": "Montu UK",
-      "regions": [],
-      "seen_at": "2026-10-18T07:19:16.775297+00:00"
-    },
     "f711b3c42e703a9d": {
       "accepted": false,
       "company": "OpenAI",
@@ -23270,14 +23684,6 @@
       "regions": [],
       "seen_at": "2026-11-10T10:07:20.686058+00:00"
     },
-    "f89e8d0c9b75204b": {
-      "accepted": true,
-      "company": "Monzo",
-      "regions": [
-        "europe"
-      ],
-      "seen_at": "2026-10-18T07:19:16.775297+00:00"
-    },
     "f8cd63f6552ef290": {
       "accepted": false,
       "company": "Headspace",
@@ -23307,6 +23713,12 @@
       "company": "Brafton",
       "regions": [],
       "seen_at": "2026-11-09T09:58:08.428626+00:00"
+    },
+    "f909a8dee8dac3d3": {
+      "accepted": false,
+      "company": "OpenAI",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
     },
     "f91de64771a505ab": {
       "accepted": false,
@@ -23356,6 +23768,12 @@
       "regions": [],
       "seen_at": "2026-10-22T07:47:00.952457+00:00"
     },
+    "f9c7de107aad051c": {
+      "accepted": false,
+      "company": "WorkWave",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
+    },
     "f9d00b777ff3926c": {
       "accepted": false,
       "company": "Figma",
@@ -23385,6 +23803,12 @@
       "company": "Notion",
       "regions": [],
       "seen_at": "2026-11-24T12:43:12.598149+00:00"
+    },
+    "fa0968304d5fd2b5": {
+      "accepted": false,
+      "company": "Figma",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
     },
     "fa242d28d92045d5": {
       "accepted": false,
@@ -23421,6 +23845,12 @@
       "company": "Brightline",
       "regions": [],
       "seen_at": "2026-11-08T09:15:26.789582+00:00"
+    },
+    "fa63d235dc7556e6": {
+      "accepted": false,
+      "company": "Fieldguide",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
     },
     "fa65226ab8722c3c": {
       "accepted": false,
@@ -23573,6 +24003,12 @@
       "company": "Cloudflare",
       "regions": [],
       "seen_at": "2026-12-01T19:37:32.317219+00:00"
+    },
+    "fbe0ff0bf9a4a59f": {
+      "accepted": false,
+      "company": "Duolingo",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
     },
     "fc36e06e72501c63": {
       "accepted": false,
@@ -23746,12 +24182,6 @@
       "regions": [],
       "seen_at": "2026-10-30T08:48:18.295768+00:00"
     },
-    "fe7372783652d2b0": {
-      "accepted": false,
-      "company": "Oddball",
-      "regions": [],
-      "seen_at": "2026-10-18T07:19:16.775297+00:00"
-    },
     "fe7dbaefebbeced2": {
       "accepted": false,
       "company": "Motive",
@@ -23793,6 +24223,12 @@
       "company": "AlphaSense",
       "regions": [],
       "seen_at": "2026-11-27T11:03:11.174908+00:00"
+    },
+    "ff1d08ad772e8d28": {
+      "accepted": false,
+      "company": "OpenAI",
+      "regions": [],
+      "seen_at": "2026-12-03T00:45:18.379649+00:00"
     },
     "ff2f103b961362ce": {
       "accepted": false,

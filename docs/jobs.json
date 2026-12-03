@@ -1,22 +1,5 @@
 [
   {
-    "company": "YipitData",
-    "id": "8e379e3836a7037a",
-    "location": "USA",
-    "posted_at": "2026-11-23T03:40:36+00:00",
-    "regions": [
-      "remote_us"
-    ],
-    "remote": true,
-    "signal": "Visa sponsorship",
-    "source": "jobicy",
-    "tags": [
-      "Data Science & Analytics"
-    ],
-    "title": "Insights Associate - Retail",
-    "url": "https://jobicy.com/jobs/156625-insights-associate-retail"
-  },
-  {
     "company": "Veriff",
     "id": "73766092fac99c8c",
     "location": "Spain",
@@ -67,69 +50,6 @@
     ],
     "title": "Senior Engineering Manager",
     "url": "https://jobicy.com/jobs/156848-senior-engineering-manager-2"
-  },
-  {
-    "company": "Samsara",
-    "id": "2c4ea7e39359eca9",
-    "location": "Remote - US; USA",
-    "posted_at": "2026-11-23T16:25:26-05:00",
-    "regions": [
-      "remote_us"
-    ],
-    "remote": true,
-    "signal": "Relocation assistance",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "Supply Chain Program Manager",
-    "url": "https://www.samsara.com/company/careers/roles/8393540?gh_jid=8393540"
-  },
-  {
-    "company": "Pinterest",
-    "id": "ad771b9b36fd380e",
-    "location": "San Francisco, CA, US; Remote, US",
-    "posted_at": "2026-11-23T15:21:15-05:00",
-    "regions": [
-      "remote_us"
-    ],
-    "remote": true,
-    "signal": "Relocation assistance",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "Senior Technical Program Manager, Infrastructure",
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8368950"
-  },
-  {
-    "company": "OpenAI",
-    "id": "684c2274912d2042",
-    "location": "Dublin, Ireland",
-    "posted_at": "2026-11-23T20:03:33.812000+00:00",
-    "regions": [
-      "europe"
-    ],
-    "remote": true,
-    "signal": "Relocation assistance",
-    "source": "ats:ashby",
-    "tags": [
-      "Forward Deployed Engineering",
-      "Forward Deployed Engineering"
-    ],
-    "title": "Forward Deployed Engineer - Dublin",
-    "url": "https://jobs.ashbyhq.com/openai/b40efa93-da3c-4593-bc98-03d203cd0488"
-  },
-  {
-    "company": "Affirm",
-    "id": "397ebf2ea23613b7",
-    "location": "Remote Spain",
-    "posted_at": "2026-11-23T06:12:26-05:00",
-    "regions": [
-      "europe"
-    ],
-    "remote": true,
-    "signal": "Visa sponsorship",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "Senior Software Engineer, Back-end, (Fraud)",
-    "url": "https://job-boards.greenhouse.io/affirm/jobs/8213907003"
   },
   {
     "company": "Monzo",
@@ -433,134 +353,205 @@
     "url": "https://jobicy.com/jobs/157756-senior-business-development-executive-quant-sales"
   },
   {
-    "title": "Applied AI Architect, Cyber",
     "company": "OpenAI",
-    "url": "https://jobs.ashbyhq.com/openai/7ad26793-3f0d-4336-91e8-1aaf800cfdae",
+    "id": "63bf2bebbbeea6fe",
     "location": "Dublin, Ireland",
     "posted_at": "2026-12-01T19:14:12.473000+00:00",
-    "source": "ats:ashby",
+    "regions": [
+      "europe"
+    ],
     "remote": true,
+    "signal": "Relocation support",
+    "source": "ats:ashby",
     "tags": [
       "Go To Market",
       "Technical Success"
     ],
+    "title": "Applied AI Architect, Cyber",
+    "url": "https://jobs.ashbyhq.com/openai/7ad26793-3f0d-4336-91e8-1aaf800cfdae"
+  },
+  {
+    "company": "OpenAI",
+    "id": "31e6f52eb1a16dab",
+    "location": "Munich, Germany",
+    "posted_at": "2026-12-01T16:57:01.392000+00:00",
     "regions": [
       "europe"
     ],
-    "signal": "Relocation support",
-    "id": "63bf2bebbbeea6fe"
-  },
-  {
-    "title": "Account Director, Mid Market",
-    "company": "OpenAI",
-    "url": "https://jobs.ashbyhq.com/openai/1ca0d397-e17c-4cf5-83f0-89b51b942892",
-    "location": "Munich, Germany",
-    "posted_at": "2026-12-01T16:57:01.392000+00:00",
-    "source": "ats:ashby",
     "remote": true,
+    "signal": "Relocation assistance",
+    "source": "ats:ashby",
     "tags": [
       "Go To Market",
       "Go To Market"
     ],
-    "regions": [
-      "europe"
-    ],
-    "signal": "Relocation assistance",
-    "id": "31e6f52eb1a16dab"
+    "title": "Account Director, Mid Market",
+    "url": "https://jobs.ashbyhq.com/openai/1ca0d397-e17c-4cf5-83f0-89b51b942892"
   },
   {
-    "title": "Compliance and Prevention Associate (Complaints Management) (Fluent German)",
     "company": "N26",
-    "url": "https://n26.com/en-eu/careers/positions/8433551?gh_jid=8433551",
+    "id": "407aba43813e15b2",
     "location": "Madrid",
     "posted_at": "2026-12-01T10:12:18-05:00",
-    "source": "ats:greenhouse",
-    "remote": false,
-    "tags": [],
     "regions": [
       "europe"
     ],
+    "remote": false,
     "signal": "Relocation package",
-    "id": "407aba43813e15b2"
+    "source": "ats:greenhouse",
+    "tags": [],
+    "title": "Compliance and Prevention Associate (Complaints Management) (Fluent German)",
+    "url": "https://n26.com/en-eu/careers/positions/8433551?gh_jid=8433551"
   },
   {
-    "title": "Outbound Account Development Representative - BeNeLux",
     "company": "Samsara",
-    "url": "https://jobicy.com/jobs/165302-outbound-account-development-representative-benelux",
+    "id": "670dbdf202c88fcd",
     "location": "France,  Germany,  Netherlands,  UK",
     "posted_at": "2026-12-01T10:29:03+00:00",
-    "source": "jobicy",
+    "regions": [
+      "europe"
+    ],
     "remote": true,
+    "signal": "Relocation assistance",
+    "source": "jobicy",
     "tags": [
       "Business Development"
     ],
+    "title": "Outbound Account Development Representative - BeNeLux",
+    "url": "https://jobicy.com/jobs/165302-outbound-account-development-representative-benelux"
+  },
+  {
+    "company": "Monzo",
+    "id": "3c3ec8571d22a200",
+    "location": "UK",
+    "posted_at": "2026-12-01T10:25:08+00:00",
     "regions": [
       "europe"
     ],
-    "signal": "Relocation assistance",
-    "id": "670dbdf202c88fcd"
+    "remote": true,
+    "signal": "Sponsor visa",
+    "source": "jobicy",
+    "tags": [
+      "Data Science & Analytics"
+    ],
+    "title": "Senior Data Scientist",
+    "url": "https://jobicy.com/jobs/165297-senior-data-scientist-10"
   },
   {
-    "title": "Senior Data Scientist",
-    "company": "Monzo",
-    "url": "https://jobicy.com/jobs/165297-senior-data-scientist-10",
-    "location": "UK",
-    "posted_at": "2026-12-01T10:25:08+00:00",
+    "company": "Samsara",
+    "id": "c5955f0de498ec14",
+    "location": "Remote - Netherlands",
+    "posted_at": "2026-12-01T05:03:51-05:00",
+    "regions": [
+      "europe"
+    ],
+    "remote": true,
+    "signal": "Visa sponsorship",
+    "source": "ats:greenhouse",
+    "tags": [],
+    "title": "Outbound Account Development Representative - BeNeLux",
+    "url": "https://www.samsara.com/company/careers/roles/8392962?gh_jid=8392962"
+  },
+  {
+    "company": "Pinterest",
+    "id": "4f32dff0e3cfed06",
+    "location": "San Francisco, CA, US; Seattle, WA, US; Remote, US",
+    "posted_at": "2026-11-30T15:57:46-05:00",
+    "regions": [
+      "remote_us"
+    ],
+    "remote": true,
+    "signal": "Relocation assistance",
+    "source": "ats:greenhouse",
+    "tags": [],
+    "title": "Staff Product Manager, Privacy",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8357828"
+  },
+  {
+    "company": "Pinterest",
+    "id": "b8fcd43e0340bb77",
+    "location": "San Francisco, CA, US; Remote, US",
+    "posted_at": "2026-11-30T12:55:28-05:00",
+    "regions": [
+      "remote_us"
+    ],
+    "remote": true,
+    "signal": "Relocation assistance",
+    "source": "ats:greenhouse",
+    "tags": [],
+    "title": "Lead Ads Product Marketing Manager, RMNs & CPG",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8219728"
+  },
+  {
+    "title": "Account Associate - Austin",
+    "company": "OpenAI",
+    "url": "https://jobs.ashbyhq.com/openai/87f5a624-fc66-4bc0-91f5-9cc51acc7829",
+    "location": "US - Remote",
+    "posted_at": "2026-12-02T20:12:26.895000+00:00",
+    "source": "ats:ashby",
+    "remote": true,
+    "tags": [
+      "Go To Market",
+      "Account Associates"
+    ],
+    "regions": [
+      "remote_us"
+    ],
+    "signal": "Relocation assistance",
+    "id": "bbe87af8ba147b66"
+  },
+  {
+    "title": "Creative Director",
+    "company": "Samsara",
+    "url": "https://www.samsara.com/company/careers/roles/8325219?gh_jid=8325219",
+    "location": "Remote - US",
+    "posted_at": "2026-12-02T14:58:18-05:00",
+    "source": "ats:greenhouse",
+    "remote": true,
+    "tags": [],
+    "regions": [
+      "remote_us"
+    ],
+    "signal": "Relocation assistance",
+    "id": "bb6e41c8442e6daa"
+  },
+  {
+    "title": "MedTech Data Lead",
+    "company": "YipitData",
+    "url": "https://jobicy.com/jobs/165459-medtech-data-lead",
+    "location": "USA",
+    "posted_at": "2026-12-02T12:30:01+00:00",
     "source": "jobicy",
     "remote": true,
     "tags": [
       "Data Science & Analytics"
     ],
     "regions": [
-      "europe"
-    ],
-    "signal": "Sponsor visa",
-    "id": "3c3ec8571d22a200"
-  },
-  {
-    "title": "Outbound Account Development Representative - BeNeLux",
-    "company": "Samsara",
-    "url": "https://www.samsara.com/company/careers/roles/8392962?gh_jid=8392962",
-    "location": "Remote - Netherlands",
-    "posted_at": "2026-12-01T05:03:51-05:00",
-    "source": "ats:greenhouse",
-    "remote": true,
-    "tags": [],
-    "regions": [
-      "europe"
+      "remote_us"
     ],
     "signal": "Visa sponsorship",
-    "id": "c5955f0de498ec14"
+    "id": "a60f75244d66330b"
   },
   {
-    "title": "Staff Product Manager, Privacy",
-    "company": "Pinterest",
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8357828",
-    "location": "San Francisco, CA, US; Seattle, WA, US; Remote, US",
-    "posted_at": "2026-11-30T15:57:46-05:00",
-    "source": "ats:greenhouse",
-    "remote": true,
-    "tags": [],
+    "company": "YipitData",
+    "id": "8e379e3836a7037a",
+    "location": "USA",
+    "posted_at": "2026-11-23T03:40:36+00:00",
+    "published_at": "2026-12-01T20:10:25.170497+00:00",
+    "receipts": {
+      "telegram": "170"
+    },
     "regions": [
       "remote_us"
     ],
-    "signal": "Relocation assistance",
-    "id": "4f32dff0e3cfed06"
-  },
-  {
-    "title": "Lead Ads Product Marketing Manager, RMNs & CPG",
-    "company": "Pinterest",
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8219728",
-    "location": "San Francisco, CA, US; Remote, US",
-    "posted_at": "2026-11-30T12:55:28-05:00",
-    "source": "ats:greenhouse",
     "remote": true,
-    "tags": [],
-    "regions": [
-      "remote_us"
+    "signal": "Visa sponsorship",
+    "source": "jobicy",
+    "tags": [
+      "Data Science & Analytics"
     ],
-    "signal": "Relocation assistance",
-    "id": "b8fcd43e0340bb77"
+    "title": "Insights Associate - Retail",
+    "url": "https://jobicy.com/jobs/156625-insights-associate-retail"
   },
   {
     "company": "Pear VC",
@@ -1529,24 +1520,5 @@
     "tags": [],
     "title": "Engineering Manager II, Runtime Services",
     "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8257181"
-  },
-  {
-    "company": "Pinterest",
-    "id": "1040df83e44b40f3",
-    "location": "San Francisco, CA, US; Remote, US",
-    "posted_at": "2026-10-27T15:51:06-04:00",
-    "published_at": "2026-11-05T10:04:34.561004+00:00",
-    "receipts": {
-      "telegram": "120"
-    },
-    "regions": [
-      "remote_us"
-    ],
-    "remote": true,
-    "signal": "Relocation assistance",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "Sr. Data Scientist, Performance Marketing",
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8280111"
   }
 ]
