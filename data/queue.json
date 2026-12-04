@@ -2,6 +2,25 @@
   "history": [
     {
       "company": "Monzo",
+      "id": "18dd9aec4580d536",
+      "location": "London",
+      "posted_at": "2026-11-25T05:51:09-05:00",
+      "published_at": "2026-12-04T13:50:43.464299+00:00",
+      "receipts": {
+        "telegram": "173"
+      },
+      "regions": [
+        "europe"
+      ],
+      "remote": false,
+      "signal": "Sponsor visa",
+      "source": "ats:greenhouse",
+      "tags": [],
+      "title": "Senior Backend Engineer",
+      "url": "https://job-boards.greenhouse.io/monzo/jobs/8392368"
+    },
+    {
+      "company": "Monzo",
       "id": "a58eaf06e8240dd4",
       "location": "London",
       "posted_at": "2026-11-25T05:51:35-05:00",
@@ -3267,21 +3286,6 @@
   ],
   "items": [
     {
-      "company": "Monzo",
-      "id": "18dd9aec4580d536",
-      "location": "London",
-      "posted_at": "2026-11-25T05:51:09-05:00",
-      "regions": [
-        "europe"
-      ],
-      "remote": false,
-      "signal": "Sponsor visa",
-      "source": "ats:greenhouse",
-      "tags": [],
-      "title": "Senior Backend Engineer",
-      "url": "https://job-boards.greenhouse.io/monzo/jobs/8392368"
-    },
-    {
       "company": "N26",
       "id": "e3b3d2a187204534",
       "location": "Barcelona",
@@ -3825,7 +3829,7 @@
       "url": "https://jobs.ashbyhq.com/openai/a49dc6f5-752e-4c4b-9e48-1e73d6981220"
     }
   ],
-  "last_posted_at": "2026-12-04T03:44:28.020078+00:00",
+  "last_posted_at": "2026-12-04T13:50:43.464299+00:00",
   "posted": {
     "2026-11-20": 2,
     "2026-11-21": 2,
@@ -3840,6 +3844,6 @@
     "2026-11-30": 1,
     "2026-12-01": 1,
     "2026-12-03": 1,
-    "2026-12-04": 1
+    "2026-12-04": 2
   }
 }
