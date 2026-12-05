@@ -1,6 +1,25 @@
 {
   "history": [
     {
+      "company": "Samsara",
+      "id": "829e508666d152bd",
+      "location": "Remote - Germany",
+      "posted_at": "2026-11-26T06:51:47-05:00",
+      "published_at": "2026-12-05T19:28:43.465480+00:00",
+      "receipts": {
+        "telegram": "175"
+      },
+      "regions": [
+        "europe"
+      ],
+      "remote": true,
+      "signal": "Relocation assistance",
+      "source": "ats:greenhouse",
+      "tags": [],
+      "title": "Enterprise Core Sales Engineer - DACH",
+      "url": "https://www.samsara.com/company/careers/roles/8417297?gh_jid=8417297"
+    },
+    {
       "company": "Monzo",
       "id": "9c3baf85d8acf24d",
       "location": "UK",
@@ -3308,21 +3327,6 @@
   "items": [
     {
       "company": "Samsara",
-      "id": "829e508666d152bd",
-      "location": "Remote - Germany",
-      "posted_at": "2026-11-26T06:51:47-05:00",
-      "regions": [
-        "europe"
-      ],
-      "remote": true,
-      "signal": "Relocation assistance",
-      "source": "ats:greenhouse",
-      "tags": [],
-      "title": "Enterprise Core Sales Engineer - DACH",
-      "url": "https://www.samsara.com/company/careers/roles/8417297?gh_jid=8417297"
-    },
-    {
-      "company": "Samsara",
       "id": "1a04fa6007c9a1c7",
       "location": "Remote - France",
       "posted_at": "2026-11-26T06:46:14-05:00",
@@ -3784,7 +3788,7 @@
       "url": "https://above.teamtailor.com/jobs/8841424-senior-cmf-designer"
     }
   ],
-  "last_posted_at": "2026-12-05T11:21:14.490767+00:00",
+  "last_posted_at": "2026-12-05T19:28:43.465480+00:00",
   "posted": {
     "2026-11-21": 2,
     "2026-11-22": 2,
@@ -3799,6 +3803,6 @@
     "2026-12-01": 1,
     "2026-12-03": 1,
     "2026-12-04": 2,
-    "2026-12-05": 1
+    "2026-12-05": 2
   }
 }
