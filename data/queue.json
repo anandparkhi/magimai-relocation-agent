@@ -2,6 +2,27 @@
   "history": [
     {
       "company": "Monzo",
+      "id": "9c3baf85d8acf24d",
+      "location": "UK",
+      "posted_at": "2026-11-27T03:45:41+00:00",
+      "published_at": "2026-12-05T11:21:14.490767+00:00",
+      "receipts": {
+        "telegram": "174"
+      },
+      "regions": [
+        "europe"
+      ],
+      "remote": true,
+      "signal": "Sponsor visa",
+      "source": "jobicy",
+      "tags": [
+        "Data Science & Analytics"
+      ],
+      "title": "Senior Machine Learning Manager, Borrowing",
+      "url": "https://jobicy.com/jobs/157407-senior-machine-learning-manager-borrowing"
+    },
+    {
+      "company": "Monzo",
       "id": "18dd9aec4580d536",
       "location": "London",
       "posted_at": "2026-11-25T05:51:09-05:00",
@@ -3286,23 +3307,6 @@
   ],
   "items": [
     {
-      "company": "Monzo",
-      "id": "9c3baf85d8acf24d",
-      "location": "UK",
-      "posted_at": "2026-11-27T03:45:41+00:00",
-      "regions": [
-        "europe"
-      ],
-      "remote": true,
-      "signal": "Sponsor visa",
-      "source": "jobicy",
-      "tags": [
-        "Data Science & Analytics"
-      ],
-      "title": "Senior Machine Learning Manager, Borrowing",
-      "url": "https://jobicy.com/jobs/157407-senior-machine-learning-manager-borrowing"
-    },
-    {
       "company": "Samsara",
       "id": "829e508666d152bd",
       "location": "Remote - Germany",
@@ -3780,9 +3784,8 @@
       "url": "https://above.teamtailor.com/jobs/8841424-senior-cmf-designer"
     }
   ],
-  "last_posted_at": "2026-12-04T13:50:43.464299+00:00",
+  "last_posted_at": "2026-12-05T11:21:14.490767+00:00",
   "posted": {
-    "2026-11-20": 2,
     "2026-11-21": 2,
     "2026-11-22": 2,
     "2026-11-23": 2,
@@ -3795,6 +3798,7 @@
     "2026-11-30": 1,
     "2026-12-01": 1,
     "2026-12-03": 1,
-    "2026-12-04": 2
+    "2026-12-04": 2,
+    "2026-12-05": 1
   }
 }
