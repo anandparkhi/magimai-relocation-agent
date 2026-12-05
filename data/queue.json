@@ -3286,150 +3286,6 @@
   ],
   "items": [
     {
-      "company": "N26",
-      "id": "e3b3d2a187204534",
-      "location": "Barcelona",
-      "posted_at": "2026-11-25T04:09:11-05:00",
-      "regions": [
-        "europe"
-      ],
-      "remote": false,
-      "signal": "Relocation package",
-      "source": "ats:greenhouse",
-      "tags": [],
-      "title": "Associate Product Designer - Wealth building and Lending",
-      "url": "https://n26.com/en-eu/careers/positions/8355849?gh_jid=8355849"
-    },
-    {
-      "company": "N26",
-      "id": "8e68846600cade51",
-      "location": "Berlin",
-      "posted_at": "2026-11-25T03:41:32-05:00",
-      "regions": [
-        "europe"
-      ],
-      "remote": false,
-      "signal": "Relocation package",
-      "source": "ats:greenhouse",
-      "tags": [],
-      "title": "Senior Product Manager - Investments",
-      "url": "https://n26.com/en-eu/careers/positions/8416464?gh_jid=8416464"
-    },
-    {
-      "company": "N26",
-      "id": "8874a1bfd95c5a76",
-      "location": "Barcelona",
-      "posted_at": "2026-11-25T03:41:29-05:00",
-      "regions": [
-        "europe"
-      ],
-      "remote": false,
-      "signal": "Relocation package",
-      "source": "ats:greenhouse",
-      "tags": [],
-      "title": "Senior Product Manager - Investments",
-      "url": "https://n26.com/en-eu/careers/positions/8414039?gh_jid=8414039"
-    },
-    {
-      "company": "Neo Financial",
-      "id": "a784d195ef2da0ba",
-      "location": "Canada",
-      "posted_at": "2026-11-26T07:46:05+00:00",
-      "regions": [
-        "canada"
-      ],
-      "remote": true,
-      "signal": "Relocation support",
-      "source": "jobicy",
-      "tags": [
-        "Product & Operations"
-      ],
-      "title": "Technical Product Manager",
-      "url": "https://jobicy.com/jobs/164332-technical-product-manager-6"
-    },
-    {
-      "company": "Neo Financial",
-      "id": "1457e8e0de3dc4b6",
-      "location": "Canada",
-      "posted_at": "2026-11-26T07:45:17+00:00",
-      "regions": [
-        "canada"
-      ],
-      "remote": true,
-      "signal": "Relocation support",
-      "source": "jobicy",
-      "tags": [
-        "Software Engineering"
-      ],
-      "title": "Staff Software Developer",
-      "url": "https://jobicy.com/jobs/164325-staff-software-developer-3"
-    },
-    {
-      "company": "Focus Consulting LLC",
-      "id": "79b99ca1a1602cd4",
-      "location": "USA",
-      "posted_at": "2026-11-26T07:45:14+00:00",
-      "regions": [
-        "remote_us"
-      ],
-      "remote": true,
-      "signal": "Visa sponsorship",
-      "source": "jobicy",
-      "tags": [
-        "QA & Testing"
-      ],
-      "title": "Senior Test Software Engineer",
-      "url": "https://jobicy.com/jobs/164323-senior-test-software-engineer"
-    },
-    {
-      "company": "Pinterest",
-      "id": "1b3cb19f16ac1b59",
-      "location": "Singapore, SG",
-      "posted_at": "2026-11-26T00:10:52-05:00",
-      "regions": [
-        "singapore"
-      ],
-      "remote": false,
-      "signal": "Relocation assistance",
-      "source": "ats:greenhouse",
-      "tags": [],
-      "title": "Sr. Client Partner",
-      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8410813"
-    },
-    {
-      "company": "OpenAI",
-      "id": "1e36a0eec2e7d89d",
-      "location": "Paris, France",
-      "posted_at": "2026-11-25T17:05:07.261000+00:00",
-      "regions": [
-        "europe"
-      ],
-      "remote": true,
-      "signal": "Relocation assistance",
-      "source": "ats:ashby",
-      "tags": [
-        "Go To Market",
-        "Technical Success"
-      ],
-      "title": "Applied AI Architect, Large Enterprise",
-      "url": "https://jobs.ashbyhq.com/openai/f9818cd7-66b3-4d68-a354-868ea1ce976e"
-    },
-    {
-      "company": "N26",
-      "id": "28f50cef51de64d1",
-      "location": "Paris",
-      "posted_at": "2026-11-25T09:35:49-05:00",
-      "regions": [
-        "europe"
-      ],
-      "remote": false,
-      "signal": "Relocation package",
-      "source": "ats:greenhouse",
-      "tags": [],
-      "title": "AFC Senior Associate / SAR Delegate",
-      "url": "https://n26.com/en-eu/careers/positions/8414044?gh_jid=8414044"
-    },
-    {
       "company": "Monzo",
       "id": "9c3baf85d8acf24d",
       "location": "UK",
@@ -3827,6 +3683,101 @@
       ],
       "title": "Applied AI Engineer, Startups",
       "url": "https://jobs.ashbyhq.com/openai/a49dc6f5-752e-4c4b-9e48-1e73d6981220"
+    },
+    {
+      "company": "Prime Intellect",
+      "id": "f0e2d081e4b07c4d",
+      "location": "USA",
+      "posted_at": "2026-12-05T07:48:21+00:00",
+      "regions": [
+        "remote_us"
+      ],
+      "remote": true,
+      "signal": "Visa sponsorship",
+      "source": "jobicy",
+      "tags": [
+        "Software Engineering"
+      ],
+      "title": "Research Engineer - Distributed Training",
+      "url": "https://jobicy.com/jobs/167492-research-engineer-distributed-training"
+    },
+    {
+      "company": "Samsara",
+      "id": "c80f6c72f8230bf1",
+      "location": "Remote - US; USA",
+      "posted_at": "2026-12-04T17:58:33-05:00",
+      "regions": [
+        "remote_us"
+      ],
+      "remote": true,
+      "signal": "Relocation assistance",
+      "source": "ats:greenhouse",
+      "tags": [],
+      "title": "Engagement Services Manager",
+      "url": "https://www.samsara.com/company/careers/roles/8439709?gh_jid=8439709"
+    },
+    {
+      "company": "Pinterest",
+      "id": "3949f3a1d385528b",
+      "location": "San Francisco, CA, US; Remote, US",
+      "posted_at": "2026-12-04T13:53:59-05:00",
+      "regions": [
+        "remote_us"
+      ],
+      "remote": true,
+      "signal": "Relocation assistance",
+      "source": "ats:greenhouse",
+      "tags": [],
+      "title": "Compliance Lead",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8414366"
+    },
+    {
+      "company": "Samsara",
+      "id": "d388fc4b0f977949",
+      "location": "London - UK2",
+      "posted_at": "2026-12-04T09:15:37-05:00",
+      "regions": [
+        "europe"
+      ],
+      "remote": false,
+      "signal": "Relocation assistance",
+      "source": "ats:greenhouse",
+      "tags": [],
+      "title": "Sr. Workplace Coordinator UK",
+      "url": "https://www.samsara.com/company/careers/roles/8439397?gh_jid=8439397"
+    },
+    {
+      "company": "Affirm",
+      "id": "13034b4818048b00",
+      "location": "Remote Spain",
+      "posted_at": "2026-12-04T07:44:43-05:00",
+      "regions": [
+        "europe"
+      ],
+      "remote": true,
+      "signal": "Visa sponsorship",
+      "source": "ats:greenhouse",
+      "tags": [],
+      "title": "Senior Site Reliability Engineer (SRE & Platform Reliability)",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8218344003"
+    },
+    {
+      "company": "Above and Beyond Therapy",
+      "id": "16cdb2187fae6ffb",
+      "location": "",
+      "posted_at": "2026-12-04T10:56:18+01:00",
+      "regions": [
+        "europe"
+      ],
+      "remote": false,
+      "signal": "LLM: Work permit and relocation assistance explicitly mentioned",
+      "source": "ats:teamtailor",
+      "tags": [
+        "Physical Design",
+        "Industrial Design"
+      ],
+      "title": "Senior CMF Designer",
+      "url": "https://above.teamtailor.com/jobs/8841424-senior-cmf-designer"
     }
   ],
   "last_posted_at": "2026-12-04T13:50:43.464299+00:00",
