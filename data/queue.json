@@ -3326,21 +3326,6 @@
   ],
   "items": [
     {
-      "company": "Samsara",
-      "id": "1a04fa6007c9a1c7",
-      "location": "Remote - France",
-      "posted_at": "2026-11-26T06:46:14-05:00",
-      "regions": [
-        "europe"
-      ],
-      "remote": true,
-      "signal": "Relocation assistance",
-      "source": "ats:greenhouse",
-      "tags": [],
-      "title": "Enterprise Core Sales Engineer - France",
-      "url": "https://www.samsara.com/company/careers/roles/8417295?gh_jid=8417295"
-    },
-    {
       "company": "Monzo",
       "id": "74e4b986a760baa1",
       "location": "London",
@@ -3786,6 +3771,70 @@
       ],
       "title": "Senior CMF Designer",
       "url": "https://above.teamtailor.com/jobs/8841424-senior-cmf-designer"
+    },
+    {
+      "company": "Think Academy US",
+      "id": "be0e168eba8ca03a",
+      "location": "USA",
+      "posted_at": "2026-12-06T04:22:15+00:00",
+      "regions": [
+        "remote_us"
+      ],
+      "remote": true,
+      "signal": "Visa sponsorship",
+      "source": "jobicy",
+      "tags": [
+        "Education & E-learning"
+      ],
+      "title": "Full-Time Remote Math Teacher",
+      "url": "https://jobicy.com/jobs/167661-full-time-remote-math-teacher"
+    },
+    {
+      "company": "Think Academy US",
+      "id": "df8e1e12cd6d7dec",
+      "location": "USA",
+      "posted_at": "2026-12-06T04:22:07+00:00",
+      "regions": [
+        "remote_us"
+      ],
+      "remote": true,
+      "signal": "Visa sponsorship",
+      "source": "jobicy",
+      "tags": [
+        "Education & E-learning"
+      ],
+      "title": "Elementary School Math Teacher",
+      "url": "https://jobicy.com/jobs/167657-elementary-school-math-teacher"
+    },
+    {
+      "company": "Pinterest",
+      "id": "11d863f65d09084d",
+      "location": "Singapore, SG",
+      "posted_at": "2026-12-05T08:36:28-05:00",
+      "regions": [
+        "singapore"
+      ],
+      "remote": false,
+      "signal": "Relocation assistance",
+      "source": "ats:greenhouse",
+      "tags": [],
+      "title": "Sr  Client Account Manager (Entertainment App) - Greater China Region",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8450299"
+    },
+    {
+      "company": "Pinterest",
+      "id": "77390af8f7842c89",
+      "location": "Singapore, SG",
+      "posted_at": "2026-12-05T08:30:44-05:00",
+      "regions": [
+        "singapore"
+      ],
+      "remote": false,
+      "signal": "Relocation assistance",
+      "source": "ats:greenhouse",
+      "tags": [],
+      "title": "Senior Client Account Manager  (eCommerce) - Greater China Region",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8450284"
     }
   ],
   "last_posted_at": "2026-12-05T19:28:43.465480+00:00",
