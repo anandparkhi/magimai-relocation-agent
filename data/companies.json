@@ -216,6 +216,7 @@
       "careers_url": null,
       "name": "Above and Beyond Therapy",
       "regions": [
+        "europe",
         "remote_us"
       ],
       "source": "observed",
@@ -386,6 +387,17 @@
     },
     {
       "ats": "ashby",
+      "ats_token": "primeintellect",
+      "careers_url": null,
+      "name": "Prime Intellect",
+      "regions": [
+        "remote_us"
+      ],
+      "source": "observed",
+      "verified_by": []
+    },
+    {
+      "ats": "ashby",
       "ats_token": "ramp",
       "careers_url": null,
       "name": "Ramp",
@@ -503,6 +515,17 @@
       "verified_by": []
     },
     {
+      "ats": "ashby",
+      "ats_token": "vitalize",
+      "careers_url": null,
+      "name": "Vitalize",
+      "regions": [
+        "remote_us"
+      ],
+      "source": "observed",
+      "verified_by": []
+    },
+    {
       "ats": "greenhouse",
       "ats_token": "yipitdata",
       "careers_url": null,
@@ -514,5 +537,5 @@
       "verified_by": []
     }
   ],
-  "refreshed_at": "2026-11-29T08:12:20.108329+00:00"
+  "refreshed_at": "2026-12-06T08:26:43.387683+00:00"
 }
