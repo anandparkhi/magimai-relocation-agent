@@ -1,6 +1,27 @@
 {
   "history": [
     {
+      "company": "YipitData",
+      "id": "daf65ea90c8a2e50",
+      "location": "USA",
+      "posted_at": "2026-11-30T03:45:20+00:00",
+      "published_at": "2026-12-06T19:17:43.850371+00:00",
+      "receipts": {
+        "telegram": "177"
+      },
+      "regions": [
+        "remote_us"
+      ],
+      "remote": true,
+      "signal": "Visa sponsorship",
+      "source": "jobicy",
+      "tags": [
+        "Sales"
+      ],
+      "title": "Senior Business Development Executive - Quant Sales",
+      "url": "https://jobicy.com/jobs/157756-senior-business-development-executive-quant-sales"
+    },
+    {
       "company": "Monzo",
       "id": "74e4b986a760baa1",
       "location": "London",
@@ -3345,23 +3366,6 @@
   ],
   "items": [
     {
-      "company": "YipitData",
-      "id": "daf65ea90c8a2e50",
-      "location": "USA",
-      "posted_at": "2026-11-30T03:45:20+00:00",
-      "regions": [
-        "remote_us"
-      ],
-      "remote": true,
-      "signal": "Visa sponsorship",
-      "source": "jobicy",
-      "tags": [
-        "Sales"
-      ],
-      "title": "Senior Business Development Executive - Quant Sales",
-      "url": "https://jobicy.com/jobs/157756-senior-business-development-executive-quant-sales"
-    },
-    {
       "company": "OpenAI",
       "id": "63bf2bebbbeea6fe",
       "location": "Dublin, Ireland",
@@ -3841,7 +3845,7 @@
       "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8450284"
     }
   ],
-  "last_posted_at": "2026-12-06T11:12:19.575805+00:00",
+  "last_posted_at": "2026-12-06T19:17:43.850371+00:00",
   "posted": {
     "2026-11-22": 2,
     "2026-11-23": 2,
@@ -3856,6 +3860,6 @@
     "2026-12-03": 1,
     "2026-12-04": 2,
     "2026-12-05": 2,
-    "2026-12-06": 1
+    "2026-12-06": 2
   }
 }
