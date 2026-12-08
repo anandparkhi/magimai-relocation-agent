@@ -1,6 +1,25 @@
 {
   "history": [
     {
+      "company": "N26",
+      "id": "407aba43813e15b2",
+      "location": "Madrid",
+      "posted_at": "2026-12-01T10:12:18-05:00",
+      "published_at": "2026-12-08T13:48:58.822203+00:00",
+      "receipts": {
+        "telegram": "180"
+      },
+      "regions": [
+        "europe"
+      ],
+      "remote": false,
+      "signal": "Relocation package",
+      "source": "ats:greenhouse",
+      "tags": [],
+      "title": "Compliance and Prevention Associate (Complaints Management) (Fluent German)",
+      "url": "https://n26.com/en-eu/careers/positions/8433551?gh_jid=8433551"
+    },
+    {
       "company": "OpenAI",
       "id": "31e6f52eb1a16dab",
       "location": "Munich, Germany",
@@ -3410,21 +3429,6 @@
   ],
   "items": [
     {
-      "company": "N26",
-      "id": "407aba43813e15b2",
-      "location": "Madrid",
-      "posted_at": "2026-12-01T10:12:18-05:00",
-      "regions": [
-        "europe"
-      ],
-      "remote": false,
-      "signal": "Relocation package",
-      "source": "ats:greenhouse",
-      "tags": [],
-      "title": "Compliance and Prevention Associate (Complaints Management) (Fluent German)",
-      "url": "https://n26.com/en-eu/careers/positions/8433551?gh_jid=8433551"
-    },
-    {
       "company": "Samsara",
       "id": "670dbdf202c88fcd",
       "location": "France,  Germany,  Netherlands,  UK",
@@ -4025,7 +4029,7 @@
       "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8430338"
     }
   ],
-  "last_posted_at": "2026-12-08T02:30:30.376671+00:00",
+  "last_posted_at": "2026-12-08T13:48:58.822203+00:00",
   "posted": {
     "2026-11-24": 1,
     "2026-11-25": 2,
@@ -4040,6 +4044,6 @@
     "2026-12-05": 2,
     "2026-12-06": 2,
     "2026-12-07": 1,
-    "2026-12-08": 1
+    "2026-12-08": 2
   }
 }
