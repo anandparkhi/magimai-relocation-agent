@@ -1,20 +1,5 @@
 [
   {
-    "company": "N26",
-    "id": "407aba43813e15b2",
-    "location": "Madrid",
-    "posted_at": "2026-12-01T10:12:18-05:00",
-    "regions": [
-      "europe"
-    ],
-    "remote": false,
-    "signal": "Relocation package",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "Compliance and Prevention Associate (Complaints Management) (Fluent German)",
-    "url": "https://n26.com/en-eu/careers/positions/8433551?gh_jid=8433551"
-  },
-  {
     "company": "Samsara",
     "id": "670dbdf202c88fcd",
     "location": "France,  Germany,  Netherlands,  UK",
@@ -522,89 +507,138 @@
     "url": "https://jobicy.com/jobs/167822-member-of-technical-staff-gpu-infrastructure"
   },
   {
-    "title": "Lead, Technology Strategy & Execution",
     "company": "N26",
-    "url": "https://n26.com/en-eu/careers/positions/8420311?gh_jid=8420311",
+    "id": "05797abe5f69f88a",
     "location": "Berlin",
     "posted_at": "2026-12-08T05:20:38-05:00",
-    "source": "ats:greenhouse",
-    "remote": false,
-    "tags": [],
     "regions": [
       "europe"
     ],
+    "remote": false,
     "signal": "Relocation package",
-    "id": "05797abe5f69f88a"
+    "source": "ats:greenhouse",
+    "tags": [],
+    "title": "Lead, Technology Strategy & Execution",
+    "url": "https://n26.com/en-eu/careers/positions/8420311?gh_jid=8420311"
   },
   {
-    "title": "Head of Business Internal Audit",
     "company": "N26",
-    "url": "https://n26.com/en-eu/careers/positions/8462206?gh_jid=8462206",
+    "id": "742eaf97b1088226",
     "location": "Berlin",
     "posted_at": "2026-12-08T04:36:08-05:00",
-    "source": "ats:greenhouse",
-    "remote": false,
-    "tags": [],
     "regions": [
       "europe"
     ],
+    "remote": false,
     "signal": "Relocation package",
-    "id": "742eaf97b1088226"
+    "source": "ats:greenhouse",
+    "tags": [],
+    "title": "Head of Business Internal Audit",
+    "url": "https://n26.com/en-eu/careers/positions/8462206?gh_jid=8462206"
   },
   {
-    "title": "Client Partner, UK Mid-Market",
     "company": "Pinterest",
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8456541",
+    "id": "227d65f56663d198",
     "location": "Dublin, IE",
     "posted_at": "2026-12-08T04:14:27-05:00",
-    "source": "ats:greenhouse",
-    "remote": false,
-    "tags": [],
     "regions": [
       "europe"
     ],
+    "remote": false,
     "signal": "Relocation assistance",
-    "id": "227d65f56663d198"
+    "source": "ats:greenhouse",
+    "tags": [],
+    "title": "Client Partner, UK Mid-Market",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8456541"
   },
   {
-    "title": "Deployment Lead - UAE",
     "company": "OpenAI",
-    "url": "https://jobs.ashbyhq.com/openai/fab04f0a-42b2-4a96-9f03-db4819b5acd7",
+    "id": "5af7b1ccfac91043",
     "location": "Abu Dhabi, UAE",
     "posted_at": "2026-12-07T23:30:37.664000+00:00",
-    "source": "ats:ashby",
+    "regions": [
+      "uae"
+    ],
     "remote": true,
+    "signal": "Relocation assistance",
+    "source": "ats:ashby",
     "tags": [
       "Forward Deployed Engineering",
       "Forward Deployed Engineering"
     ],
-    "regions": [
-      "uae"
-    ],
-    "signal": "Relocation assistance",
-    "id": "5af7b1ccfac91043"
+    "title": "Deployment Lead - UAE",
+    "url": "https://jobs.ashbyhq.com/openai/fab04f0a-42b2-4a96-9f03-db4819b5acd7"
   },
   {
-    "title": "Director, Technical Program Management",
     "company": "Pinterest",
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7494656",
+    "id": "1ed6d13d9c8d7c6b",
     "location": "San Francisco, CA, US; Remote, US",
     "posted_at": "2026-12-07T18:06:02-05:00",
-    "source": "ats:greenhouse",
-    "remote": true,
-    "tags": [],
     "regions": [
       "remote_us"
     ],
+    "remote": true,
     "signal": "Relocation assistance",
-    "id": "1ed6d13d9c8d7c6b"
+    "source": "ats:greenhouse",
+    "tags": [],
+    "title": "Director, Technical Program Management",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7494656"
   },
   {
-    "title": "Director of Product Management, Safety",
     "company": "Pinterest",
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8430338",
+    "id": "7efadb0adaff4c56",
     "location": "San Francisco, CA, US; Seattle, WA, US; Remote, US",
     "posted_at": "2026-12-07T15:42:00-05:00",
+    "regions": [
+      "remote_us"
+    ],
+    "remote": true,
+    "signal": "Relocation assistance",
+    "source": "ats:greenhouse",
+    "tags": [],
+    "title": "Director of Product Management, Safety",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8430338"
+  },
+  {
+    "title": "Applied AI Architect, Public Sector (State & Local Government)",
+    "company": "Anthropic",
+    "url": "https://jobicy.com/jobs/168212-applied-ai-architect-public-sector-state-local-government",
+    "location": "USA",
+    "posted_at": "2026-12-09T12:03:06+00:00",
+    "source": "jobicy",
+    "remote": true,
+    "tags": [
+      "Sales"
+    ],
+    "regions": [
+      "remote_us"
+    ],
+    "signal": "Visa sponsorship",
+    "id": "d33b69c49ad0c63b"
+  },
+  {
+    "title": "Applied AI Architect, Public Sector (GovTech)",
+    "company": "Anthropic",
+    "url": "https://jobicy.com/jobs/168206-applied-ai-architect-public-sector-govtech",
+    "location": "USA",
+    "posted_at": "2026-12-09T12:02:53+00:00",
+    "source": "jobicy",
+    "remote": true,
+    "tags": [
+      "Sales"
+    ],
+    "regions": [
+      "remote_us"
+    ],
+    "signal": "Visa sponsorship",
+    "id": "719a0b20d6d98227"
+  },
+  {
+    "title": "Sr. Staff Machine Learning Engineer, Growth Science",
+    "company": "Pinterest",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8464429",
+    "location": "San Francisco, CA, US; Remote, US",
+    "posted_at": "2026-12-08T17:13:00-05:00",
     "source": "ats:greenhouse",
     "remote": true,
     "tags": [],
@@ -612,7 +646,56 @@
       "remote_us"
     ],
     "signal": "Relocation assistance",
-    "id": "7efadb0adaff4c56"
+    "id": "cdab2972409421a9"
+  },
+  {
+    "title": "Sr. Software Engineer, Big Data, tvScientific",
+    "company": "Pinterest",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8402429",
+    "location": "San Francisco, CA, US; Remote, US",
+    "posted_at": "2026-12-08T14:20:39-05:00",
+    "source": "ats:greenhouse",
+    "remote": true,
+    "tags": [],
+    "regions": [
+      "remote_us"
+    ],
+    "signal": "Relocation assistance",
+    "id": "85cafe152434bff8"
+  },
+  {
+    "title": "Lead, Technology Strategy & Execution",
+    "company": "N26",
+    "url": "https://n26.com/en-eu/careers/positions/8463000?gh_jid=8463000",
+    "location": "Barcelona",
+    "posted_at": "2026-12-08T09:13:25-05:00",
+    "source": "ats:greenhouse",
+    "remote": false,
+    "tags": [],
+    "regions": [
+      "europe"
+    ],
+    "signal": "Relocation package",
+    "id": "ddf38061d8e80312"
+  },
+  {
+    "company": "N26",
+    "id": "407aba43813e15b2",
+    "location": "Madrid",
+    "posted_at": "2026-12-01T10:12:18-05:00",
+    "published_at": "2026-12-08T13:48:58.822203+00:00",
+    "receipts": {
+      "telegram": "180"
+    },
+    "regions": [
+      "europe"
+    ],
+    "remote": false,
+    "signal": "Relocation package",
+    "source": "ats:greenhouse",
+    "tags": [],
+    "title": "Compliance and Prevention Associate (Complaints Management) (Fluent German)",
+    "url": "https://n26.com/en-eu/careers/positions/8433551?gh_jid=8433551"
   },
   {
     "company": "OpenAI",
@@ -1586,24 +1669,5 @@
     "tags": [],
     "title": "Staff Machine Learning Engineer, Homefeed",
     "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8279563"
-  },
-  {
-    "company": "Pinterest",
-    "id": "b684253991cfe6b1",
-    "location": "Singapore, SG",
-    "posted_at": "2026-11-02T02:29:32-05:00",
-    "published_at": "2026-11-10T10:37:47.232714+00:00",
-    "receipts": {
-      "telegram": "130"
-    },
-    "regions": [
-      "singapore"
-    ],
-    "remote": false,
-    "signal": "Relocation assistance",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "Sr. Technical Program Manager",
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8016646"
   }
 ]
