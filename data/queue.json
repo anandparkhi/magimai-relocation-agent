@@ -1,6 +1,27 @@
 {
   "history": [
     {
+      "company": "Samsara",
+      "id": "670dbdf202c88fcd",
+      "location": "France,  Germany,  Netherlands,  UK",
+      "posted_at": "2026-12-01T10:29:03+00:00",
+      "published_at": "2026-12-09T15:45:26.878480+00:00",
+      "receipts": {
+        "telegram": "181"
+      },
+      "regions": [
+        "europe"
+      ],
+      "remote": true,
+      "signal": "Relocation assistance",
+      "source": "jobicy",
+      "tags": [
+        "Business Development"
+      ],
+      "title": "Outbound Account Development Representative - BeNeLux",
+      "url": "https://jobicy.com/jobs/165302-outbound-account-development-representative-benelux"
+    },
+    {
       "company": "N26",
       "id": "407aba43813e15b2",
       "location": "Madrid",
@@ -3429,23 +3450,6 @@
   ],
   "items": [
     {
-      "company": "Samsara",
-      "id": "670dbdf202c88fcd",
-      "location": "France,  Germany,  Netherlands,  UK",
-      "posted_at": "2026-12-01T10:29:03+00:00",
-      "regions": [
-        "europe"
-      ],
-      "remote": true,
-      "signal": "Relocation assistance",
-      "source": "jobicy",
-      "tags": [
-        "Business Development"
-      ],
-      "title": "Outbound Account Development Representative - BeNeLux",
-      "url": "https://jobicy.com/jobs/165302-outbound-account-development-representative-benelux"
-    },
-    {
       "company": "Monzo",
       "id": "3c3ec8571d22a200",
       "location": "UK",
@@ -4108,9 +4112,8 @@
       "url": "https://n26.com/en-eu/careers/positions/8463000?gh_jid=8463000"
     }
   ],
-  "last_posted_at": "2026-12-08T13:48:58.822203+00:00",
+  "last_posted_at": "2026-12-09T15:45:26.878480+00:00",
   "posted": {
-    "2026-11-24": 1,
     "2026-11-25": 2,
     "2026-11-26": 2,
     "2026-11-27": 2,
@@ -4123,6 +4126,7 @@
     "2026-12-05": 2,
     "2026-12-06": 2,
     "2026-12-07": 1,
-    "2026-12-08": 2
+    "2026-12-08": 2,
+    "2026-12-09": 1
   }
 }
