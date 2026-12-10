@@ -1,6 +1,28 @@
 {
   "history": [
     {
+      "company": "OpenAI",
+      "id": "bbe87af8ba147b66",
+      "location": "US - Remote",
+      "posted_at": "2026-12-02T20:12:26.895000+00:00",
+      "published_at": "2026-12-10T17:30:01.246542+00:00",
+      "receipts": {
+        "telegram": "182"
+      },
+      "regions": [
+        "remote_us"
+      ],
+      "remote": true,
+      "signal": "Relocation assistance",
+      "source": "ats:ashby",
+      "tags": [
+        "Go To Market",
+        "Account Associates"
+      ],
+      "title": "Account Associate - Austin",
+      "url": "https://jobs.ashbyhq.com/openai/87f5a624-fc66-4bc0-91f5-9cc51acc7829"
+    },
+    {
       "company": "Samsara",
       "id": "670dbdf202c88fcd",
       "location": "France,  Germany,  Netherlands,  UK",
@@ -3450,24 +3472,6 @@
   ],
   "items": [
     {
-      "company": "OpenAI",
-      "id": "bbe87af8ba147b66",
-      "location": "US - Remote",
-      "posted_at": "2026-12-02T20:12:26.895000+00:00",
-      "regions": [
-        "remote_us"
-      ],
-      "remote": true,
-      "signal": "Relocation assistance",
-      "source": "ats:ashby",
-      "tags": [
-        "Go To Market",
-        "Account Associates"
-      ],
-      "title": "Account Associate - Austin",
-      "url": "https://jobs.ashbyhq.com/openai/87f5a624-fc66-4bc0-91f5-9cc51acc7829"
-    },
-    {
       "company": "Samsara",
       "id": "bb6e41c8442e6daa",
       "location": "Remote - US",
@@ -4190,9 +4194,8 @@
       "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8399949"
     }
   ],
-  "last_posted_at": "2026-12-09T15:45:26.878480+00:00",
+  "last_posted_at": "2026-12-10T17:30:01.246542+00:00",
   "posted": {
-    "2026-11-25": 2,
     "2026-11-26": 2,
     "2026-11-27": 2,
     "2026-11-28": 2,
@@ -4205,6 +4208,7 @@
     "2026-12-06": 2,
     "2026-12-07": 1,
     "2026-12-08": 2,
-    "2026-12-09": 1
+    "2026-12-09": 1,
+    "2026-12-10": 1
   }
 }
