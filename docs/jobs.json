@@ -1,84 +1,5 @@
 [
   {
-    "company": "Samsara",
-    "id": "670dbdf202c88fcd",
-    "location": "France,  Germany,  Netherlands,  UK",
-    "posted_at": "2026-12-01T10:29:03+00:00",
-    "regions": [
-      "europe"
-    ],
-    "remote": true,
-    "signal": "Relocation assistance",
-    "source": "jobicy",
-    "tags": [
-      "Business Development"
-    ],
-    "title": "Outbound Account Development Representative - BeNeLux",
-    "url": "https://jobicy.com/jobs/165302-outbound-account-development-representative-benelux"
-  },
-  {
-    "company": "Monzo",
-    "id": "3c3ec8571d22a200",
-    "location": "UK",
-    "posted_at": "2026-12-01T10:25:08+00:00",
-    "regions": [
-      "europe"
-    ],
-    "remote": true,
-    "signal": "Sponsor visa",
-    "source": "jobicy",
-    "tags": [
-      "Data Science & Analytics"
-    ],
-    "title": "Senior Data Scientist",
-    "url": "https://jobicy.com/jobs/165297-senior-data-scientist-10"
-  },
-  {
-    "company": "Samsara",
-    "id": "c5955f0de498ec14",
-    "location": "Remote - Netherlands",
-    "posted_at": "2026-12-01T05:03:51-05:00",
-    "regions": [
-      "europe"
-    ],
-    "remote": true,
-    "signal": "Visa sponsorship",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "Outbound Account Development Representative - BeNeLux",
-    "url": "https://www.samsara.com/company/careers/roles/8392962?gh_jid=8392962"
-  },
-  {
-    "company": "Pinterest",
-    "id": "4f32dff0e3cfed06",
-    "location": "San Francisco, CA, US; Seattle, WA, US; Remote, US",
-    "posted_at": "2026-11-30T15:57:46-05:00",
-    "regions": [
-      "remote_us"
-    ],
-    "remote": true,
-    "signal": "Relocation assistance",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "Staff Product Manager, Privacy",
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8357828"
-  },
-  {
-    "company": "Pinterest",
-    "id": "b8fcd43e0340bb77",
-    "location": "San Francisco, CA, US; Remote, US",
-    "posted_at": "2026-11-30T12:55:28-05:00",
-    "regions": [
-      "remote_us"
-    ],
-    "remote": true,
-    "signal": "Relocation assistance",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "Lead Ads Product Marketing Manager, RMNs & CPG",
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8219728"
-  },
-  {
     "company": "OpenAI",
     "id": "bbe87af8ba147b66",
     "location": "US - Remote",
@@ -600,75 +521,105 @@
     "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8430338"
   },
   {
-    "title": "Applied AI Architect, Public Sector (State & Local Government)",
     "company": "Anthropic",
-    "url": "https://jobicy.com/jobs/168212-applied-ai-architect-public-sector-state-local-government",
+    "id": "d33b69c49ad0c63b",
     "location": "USA",
     "posted_at": "2026-12-09T12:03:06+00:00",
-    "source": "jobicy",
-    "remote": true,
-    "tags": [
-      "Sales"
-    ],
     "regions": [
       "remote_us"
     ],
+    "remote": true,
     "signal": "Visa sponsorship",
-    "id": "d33b69c49ad0c63b"
+    "source": "jobicy",
+    "tags": [
+      "Sales"
+    ],
+    "title": "Applied AI Architect, Public Sector (State & Local Government)",
+    "url": "https://jobicy.com/jobs/168212-applied-ai-architect-public-sector-state-local-government"
   },
   {
-    "title": "Applied AI Architect, Public Sector (GovTech)",
     "company": "Anthropic",
-    "url": "https://jobicy.com/jobs/168206-applied-ai-architect-public-sector-govtech",
+    "id": "719a0b20d6d98227",
     "location": "USA",
     "posted_at": "2026-12-09T12:02:53+00:00",
-    "source": "jobicy",
+    "regions": [
+      "remote_us"
+    ],
     "remote": true,
+    "signal": "Visa sponsorship",
+    "source": "jobicy",
     "tags": [
       "Sales"
     ],
-    "regions": [
-      "remote_us"
-    ],
-    "signal": "Visa sponsorship",
-    "id": "719a0b20d6d98227"
+    "title": "Applied AI Architect, Public Sector (GovTech)",
+    "url": "https://jobicy.com/jobs/168206-applied-ai-architect-public-sector-govtech"
   },
   {
-    "title": "Sr. Staff Machine Learning Engineer, Growth Science",
     "company": "Pinterest",
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8464429",
+    "id": "cdab2972409421a9",
     "location": "San Francisco, CA, US; Remote, US",
     "posted_at": "2026-12-08T17:13:00-05:00",
-    "source": "ats:greenhouse",
-    "remote": true,
-    "tags": [],
     "regions": [
       "remote_us"
     ],
+    "remote": true,
     "signal": "Relocation assistance",
-    "id": "cdab2972409421a9"
+    "source": "ats:greenhouse",
+    "tags": [],
+    "title": "Sr. Staff Machine Learning Engineer, Growth Science",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8464429"
   },
   {
-    "title": "Sr. Software Engineer, Big Data, tvScientific",
     "company": "Pinterest",
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8402429",
+    "id": "85cafe152434bff8",
     "location": "San Francisco, CA, US; Remote, US",
     "posted_at": "2026-12-08T14:20:39-05:00",
+    "regions": [
+      "remote_us"
+    ],
+    "remote": true,
+    "signal": "Relocation assistance",
+    "source": "ats:greenhouse",
+    "tags": [],
+    "title": "Sr. Software Engineer, Big Data, tvScientific",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8402429"
+  },
+  {
+    "company": "N26",
+    "id": "ddf38061d8e80312",
+    "location": "Barcelona",
+    "posted_at": "2026-12-08T09:13:25-05:00",
+    "regions": [
+      "europe"
+    ],
+    "remote": false,
+    "signal": "Relocation package",
+    "source": "ats:greenhouse",
+    "tags": [],
+    "title": "Lead, Technology Strategy & Execution",
+    "url": "https://n26.com/en-eu/careers/positions/8463000?gh_jid=8463000"
+  },
+  {
+    "title": "Staff Machine Learning Engineer (Credit International ML)",
+    "company": "Affirm",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8231488003",
+    "location": "Remote Spain",
+    "posted_at": "2026-12-10T09:43:39-05:00",
     "source": "ats:greenhouse",
     "remote": true,
     "tags": [],
     "regions": [
-      "remote_us"
+      "europe"
     ],
-    "signal": "Relocation assistance",
-    "id": "85cafe152434bff8"
+    "signal": "Visa sponsorship",
+    "id": "04edbca8d047d5ff"
   },
   {
-    "title": "Lead, Technology Strategy & Execution",
+    "title": "Sanctions Operations Analyst",
     "company": "N26",
-    "url": "https://n26.com/en-eu/careers/positions/8463000?gh_jid=8463000",
-    "location": "Barcelona",
-    "posted_at": "2026-12-08T09:13:25-05:00",
+    "url": "https://n26.com/en-eu/careers/positions/8456046?gh_jid=8456046",
+    "location": "Madrid",
+    "posted_at": "2026-12-10T09:39:56-05:00",
     "source": "ats:greenhouse",
     "remote": false,
     "tags": [],
@@ -676,7 +627,138 @@
       "europe"
     ],
     "signal": "Relocation package",
-    "id": "ddf38061d8e80312"
+    "id": "f9e268d67b2a4c0f"
+  },
+  {
+    "title": "GTM Recruiter",
+    "company": "Roboflow",
+    "url": "https://jobicy.com/jobs/168337-gtm-recruiter-2",
+    "location": "USA",
+    "posted_at": "2026-12-10T12:14:02+00:00",
+    "source": "jobicy",
+    "remote": true,
+    "tags": [
+      "HR & Recruiting"
+    ],
+    "regions": [
+      "remote_us"
+    ],
+    "signal": "Relocation bonus",
+    "id": "d624f65035d7df05"
+  },
+  {
+    "title": "Senior Credit Analyst, Credit Decisioning Platform",
+    "company": "Monzo",
+    "url": "https://job-boards.greenhouse.io/monzo/jobs/8472795",
+    "location": "London; Remote (UK)",
+    "posted_at": "2026-12-10T06:46:01-05:00",
+    "source": "ats:greenhouse",
+    "remote": true,
+    "tags": [],
+    "regions": [
+      "europe"
+    ],
+    "signal": "Sponsor visa",
+    "id": "21901e270ef2f4fe"
+  },
+  {
+    "title": "Enterprise Account Associate - EMEA",
+    "company": "OpenAI",
+    "url": "https://jobs.ashbyhq.com/openai/a87671c9-0960-4be9-a9be-028e41bfb60e",
+    "location": "London, UK",
+    "posted_at": "2026-12-10T09:41:30.668000+00:00",
+    "source": "ats:ashby",
+    "remote": true,
+    "tags": [
+      "Go To Market",
+      "Sales"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "signal": "Relocation assistance",
+    "id": "68173acd432e52de"
+  },
+  {
+    "title": "Fraud Investigations Analyst",
+    "company": "N26",
+    "url": "https://n26.com/en-eu/careers/positions/8456048?gh_jid=8456048",
+    "location": "Madrid, Spain",
+    "posted_at": "2026-12-10T04:20:32-05:00",
+    "source": "ats:greenhouse",
+    "remote": false,
+    "tags": [],
+    "regions": [
+      "europe"
+    ],
+    "signal": "Relocation package",
+    "id": "131a25cd7019c94c"
+  },
+  {
+    "title": "Sr. Counsel",
+    "company": "Pinterest",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8413811",
+    "location": "San Francisco, CA, US; Remote, US",
+    "posted_at": "2026-12-09T16:29:02-05:00",
+    "source": "ats:greenhouse",
+    "remote": true,
+    "tags": [],
+    "regions": [
+      "remote_us"
+    ],
+    "signal": "Relocation assistance",
+    "id": "a0035dc7b6d59eef"
+  },
+  {
+    "title": "Director, Sales SMB",
+    "company": "Pinterest",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8430273",
+    "location": "Dublin, IE",
+    "posted_at": "2026-12-09T12:00:45-05:00",
+    "source": "ats:greenhouse",
+    "remote": false,
+    "tags": [],
+    "regions": [
+      "europe"
+    ],
+    "signal": "Relocation assistance",
+    "id": "28900cb25f9e9e3f"
+  },
+  {
+    "title": "Engineering Manager II, Observability",
+    "company": "Pinterest",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8399949",
+    "location": "San Francisco, CA, US; Remote, US",
+    "posted_at": "2026-12-07T14:07:24-05:00",
+    "source": "ats:greenhouse",
+    "remote": true,
+    "tags": [],
+    "regions": [
+      "remote_us"
+    ],
+    "signal": "Relocation assistance",
+    "id": "cf6fa63febc2fa96"
+  },
+  {
+    "company": "Samsara",
+    "id": "670dbdf202c88fcd",
+    "location": "France,  Germany,  Netherlands,  UK",
+    "posted_at": "2026-12-01T10:29:03+00:00",
+    "published_at": "2026-12-09T15:45:26.878480+00:00",
+    "receipts": {
+      "telegram": "181"
+    },
+    "regions": [
+      "europe"
+    ],
+    "remote": true,
+    "signal": "Relocation assistance",
+    "source": "jobicy",
+    "tags": [
+      "Business Development"
+    ],
+    "title": "Outbound Account Development Representative - BeNeLux",
+    "url": "https://jobicy.com/jobs/165302-outbound-account-development-representative-benelux"
   },
   {
     "company": "N26",
@@ -1650,24 +1732,5 @@
     "tags": [],
     "title": "Platform Engineer",
     "url": "https://job-boards.greenhouse.io/catawiki/jobs/8346093"
-  },
-  {
-    "company": "Pinterest",
-    "id": "d90493ed5a7cb0cf",
-    "location": "San Francisco, CA, US; Remote, US",
-    "posted_at": "2026-11-02T14:18:48-05:00",
-    "published_at": "2026-11-10T18:12:58.529072+00:00",
-    "receipts": {
-      "telegram": "131"
-    },
-    "regions": [
-      "remote_us"
-    ],
-    "remote": true,
-    "signal": "Relocation assistance",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "Staff Machine Learning Engineer, Homefeed",
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8279563"
   }
 ]
