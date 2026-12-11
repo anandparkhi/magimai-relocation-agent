@@ -1,23 +1,5 @@
 [
   {
-    "company": "OpenAI",
-    "id": "bbe87af8ba147b66",
-    "location": "US - Remote",
-    "posted_at": "2026-12-02T20:12:26.895000+00:00",
-    "regions": [
-      "remote_us"
-    ],
-    "remote": true,
-    "signal": "Relocation assistance",
-    "source": "ats:ashby",
-    "tags": [
-      "Go To Market",
-      "Account Associates"
-    ],
-    "title": "Account Associate - Austin",
-    "url": "https://jobs.ashbyhq.com/openai/87f5a624-fc66-4bc0-91f5-9cc51acc7829"
-  },
-  {
     "company": "Samsara",
     "id": "bb6e41c8442e6daa",
     "location": "Remote - US",
@@ -31,23 +13,6 @@
     "tags": [],
     "title": "Creative Director",
     "url": "https://www.samsara.com/company/careers/roles/8325219?gh_jid=8325219"
-  },
-  {
-    "company": "YipitData",
-    "id": "a60f75244d66330b",
-    "location": "USA",
-    "posted_at": "2026-12-02T12:30:01+00:00",
-    "regions": [
-      "remote_us"
-    ],
-    "remote": true,
-    "signal": "Visa sponsorship",
-    "source": "jobicy",
-    "tags": [
-      "Data Science & Analytics"
-    ],
-    "title": "MedTech Data Lead",
-    "url": "https://jobicy.com/jobs/165459-medtech-data-lead"
   },
   {
     "company": "Pinterest",
@@ -600,121 +565,151 @@
     "url": "https://n26.com/en-eu/careers/positions/8463000?gh_jid=8463000"
   },
   {
-    "title": "Staff Machine Learning Engineer (Credit International ML)",
     "company": "Affirm",
-    "url": "https://job-boards.greenhouse.io/affirm/jobs/8231488003",
+    "id": "04edbca8d047d5ff",
     "location": "Remote Spain",
     "posted_at": "2026-12-10T09:43:39-05:00",
-    "source": "ats:greenhouse",
-    "remote": true,
-    "tags": [],
     "regions": [
       "europe"
     ],
+    "remote": true,
     "signal": "Visa sponsorship",
-    "id": "04edbca8d047d5ff"
+    "source": "ats:greenhouse",
+    "tags": [],
+    "title": "Staff Machine Learning Engineer (Credit International ML)",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8231488003"
   },
   {
-    "title": "Sanctions Operations Analyst",
     "company": "N26",
-    "url": "https://n26.com/en-eu/careers/positions/8456046?gh_jid=8456046",
+    "id": "f9e268d67b2a4c0f",
     "location": "Madrid",
     "posted_at": "2026-12-10T09:39:56-05:00",
-    "source": "ats:greenhouse",
-    "remote": false,
-    "tags": [],
     "regions": [
       "europe"
     ],
+    "remote": false,
     "signal": "Relocation package",
-    "id": "f9e268d67b2a4c0f"
+    "source": "ats:greenhouse",
+    "tags": [],
+    "title": "Sanctions Operations Analyst",
+    "url": "https://n26.com/en-eu/careers/positions/8456046?gh_jid=8456046"
   },
   {
-    "title": "GTM Recruiter",
     "company": "Roboflow",
-    "url": "https://jobicy.com/jobs/168337-gtm-recruiter-2",
+    "id": "d624f65035d7df05",
     "location": "USA",
     "posted_at": "2026-12-10T12:14:02+00:00",
-    "source": "jobicy",
-    "remote": true,
-    "tags": [
-      "HR & Recruiting"
-    ],
     "regions": [
       "remote_us"
     ],
+    "remote": true,
     "signal": "Relocation bonus",
-    "id": "d624f65035d7df05"
+    "source": "jobicy",
+    "tags": [
+      "HR & Recruiting"
+    ],
+    "title": "GTM Recruiter",
+    "url": "https://jobicy.com/jobs/168337-gtm-recruiter-2"
   },
   {
-    "title": "Senior Credit Analyst, Credit Decisioning Platform",
     "company": "Monzo",
-    "url": "https://job-boards.greenhouse.io/monzo/jobs/8472795",
+    "id": "21901e270ef2f4fe",
     "location": "London; Remote (UK)",
     "posted_at": "2026-12-10T06:46:01-05:00",
-    "source": "ats:greenhouse",
-    "remote": true,
-    "tags": [],
     "regions": [
       "europe"
     ],
+    "remote": true,
     "signal": "Sponsor visa",
-    "id": "21901e270ef2f4fe"
+    "source": "ats:greenhouse",
+    "tags": [],
+    "title": "Senior Credit Analyst, Credit Decisioning Platform",
+    "url": "https://job-boards.greenhouse.io/monzo/jobs/8472795"
   },
   {
-    "title": "Enterprise Account Associate - EMEA",
     "company": "OpenAI",
-    "url": "https://jobs.ashbyhq.com/openai/a87671c9-0960-4be9-a9be-028e41bfb60e",
+    "id": "68173acd432e52de",
     "location": "London, UK",
     "posted_at": "2026-12-10T09:41:30.668000+00:00",
-    "source": "ats:ashby",
+    "regions": [
+      "europe"
+    ],
     "remote": true,
+    "signal": "Relocation assistance",
+    "source": "ats:ashby",
     "tags": [
       "Go To Market",
       "Sales"
     ],
-    "regions": [
-      "europe"
-    ],
-    "signal": "Relocation assistance",
-    "id": "68173acd432e52de"
+    "title": "Enterprise Account Associate - EMEA",
+    "url": "https://jobs.ashbyhq.com/openai/a87671c9-0960-4be9-a9be-028e41bfb60e"
   },
   {
-    "title": "Fraud Investigations Analyst",
     "company": "N26",
-    "url": "https://n26.com/en-eu/careers/positions/8456048?gh_jid=8456048",
+    "id": "131a25cd7019c94c",
     "location": "Madrid, Spain",
     "posted_at": "2026-12-10T04:20:32-05:00",
-    "source": "ats:greenhouse",
-    "remote": false,
-    "tags": [],
     "regions": [
       "europe"
     ],
+    "remote": false,
     "signal": "Relocation package",
-    "id": "131a25cd7019c94c"
+    "source": "ats:greenhouse",
+    "tags": [],
+    "title": "Fraud Investigations Analyst",
+    "url": "https://n26.com/en-eu/careers/positions/8456048?gh_jid=8456048"
   },
   {
-    "title": "Sr. Counsel",
     "company": "Pinterest",
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8413811",
+    "id": "a0035dc7b6d59eef",
     "location": "San Francisco, CA, US; Remote, US",
     "posted_at": "2026-12-09T16:29:02-05:00",
-    "source": "ats:greenhouse",
-    "remote": true,
-    "tags": [],
     "regions": [
       "remote_us"
     ],
+    "remote": true,
     "signal": "Relocation assistance",
-    "id": "a0035dc7b6d59eef"
+    "source": "ats:greenhouse",
+    "tags": [],
+    "title": "Sr. Counsel",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8413811"
   },
   {
-    "title": "Director, Sales SMB",
     "company": "Pinterest",
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8430273",
+    "id": "28900cb25f9e9e3f",
     "location": "Dublin, IE",
     "posted_at": "2026-12-09T12:00:45-05:00",
+    "regions": [
+      "europe"
+    ],
+    "remote": false,
+    "signal": "Relocation assistance",
+    "source": "ats:greenhouse",
+    "tags": [],
+    "title": "Director, Sales SMB",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8430273"
+  },
+  {
+    "company": "Pinterest",
+    "id": "cf6fa63febc2fa96",
+    "location": "San Francisco, CA, US; Remote, US",
+    "posted_at": "2026-12-07T14:07:24-05:00",
+    "regions": [
+      "remote_us"
+    ],
+    "remote": true,
+    "signal": "Relocation assistance",
+    "source": "ats:greenhouse",
+    "tags": [],
+    "title": "Engineering Manager II, Observability",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8399949"
+  },
+  {
+    "title": "IT Specialist",
+    "company": "Samsara",
+    "url": "https://www.samsara.com/company/careers/roles/8443384?gh_jid=8443384",
+    "location": "London - UK2",
+    "posted_at": "2026-12-11T10:16:28-05:00",
     "source": "ats:greenhouse",
     "remote": false,
     "tags": [],
@@ -722,14 +717,86 @@
       "europe"
     ],
     "signal": "Relocation assistance",
-    "id": "28900cb25f9e9e3f"
+    "id": "f62e5e0a45c02f89"
   },
   {
-    "title": "Engineering Manager II, Observability",
+    "title": "Senior Counsel, Competition",
+    "company": "OpenAI",
+    "url": "https://jobs.ashbyhq.com/openai/e578b71c-63e8-4130-b8a6-d2240551f290",
+    "location": "London, UK",
+    "posted_at": "2026-12-11T11:36:36.108000+00:00",
+    "source": "ats:ashby",
+    "remote": true,
+    "tags": [
+      "Legal",
+      "Legal"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "signal": "Relocation assistance",
+    "id": "41d69f5c79d50abd"
+  },
+  {
+    "title": "Head of GTM Enablement, APJ",
+    "company": "OpenAI",
+    "url": "https://jobs.ashbyhq.com/openai/3ba1a42d-bad4-4809-979e-c7eb772f5998",
+    "location": "Singapore",
+    "posted_at": "2026-12-11T10:51:15.149000+00:00",
+    "source": "ats:ashby",
+    "remote": true,
+    "tags": [
+      "Go To Market",
+      "Enablement"
+    ],
+    "regions": [
+      "singapore"
+    ],
+    "signal": "Relocation assistance",
+    "id": "d93d5f72e9e6e108"
+  },
+  {
+    "title": "Cyber Partner Applied AI Architect",
+    "company": "OpenAI",
+    "url": "https://jobs.ashbyhq.com/openai/72d52104-0c6c-4d2a-a2b3-4abbeb22e7fb",
+    "location": "Singapore",
+    "posted_at": "2026-12-11T10:15:12.993000+00:00",
+    "source": "ats:ashby",
+    "remote": true,
+    "tags": [
+      "Go To Market",
+      "Technical Success"
+    ],
+    "regions": [
+      "singapore"
+    ],
+    "signal": "Relocation assistance",
+    "id": "93a518a2ce45ac73"
+  },
+  {
+    "title": "Global Safety Investigations Specialist",
+    "company": "OpenAI",
+    "url": "https://jobs.ashbyhq.com/openai/e90ef6c6-f010-431b-85f4-398cc49459e2",
+    "location": "Singapore",
+    "posted_at": "2026-12-11T10:00:40.791000+00:00",
+    "source": "ats:ashby",
+    "remote": true,
+    "tags": [
+      "User Operations",
+      "Trust & Safety"
+    ],
+    "regions": [
+      "singapore"
+    ],
+    "signal": "Relocation assistance",
+    "id": "7e326bc3b7a7dbd5"
+  },
+  {
+    "title": "Sr. Staff Technical Program Manager, Infrastructure",
     "company": "Pinterest",
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8399949",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8458036",
     "location": "San Francisco, CA, US; Remote, US",
-    "posted_at": "2026-12-07T14:07:24-05:00",
+    "posted_at": "2026-12-10T19:37:21-05:00",
     "source": "ats:greenhouse",
     "remote": true,
     "tags": [],
@@ -737,7 +804,44 @@
       "remote_us"
     ],
     "signal": "Relocation assistance",
-    "id": "cf6fa63febc2fa96"
+    "id": "1f0786934e7fef0f"
+  },
+  {
+    "title": "Staff Systems Engineer, People Data",
+    "company": "Pinterest",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8359577",
+    "location": "San Francisco, CA, US; Remote, US",
+    "posted_at": "2026-12-10T19:14:15-05:00",
+    "source": "ats:greenhouse",
+    "remote": true,
+    "tags": [],
+    "regions": [
+      "remote_us"
+    ],
+    "signal": "Relocation assistance",
+    "id": "ddf0a3ab447e0566"
+  },
+  {
+    "company": "OpenAI",
+    "id": "bbe87af8ba147b66",
+    "location": "US - Remote",
+    "posted_at": "2026-12-02T20:12:26.895000+00:00",
+    "published_at": "2026-12-10T17:30:01.246542+00:00",
+    "receipts": {
+      "telegram": "182"
+    },
+    "regions": [
+      "remote_us"
+    ],
+    "remote": true,
+    "signal": "Relocation assistance",
+    "source": "ats:ashby",
+    "tags": [
+      "Go To Market",
+      "Account Associates"
+    ],
+    "title": "Account Associate - Austin",
+    "url": "https://jobs.ashbyhq.com/openai/87f5a624-fc66-4bc0-91f5-9cc51acc7829"
   },
   {
     "company": "Samsara",
@@ -1713,24 +1817,5 @@
     "tags": [],
     "title": "Platform Engineer",
     "url": "https://job-boards.greenhouse.io/catawiki/jobs/8346092"
-  },
-  {
-    "company": "Catawiki",
-    "id": "b33f1985cdfc4778",
-    "location": "Lisbon, Portugal",
-    "posted_at": "2026-11-02T09:44:52-05:00",
-    "published_at": "2026-11-11T10:03:38.513644+00:00",
-    "receipts": {
-      "telegram": "132"
-    },
-    "regions": [
-      "europe"
-    ],
-    "remote": false,
-    "signal": "Visa sponsorship",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "Platform Engineer",
-    "url": "https://job-boards.greenhouse.io/catawiki/jobs/8346093"
   }
 ]
