@@ -1,6 +1,25 @@
 {
   "history": [
     {
+      "company": "Samsara",
+      "id": "bb6e41c8442e6daa",
+      "location": "Remote - US",
+      "posted_at": "2026-12-02T14:58:18-05:00",
+      "published_at": "2026-12-11T18:53:02.750233+00:00",
+      "receipts": {
+        "telegram": "183"
+      },
+      "regions": [
+        "remote_us"
+      ],
+      "remote": true,
+      "signal": "Relocation assistance",
+      "source": "ats:greenhouse",
+      "tags": [],
+      "title": "Creative Director",
+      "url": "https://www.samsara.com/company/careers/roles/8325219?gh_jid=8325219"
+    },
+    {
       "company": "OpenAI",
       "id": "bbe87af8ba147b66",
       "location": "US - Remote",
@@ -3472,21 +3491,6 @@
   ],
   "items": [
     {
-      "company": "Samsara",
-      "id": "bb6e41c8442e6daa",
-      "location": "Remote - US",
-      "posted_at": "2026-12-02T14:58:18-05:00",
-      "regions": [
-        "remote_us"
-      ],
-      "remote": true,
-      "signal": "Relocation assistance",
-      "source": "ats:greenhouse",
-      "tags": [],
-      "title": "Creative Director",
-      "url": "https://www.samsara.com/company/careers/roles/8325219?gh_jid=8325219"
-    },
-    {
       "company": "Pinterest",
       "id": "3c0d4d341821754b",
       "location": "San Francisco, CA, US; Remote, US",
@@ -4294,9 +4298,8 @@
       "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8359577"
     }
   ],
-  "last_posted_at": "2026-12-10T17:30:01.246542+00:00",
+  "last_posted_at": "2026-12-11T18:53:02.750233+00:00",
   "posted": {
-    "2026-11-26": 2,
     "2026-11-27": 2,
     "2026-11-28": 2,
     "2026-11-29": 2,
@@ -4309,6 +4312,7 @@
     "2026-12-07": 1,
     "2026-12-08": 2,
     "2026-12-09": 1,
-    "2026-12-10": 1
+    "2026-12-10": 1,
+    "2026-12-11": 1
   }
 }
