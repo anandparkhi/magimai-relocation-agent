@@ -236,6 +236,19 @@
     },
     {
       "ats": "greenhouse",
+      "ats_token": "anthropic",
+      "careers_url": null,
+      "name": "Anthropic",
+      "regions": [
+        "remote_us"
+      ],
+      "source": "observed",
+      "verified_by": [
+        "uk_sponsor_register"
+      ]
+    },
+    {
+      "ats": "greenhouse",
       "ats_token": "branch",
       "careers_url": null,
       "name": "Branch",
@@ -341,7 +354,8 @@
       "regions": [
         "europe",
         "remote_us",
-        "singapore"
+        "singapore",
+        "uae"
       ],
       "source": "observed",
       "verified_by": []
@@ -537,5 +551,5 @@
       "verified_by": []
     }
   ],
-  "refreshed_at": "2026-12-06T08:26:43.387683+00:00"
+  "refreshed_at": "2026-12-13T14:02:11.118553+00:00"
 }
