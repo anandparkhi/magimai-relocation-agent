@@ -1,35 +1,5 @@
 [
   {
-    "company": "Pinterest",
-    "id": "3c0d4d341821754b",
-    "location": "San Francisco, CA, US; Remote, US",
-    "posted_at": "2026-12-03T15:30:54-05:00",
-    "regions": [
-      "remote_us"
-    ],
-    "remote": true,
-    "signal": "Relocation assistance",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "Data Science Manager II, Search Quality & Intelligence",
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8384746"
-  },
-  {
-    "company": "Pinterest",
-    "id": "46ba2e5fbab1c5e8",
-    "location": "San Francisco, CA, US; Remote, US",
-    "posted_at": "2026-12-03T15:30:32-05:00",
-    "regions": [
-      "remote_us"
-    ],
-    "remote": true,
-    "signal": "Relocation assistance",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "Data Science Manager II, Content",
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8414600"
-  },
-  {
     "company": "Prime Intellect",
     "id": "f0e2d081e4b07c4d",
     "location": "USA",
@@ -75,54 +45,6 @@
     "tags": [],
     "title": "Compliance Lead",
     "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8414366"
-  },
-  {
-    "company": "Samsara",
-    "id": "d388fc4b0f977949",
-    "location": "London - UK2",
-    "posted_at": "2026-12-04T09:15:37-05:00",
-    "regions": [
-      "europe"
-    ],
-    "remote": false,
-    "signal": "Relocation assistance",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "Sr. Workplace Coordinator UK",
-    "url": "https://www.samsara.com/company/careers/roles/8439397?gh_jid=8439397"
-  },
-  {
-    "company": "Affirm",
-    "id": "13034b4818048b00",
-    "location": "Remote Spain",
-    "posted_at": "2026-12-04T07:44:43-05:00",
-    "regions": [
-      "europe"
-    ],
-    "remote": true,
-    "signal": "Visa sponsorship",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "Senior Site Reliability Engineer (SRE & Platform Reliability)",
-    "url": "https://job-boards.greenhouse.io/affirm/jobs/8218344003"
-  },
-  {
-    "company": "Above and Beyond Therapy",
-    "id": "16cdb2187fae6ffb",
-    "location": "",
-    "posted_at": "2026-12-04T10:56:18+01:00",
-    "regions": [
-      "europe"
-    ],
-    "remote": false,
-    "signal": "LLM: Work permit and relocation assistance explicitly mentioned",
-    "source": "ats:teamtailor",
-    "tags": [
-      "Physical Design",
-      "Industrial Design"
-    ],
-    "title": "Senior CMF Designer",
-    "url": "https://above.teamtailor.com/jobs/8841424-senior-cmf-designer"
   },
   {
     "company": "Think Academy US",
@@ -695,6 +617,205 @@
     "tags": [],
     "title": "Staff Systems Engineer, People Data",
     "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8359577"
+  },
+  {
+    "title": "Recruiting Coordinator [contract]",
+    "company": "Anthropic",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5486491008",
+    "location": "London, UK",
+    "posted_at": "2026-12-11T18:40:41-05:00",
+    "source": "ats:greenhouse",
+    "remote": false,
+    "tags": [],
+    "regions": [
+      "europe"
+    ],
+    "signal": "Visa sponsorship",
+    "id": "a34351135759b79c"
+  },
+  {
+    "title": "Manager, Applied AI Engineer Specialists",
+    "company": "Anthropic",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5390774008",
+    "location": "London, UK",
+    "posted_at": "2026-12-11T16:12:20-05:00",
+    "source": "ats:greenhouse",
+    "remote": false,
+    "tags": [],
+    "regions": [
+      "europe"
+    ],
+    "signal": "Visa sponsorship",
+    "id": "d8c72844f125dab9"
+  },
+  {
+    "title": "Data Center Mechanical Engineer",
+    "company": "Anthropic",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5508496008",
+    "location": "Remote-Friendly (Travel Required), United States",
+    "posted_at": "2026-12-11T12:27:27-05:00",
+    "source": "ats:greenhouse",
+    "remote": true,
+    "tags": [],
+    "regions": [
+      "remote_us"
+    ],
+    "signal": "Visa sponsorship",
+    "id": "1c2df02a564ef256"
+  },
+  {
+    "title": "Data Center Electrical Engineer",
+    "company": "Anthropic",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5508491008",
+    "location": "Remote-Friendly (Travel Required), United States",
+    "posted_at": "2026-12-11T12:26:02-05:00",
+    "source": "ats:greenhouse",
+    "remote": true,
+    "tags": [],
+    "regions": [
+      "remote_us"
+    ],
+    "signal": "Visa sponsorship",
+    "id": "8957964edda74530"
+  },
+  {
+    "title": "Channel Partner Manager, Public Sector",
+    "company": "Anthropic",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5504163008",
+    "location": "London, UK",
+    "posted_at": "2026-12-11T11:40:49-05:00",
+    "source": "ats:greenhouse",
+    "remote": false,
+    "tags": [],
+    "regions": [
+      "europe"
+    ],
+    "signal": "Visa sponsorship",
+    "id": "e3ddf652ee3c0416"
+  },
+  {
+    "title": "Accounts Receivable Lead, EMEA",
+    "company": "Anthropic",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5474624008",
+    "location": "Dublin, IE",
+    "posted_at": "2026-12-11T11:04:38-05:00",
+    "source": "ats:greenhouse",
+    "remote": false,
+    "tags": [],
+    "regions": [
+      "europe"
+    ],
+    "signal": "Visa sponsorship",
+    "id": "8b14d2c3e11468a5"
+  },
+  {
+    "title": "Applied AI Architect,Cybersecurity",
+    "company": "Anthropic",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507943008",
+    "location": "Singapore",
+    "posted_at": "2026-12-11T09:22:37-05:00",
+    "source": "ats:greenhouse",
+    "remote": false,
+    "tags": [],
+    "regions": [
+      "singapore"
+    ],
+    "signal": "Visa sponsorship",
+    "id": "e7f08a09a63cb05d"
+  },
+  {
+    "title": "Staff+ Software Engineer, Multi-Agent Systems",
+    "company": "Anthropic",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5508560008",
+    "location": "London, UK",
+    "posted_at": "2026-12-11T04:21:49-05:00",
+    "source": "ats:greenhouse",
+    "remote": false,
+    "tags": [],
+    "regions": [
+      "europe"
+    ],
+    "signal": "Visa sponsorship",
+    "id": "b849b397935e1e8e"
+  },
+  {
+    "title": "Head of GSOC",
+    "company": "Anthropic",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5504706008",
+    "location": "New York City, NY; Remote-Friendly (Travel Required), United States; San Francisco, CA; Seattle, WA; Washington, DC",
+    "posted_at": "2026-12-10T13:48:35-05:00",
+    "source": "ats:greenhouse",
+    "remote": true,
+    "tags": [],
+    "regions": [
+      "remote_us"
+    ],
+    "signal": "Visa sponsorship",
+    "id": "2d4f2653d10e92ee"
+  },
+  {
+    "title": "Enterprise Account Executive, Cyber",
+    "company": "Anthropic",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507652008",
+    "location": "Munich, Germany",
+    "posted_at": "2026-12-10T11:39:34-05:00",
+    "source": "ats:greenhouse",
+    "remote": false,
+    "tags": [],
+    "regions": [
+      "europe"
+    ],
+    "signal": "Visa sponsorship",
+    "id": "d7ca01bdf1d2a61f"
+  },
+  {
+    "title": "EMEA Communications Associate",
+    "company": "Anthropic",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5506393008",
+    "location": "London, UK",
+    "posted_at": "2026-12-10T11:24:09-05:00",
+    "source": "ats:greenhouse",
+    "remote": false,
+    "tags": [],
+    "regions": [
+      "europe"
+    ],
+    "signal": "Visa sponsorship",
+    "id": "38a70adb19520264"
+  },
+  {
+    "title": "UK & Nordics Communications Lead",
+    "company": "Anthropic",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5506389008",
+    "location": "London, UK",
+    "posted_at": "2026-12-10T11:22:03-05:00",
+    "source": "ats:greenhouse",
+    "remote": false,
+    "tags": [],
+    "regions": [
+      "europe"
+    ],
+    "signal": "Visa sponsorship",
+    "id": "736329bf4246019a"
+  },
+  {
+    "company": "Pinterest",
+    "id": "3c0d4d341821754b",
+    "location": "San Francisco, CA, US; Remote, US",
+    "posted_at": "2026-12-03T15:30:54-05:00",
+    "published_at": "2026-12-12T17:33:00.307624+00:00",
+    "receipts": {
+      "telegram": "184"
+    },
+    "regions": [
+      "remote_us"
+    ],
+    "remote": true,
+    "signal": "Relocation assistance",
+    "source": "ats:greenhouse",
+    "tags": [],
+    "title": "Data Science Manager II, Search Quality & Intelligence",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8384746"
   },
   {
     "company": "Samsara",
@@ -1673,24 +1794,5 @@
     "tags": [],
     "title": "Business Risk Associate - Finance",
     "url": "https://n26.com/en-eu/careers/positions/8345813?gh_jid=8345813"
-  },
-  {
-    "company": "N26",
-    "id": "61f2091acd064f72",
-    "location": "Madrid",
-    "posted_at": "2026-11-04T03:47:44-05:00",
-    "published_at": "2026-11-12T10:28:55.682990+00:00",
-    "receipts": {
-      "telegram": "134"
-    },
-    "regions": [
-      "europe"
-    ],
-    "remote": false,
-    "signal": "Relocation package",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "Senior Manager Complaints Operations & Service Delivery",
-    "url": "https://n26.com/en-eu/careers/positions/8352134?gh_jid=8352134"
   }
 ]
