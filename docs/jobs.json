@@ -1,39 +1,5 @@
 [
   {
-    "company": "Think Academy US",
-    "id": "be0e168eba8ca03a",
-    "location": "USA",
-    "posted_at": "2026-12-06T04:22:15+00:00",
-    "regions": [
-      "remote_us"
-    ],
-    "remote": true,
-    "signal": "Visa sponsorship",
-    "source": "jobicy",
-    "tags": [
-      "Education & E-learning"
-    ],
-    "title": "Full-Time Remote Math Teacher",
-    "url": "https://jobicy.com/jobs/167661-full-time-remote-math-teacher"
-  },
-  {
-    "company": "Think Academy US",
-    "id": "df8e1e12cd6d7dec",
-    "location": "USA",
-    "posted_at": "2026-12-06T04:22:07+00:00",
-    "regions": [
-      "remote_us"
-    ],
-    "remote": true,
-    "signal": "Visa sponsorship",
-    "source": "jobicy",
-    "tags": [
-      "Education & E-learning"
-    ],
-    "title": "Elementary School Math Teacher",
-    "url": "https://jobicy.com/jobs/167657-elementary-school-math-teacher"
-  },
-  {
     "company": "N26",
     "id": "ddc39d6741f10e1d",
     "location": "Madrid",
@@ -722,11 +688,191 @@
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5506389008"
   },
   {
-    "title": "Sales Strategy & Operations Lead (tvScientific)",
     "company": "Pinterest",
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8130619",
+    "id": "3eeee1d014e207df",
     "location": "New York, NY, US; San Francisco, CA, US; Remote, US",
     "posted_at": "2026-12-14T11:45:22-05:00",
+    "regions": [
+      "remote_us"
+    ],
+    "remote": true,
+    "signal": "Relocation assistance",
+    "source": "ats:greenhouse",
+    "tags": [],
+    "title": "Sales Strategy & Operations Lead (tvScientific)",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8130619"
+  },
+  {
+    "company": "N26",
+    "id": "772328c7217a3186",
+    "location": "Madrid",
+    "posted_at": "2026-12-14T11:07:00-05:00",
+    "regions": [
+      "europe"
+    ],
+    "remote": false,
+    "signal": "Relocation package",
+    "source": "ats:greenhouse",
+    "tags": [],
+    "title": "AFC Analyst",
+    "url": "https://n26.com/en-eu/careers/positions/8473123?gh_jid=8473123"
+  },
+  {
+    "company": "Pinterest",
+    "id": "a08f70e05709ee62",
+    "location": "Singapore, SG",
+    "posted_at": "2026-12-14T10:26:02-05:00",
+    "regions": [
+      "singapore"
+    ],
+    "remote": false,
+    "signal": "Relocation assistance",
+    "source": "ats:greenhouse",
+    "tags": [],
+    "title": "Manager II, Engineering",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8458115"
+  },
+  {
+    "company": "OpenAI",
+    "id": "78c4f62906cbc959",
+    "location": "Amsterdam, Netherlands",
+    "posted_at": "2026-12-14T13:02:59.887000+00:00",
+    "regions": [
+      "europe"
+    ],
+    "remote": true,
+    "signal": "Relocation assistance",
+    "source": "ats:ashby",
+    "tags": [
+      "Go To Market",
+      "Technical Success"
+    ],
+    "title": "Applied AI Architect, Large Enterprise",
+    "url": "https://jobs.ashbyhq.com/openai/36fdedc4-7ffc-44b4-bac7-71cc194e4c35"
+  },
+  {
+    "company": "OpenAI",
+    "id": "c67eafbb6fd66712",
+    "location": "Stockholm, Sweden",
+    "posted_at": "2026-12-14T13:02:18.659000+00:00",
+    "regions": [
+      "europe"
+    ],
+    "remote": true,
+    "signal": "Relocation assistance",
+    "source": "ats:ashby",
+    "tags": [
+      "Go To Market",
+      "Technical Success"
+    ],
+    "title": "Applied AI Architect, Large Enterprise",
+    "url": "https://jobs.ashbyhq.com/openai/b31c12f3-ec29-4fbe-a22e-6c683303764c"
+  },
+  {
+    "company": "Monzo",
+    "id": "01c01ce91c7ae474",
+    "location": "UK",
+    "posted_at": "2026-12-14T11:57:59+00:00",
+    "regions": [
+      "europe"
+    ],
+    "remote": true,
+    "signal": "Sponsor visa",
+    "source": "jobicy",
+    "tags": [
+      "Data Science & Analytics"
+    ],
+    "title": "Senior Data Scientist",
+    "url": "https://jobicy.com/jobs/168991-senior-data-scientist-11"
+  },
+  {
+    "company": "Monzo",
+    "id": "22aa355be31d89ed",
+    "location": "UK",
+    "posted_at": "2026-12-14T11:57:56+00:00",
+    "regions": [
+      "europe"
+    ],
+    "remote": true,
+    "signal": "Sponsor visa",
+    "source": "jobicy",
+    "tags": [
+      "Finance & Accounting"
+    ],
+    "title": "Senior Credit Analyst, Flex",
+    "url": "https://jobicy.com/jobs/168989-senior-credit-analyst-flex"
+  },
+  {
+    "company": "Monzo",
+    "id": "7097f1f7bfc7c081",
+    "location": "UK",
+    "posted_at": "2026-12-14T11:57:53+00:00",
+    "regions": [
+      "europe"
+    ],
+    "remote": true,
+    "signal": "Sponsor visa",
+    "source": "jobicy",
+    "tags": [
+      "Finance & Accounting"
+    ],
+    "title": "Senior Credit Analyst, Credit Decisioning Platform",
+    "url": "https://jobicy.com/jobs/168987-senior-credit-analyst-credit-decisioning-platform"
+  },
+  {
+    "company": "Anthropic",
+    "id": "ceba123f823c1fbb",
+    "location": "Paris, France",
+    "posted_at": "2026-12-14T06:56:38-05:00",
+    "regions": [
+      "europe"
+    ],
+    "remote": false,
+    "signal": "Visa sponsorship",
+    "source": "ats:greenhouse",
+    "tags": [],
+    "title": "Head of Partnerships - Southern Europe, Middle East & Africa",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509593008"
+  },
+  {
+    "company": "Anthropic",
+    "id": "9e6e0c0af8830a22",
+    "location": "London, UK",
+    "posted_at": "2026-12-14T06:49:38-05:00",
+    "regions": [
+      "europe"
+    ],
+    "remote": false,
+    "signal": "Visa sponsorship",
+    "source": "ats:greenhouse",
+    "tags": [],
+    "title": "Head of Partnerships - Northern Europe",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509591008"
+  },
+  {
+    "company": "OpenAI",
+    "id": "12934a4e7e98391f",
+    "location": "Singapore",
+    "posted_at": "2026-12-14T02:51:49.960000+00:00",
+    "regions": [
+      "singapore"
+    ],
+    "remote": true,
+    "signal": "Relocation assistance",
+    "source": "ats:ashby",
+    "tags": [
+      "Go To Market",
+      "Technical Success"
+    ],
+    "title": "Manager, Cyber - Applied AI Architect",
+    "url": "https://jobs.ashbyhq.com/openai/eb0fb75f-82f0-4906-a815-c32f3d22ad95"
+  },
+  {
+    "title": "Staff Machine Learning Engineer, Content Understanding",
+    "company": "Pinterest",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8268923",
+    "location": "San Francisco, CA, US; Remote, US",
+    "posted_at": "2026-12-15T14:05:09-05:00",
     "source": "ats:greenhouse",
     "remote": true,
     "tags": [],
@@ -734,14 +880,29 @@
       "remote_us"
     ],
     "signal": "Relocation assistance",
-    "id": "3eeee1d014e207df"
+    "id": "2519f0cc0106b8e0"
   },
   {
-    "title": "AFC Analyst",
+    "title": "Sr. Software Engineer",
+    "company": "Pinterest",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8430980",
+    "location": "Dublin, IE",
+    "posted_at": "2026-12-15T11:17:06-05:00",
+    "source": "ats:greenhouse",
+    "remote": false,
+    "tags": [],
+    "regions": [
+      "europe"
+    ],
+    "signal": "Relocation assistance",
+    "id": "196213d2b57ca2ee"
+  },
+  {
+    "title": "Senior Fraud Risk Management Analyst",
     "company": "N26",
-    "url": "https://n26.com/en-eu/careers/positions/8473123?gh_jid=8473123",
-    "location": "Madrid",
-    "posted_at": "2026-12-14T11:07:00-05:00",
+    "url": "https://n26.com/en-eu/careers/positions/8456811?gh_jid=8456811",
+    "location": "Berlin",
+    "posted_at": "2026-12-15T10:59:17-05:00",
     "source": "ats:greenhouse",
     "remote": false,
     "tags": [],
@@ -749,157 +910,121 @@
       "europe"
     ],
     "signal": "Relocation package",
-    "id": "772328c7217a3186"
+    "id": "fef40a3178f487fd"
   },
   {
-    "title": "Manager II, Engineering",
+    "title": "Sr. Client Account Manager, Financial Services",
     "company": "Pinterest",
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8458115",
-    "location": "Singapore, SG",
-    "posted_at": "2026-12-14T10:26:02-05:00",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8475845",
+    "location": "Toronto, ON, CA",
+    "posted_at": "2026-12-14T19:16:23-05:00",
     "source": "ats:greenhouse",
     "remote": false,
     "tags": [],
     "regions": [
-      "singapore"
+      "canada"
     ],
     "signal": "Relocation assistance",
-    "id": "a08f70e05709ee62"
+    "id": "440ef96ec748f49e"
   },
   {
-    "title": "Applied AI Architect, Large Enterprise",
-    "company": "OpenAI",
-    "url": "https://jobs.ashbyhq.com/openai/36fdedc4-7ffc-44b4-bac7-71cc194e4c35",
-    "location": "Amsterdam, Netherlands",
-    "posted_at": "2026-12-14T13:02:59.887000+00:00",
-    "source": "ats:ashby",
-    "remote": true,
-    "tags": [
-      "Go To Market",
-      "Technical Success"
-    ],
-    "regions": [
-      "europe"
-    ],
-    "signal": "Relocation assistance",
-    "id": "78c4f62906cbc959"
-  },
-  {
-    "title": "Applied AI Architect, Large Enterprise",
-    "company": "OpenAI",
-    "url": "https://jobs.ashbyhq.com/openai/b31c12f3-ec29-4fbe-a22e-6c683303764c",
-    "location": "Stockholm, Sweden",
-    "posted_at": "2026-12-14T13:02:18.659000+00:00",
-    "source": "ats:ashby",
-    "remote": true,
-    "tags": [
-      "Go To Market",
-      "Technical Success"
-    ],
-    "regions": [
-      "europe"
-    ],
-    "signal": "Relocation assistance",
-    "id": "c67eafbb6fd66712"
-  },
-  {
-    "title": "Senior Data Scientist",
-    "company": "Monzo",
-    "url": "https://jobicy.com/jobs/168991-senior-data-scientist-11",
-    "location": "UK",
-    "posted_at": "2026-12-14T11:57:59+00:00",
-    "source": "jobicy",
-    "remote": true,
-    "tags": [
-      "Data Science & Analytics"
-    ],
-    "regions": [
-      "europe"
-    ],
-    "signal": "Sponsor visa",
-    "id": "01c01ce91c7ae474"
-  },
-  {
-    "title": "Senior Credit Analyst, Flex",
-    "company": "Monzo",
-    "url": "https://jobicy.com/jobs/168989-senior-credit-analyst-flex",
-    "location": "UK",
-    "posted_at": "2026-12-14T11:57:56+00:00",
-    "source": "jobicy",
-    "remote": true,
-    "tags": [
-      "Finance & Accounting"
-    ],
-    "regions": [
-      "europe"
-    ],
-    "signal": "Sponsor visa",
-    "id": "22aa355be31d89ed"
-  },
-  {
-    "title": "Senior Credit Analyst, Credit Decisioning Platform",
-    "company": "Monzo",
-    "url": "https://jobicy.com/jobs/168987-senior-credit-analyst-credit-decisioning-platform",
-    "location": "UK",
-    "posted_at": "2026-12-14T11:57:53+00:00",
-    "source": "jobicy",
-    "remote": true,
-    "tags": [
-      "Finance & Accounting"
-    ],
-    "regions": [
-      "europe"
-    ],
-    "signal": "Sponsor visa",
-    "id": "7097f1f7bfc7c081"
-  },
-  {
-    "title": "Head of Partnerships - Southern Europe, Middle East & Africa",
-    "company": "Anthropic",
-    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509593008",
-    "location": "Paris, France",
-    "posted_at": "2026-12-14T06:56:38-05:00",
+    "title": "Sr. People Tech Specialist",
+    "company": "Pinterest",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8434999",
+    "location": "San Francisco, CA, US; Remote, US",
+    "posted_at": "2026-12-14T17:53:14-05:00",
     "source": "ats:greenhouse",
-    "remote": false,
+    "remote": true,
     "tags": [],
     "regions": [
-      "europe"
+      "remote_us"
     ],
-    "signal": "Visa sponsorship",
-    "id": "ceba123f823c1fbb"
+    "signal": "Relocation assistance",
+    "id": "31a22d9219a212e6"
   },
   {
-    "title": "Head of Partnerships - Northern Europe",
-    "company": "Anthropic",
-    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509591008",
+    "title": "Sr. People Tech Specialist, Knowledge & Employee Self-Service",
+    "company": "Pinterest",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8427652",
+    "location": "San Francisco, CA, US; Remote, US",
+    "posted_at": "2026-12-14T17:52:59-05:00",
+    "source": "ats:greenhouse",
+    "remote": true,
+    "tags": [],
+    "regions": [
+      "remote_us"
+    ],
+    "signal": "Relocation assistance",
+    "id": "06e4b67723abc8cc"
+  },
+  {
+    "title": "GTM Strategy & Operations, Technical Success",
+    "company": "OpenAI",
+    "url": "https://jobs.ashbyhq.com/openai/c7fb8105-f760-40a6-84dc-0a49f9ed93da",
     "location": "London, UK",
-    "posted_at": "2026-12-14T06:49:38-05:00",
-    "source": "ats:greenhouse",
-    "remote": false,
-    "tags": [],
-    "regions": [
-      "europe"
-    ],
-    "signal": "Visa sponsorship",
-    "id": "9e6e0c0af8830a22"
-  },
-  {
-    "title": "Manager, Cyber - Applied AI Architect",
-    "company": "OpenAI",
-    "url": "https://jobs.ashbyhq.com/openai/eb0fb75f-82f0-4906-a815-c32f3d22ad95",
-    "location": "Singapore",
-    "posted_at": "2026-12-14T02:51:49.960000+00:00",
+    "posted_at": "2026-12-14T22:04:53.198000+00:00",
     "source": "ats:ashby",
     "remote": true,
     "tags": [
       "Go To Market",
-      "Technical Success"
+      "Strategy & Operations"
     ],
     "regions": [
-      "singapore"
+      "europe"
+    ],
+    "signal": "Relocation support",
+    "id": "756c8f8a5a318d3d"
+  },
+  {
+    "title": "Sr. Lead Project & Program Manager",
+    "company": "Pinterest",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8454917",
+    "location": "San Francisco, CA, US; New York, NY, US; Remote, US",
+    "posted_at": "2026-12-14T16:24:54-05:00",
+    "source": "ats:greenhouse",
+    "remote": true,
+    "tags": [],
+    "regions": [
+      "remote_us"
     ],
     "signal": "Relocation assistance",
-    "id": "12934a4e7e98391f"
+    "id": "e3ef28fc032c420c"
+  },
+  {
+    "title": "CAO Transformation Program Manager",
+    "company": "Pinterest",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8444348",
+    "location": "Chicago, IL, US; Remote, US",
+    "posted_at": "2026-12-14T16:03:23-05:00",
+    "source": "ats:greenhouse",
+    "remote": true,
+    "tags": [],
+    "regions": [
+      "remote_us"
+    ],
+    "signal": "Relocation assistance",
+    "id": "60dad98b1ccbe9b3"
+  },
+  {
+    "company": "Think Academy US",
+    "id": "be0e168eba8ca03a",
+    "location": "USA",
+    "posted_at": "2026-12-06T04:22:15+00:00",
+    "published_at": "2026-12-14T18:13:18.223533+00:00",
+    "receipts": {
+      "telegram": "186"
+    },
+    "regions": [
+      "remote_us"
+    ],
+    "remote": true,
+    "signal": "Visa sponsorship",
+    "source": "jobicy",
+    "tags": [
+      "Education & E-learning"
+    ],
+    "title": "Full-Time Remote Math Teacher",
+    "url": "https://jobicy.com/jobs/167661-full-time-remote-math-teacher"
   },
   {
     "company": "Prime Intellect",
@@ -1880,24 +2005,5 @@
     "tags": [],
     "title": "Sr. Business Intelligence Analyst",
     "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8350415"
-  },
-  {
-    "company": "N26",
-    "id": "13c362132c211a59",
-    "location": "Barcelona",
-    "posted_at": "2026-11-05T04:00:18-05:00",
-    "published_at": "2026-11-13T10:21:54.245104+00:00",
-    "receipts": {
-      "telegram": "136"
-    },
-    "regions": [
-      "europe"
-    ],
-    "remote": false,
-    "signal": "Relocation package",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "Business Strategy Associate - Lending",
-    "url": "https://n26.com/en-eu/careers/positions/8355016?gh_jid=8355016"
   }
 ]

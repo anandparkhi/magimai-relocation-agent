@@ -3552,23 +3552,6 @@
   ],
   "items": [
     {
-      "company": "Think Academy US",
-      "id": "df8e1e12cd6d7dec",
-      "location": "USA",
-      "posted_at": "2026-12-06T04:22:07+00:00",
-      "regions": [
-        "remote_us"
-      ],
-      "remote": true,
-      "signal": "Visa sponsorship",
-      "source": "jobicy",
-      "tags": [
-        "Education & E-learning"
-      ],
-      "title": "Elementary School Math Teacher",
-      "url": "https://jobicy.com/jobs/167657-elementary-school-math-teacher"
-    },
-    {
       "company": "N26",
       "id": "ddc39d6741f10e1d",
       "location": "Madrid",
@@ -4435,6 +4418,144 @@
       ],
       "title": "Manager, Cyber - Applied AI Architect",
       "url": "https://jobs.ashbyhq.com/openai/eb0fb75f-82f0-4906-a815-c32f3d22ad95"
+    },
+    {
+      "company": "Pinterest",
+      "id": "2519f0cc0106b8e0",
+      "location": "San Francisco, CA, US; Remote, US",
+      "posted_at": "2026-12-15T14:05:09-05:00",
+      "regions": [
+        "remote_us"
+      ],
+      "remote": true,
+      "signal": "Relocation assistance",
+      "source": "ats:greenhouse",
+      "tags": [],
+      "title": "Staff Machine Learning Engineer, Content Understanding",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8268923"
+    },
+    {
+      "company": "Pinterest",
+      "id": "196213d2b57ca2ee",
+      "location": "Dublin, IE",
+      "posted_at": "2026-12-15T11:17:06-05:00",
+      "regions": [
+        "europe"
+      ],
+      "remote": false,
+      "signal": "Relocation assistance",
+      "source": "ats:greenhouse",
+      "tags": [],
+      "title": "Sr. Software Engineer",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8430980"
+    },
+    {
+      "company": "N26",
+      "id": "fef40a3178f487fd",
+      "location": "Berlin",
+      "posted_at": "2026-12-15T10:59:17-05:00",
+      "regions": [
+        "europe"
+      ],
+      "remote": false,
+      "signal": "Relocation package",
+      "source": "ats:greenhouse",
+      "tags": [],
+      "title": "Senior Fraud Risk Management Analyst",
+      "url": "https://n26.com/en-eu/careers/positions/8456811?gh_jid=8456811"
+    },
+    {
+      "company": "Pinterest",
+      "id": "440ef96ec748f49e",
+      "location": "Toronto, ON, CA",
+      "posted_at": "2026-12-14T19:16:23-05:00",
+      "regions": [
+        "canada"
+      ],
+      "remote": false,
+      "signal": "Relocation assistance",
+      "source": "ats:greenhouse",
+      "tags": [],
+      "title": "Sr. Client Account Manager, Financial Services",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8475845"
+    },
+    {
+      "company": "Pinterest",
+      "id": "31a22d9219a212e6",
+      "location": "San Francisco, CA, US; Remote, US",
+      "posted_at": "2026-12-14T17:53:14-05:00",
+      "regions": [
+        "remote_us"
+      ],
+      "remote": true,
+      "signal": "Relocation assistance",
+      "source": "ats:greenhouse",
+      "tags": [],
+      "title": "Sr. People Tech Specialist",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8434999"
+    },
+    {
+      "company": "Pinterest",
+      "id": "06e4b67723abc8cc",
+      "location": "San Francisco, CA, US; Remote, US",
+      "posted_at": "2026-12-14T17:52:59-05:00",
+      "regions": [
+        "remote_us"
+      ],
+      "remote": true,
+      "signal": "Relocation assistance",
+      "source": "ats:greenhouse",
+      "tags": [],
+      "title": "Sr. People Tech Specialist, Knowledge & Employee Self-Service",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8427652"
+    },
+    {
+      "company": "OpenAI",
+      "id": "756c8f8a5a318d3d",
+      "location": "London, UK",
+      "posted_at": "2026-12-14T22:04:53.198000+00:00",
+      "regions": [
+        "europe"
+      ],
+      "remote": true,
+      "signal": "Relocation support",
+      "source": "ats:ashby",
+      "tags": [
+        "Go To Market",
+        "Strategy & Operations"
+      ],
+      "title": "GTM Strategy & Operations, Technical Success",
+      "url": "https://jobs.ashbyhq.com/openai/c7fb8105-f760-40a6-84dc-0a49f9ed93da"
+    },
+    {
+      "company": "Pinterest",
+      "id": "e3ef28fc032c420c",
+      "location": "San Francisco, CA, US; New York, NY, US; Remote, US",
+      "posted_at": "2026-12-14T16:24:54-05:00",
+      "regions": [
+        "remote_us"
+      ],
+      "remote": true,
+      "signal": "Relocation assistance",
+      "source": "ats:greenhouse",
+      "tags": [],
+      "title": "Sr. Lead Project & Program Manager",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8454917"
+    },
+    {
+      "company": "Pinterest",
+      "id": "60dad98b1ccbe9b3",
+      "location": "Chicago, IL, US; Remote, US",
+      "posted_at": "2026-12-14T16:03:23-05:00",
+      "regions": [
+        "remote_us"
+      ],
+      "remote": true,
+      "signal": "Relocation assistance",
+      "source": "ats:greenhouse",
+      "tags": [],
+      "title": "CAO Transformation Program Manager",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8444348"
     }
   ],
   "last_posted_at": "2026-12-14T18:13:18.223533+00:00",
