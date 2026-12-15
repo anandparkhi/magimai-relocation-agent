@@ -1,6 +1,25 @@
 {
   "history": [
     {
+      "company": "N26",
+      "id": "ddc39d6741f10e1d",
+      "location": "Madrid",
+      "posted_at": "2026-12-07T05:23:06-05:00",
+      "published_at": "2026-12-15T22:24:45.722781+00:00",
+      "receipts": {
+        "telegram": "187"
+      },
+      "regions": [
+        "europe"
+      ],
+      "remote": false,
+      "signal": "Relocation package",
+      "source": "ats:greenhouse",
+      "tags": [],
+      "title": "Head of Cloud & AI Risk",
+      "url": "https://n26.com/en-eu/careers/positions/8456143?gh_jid=8456143"
+    },
+    {
       "company": "Think Academy US",
       "id": "be0e168eba8ca03a",
       "location": "USA",
@@ -3553,21 +3572,6 @@
   "items": [
     {
       "company": "N26",
-      "id": "ddc39d6741f10e1d",
-      "location": "Madrid",
-      "posted_at": "2026-12-07T05:23:06-05:00",
-      "regions": [
-        "europe"
-      ],
-      "remote": false,
-      "signal": "Relocation package",
-      "source": "ats:greenhouse",
-      "tags": [],
-      "title": "Head of Cloud & AI Risk",
-      "url": "https://n26.com/en-eu/careers/positions/8456143?gh_jid=8456143"
-    },
-    {
-      "company": "N26",
       "id": "3d60cad95b0a4c85",
       "location": "Berlin",
       "posted_at": "2026-12-07T05:21:29-05:00",
@@ -4558,9 +4562,8 @@
       "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8444348"
     }
   ],
-  "last_posted_at": "2026-12-14T18:13:18.223533+00:00",
+  "last_posted_at": "2026-12-15T22:24:45.722781+00:00",
   "posted": {
-    "2026-11-30": 1,
     "2026-12-01": 1,
     "2026-12-03": 1,
     "2026-12-04": 2,
@@ -4573,6 +4576,7 @@
     "2026-12-11": 1,
     "2026-12-12": 1,
     "2026-12-13": 1,
-    "2026-12-14": 1
+    "2026-12-14": 1,
+    "2026-12-15": 1
   }
 }
