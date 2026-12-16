@@ -3572,70 +3572,6 @@
   "items": [
     {
       "company": "N26",
-      "id": "3d60cad95b0a4c85",
-      "location": "Berlin",
-      "posted_at": "2026-12-07T05:21:29-05:00",
-      "regions": [
-        "europe"
-      ],
-      "remote": false,
-      "signal": "Relocation package",
-      "source": "ats:greenhouse",
-      "tags": [],
-      "title": "Head of Cloud & AI Risk",
-      "url": "https://n26.com/en-eu/careers/positions/8455968?gh_jid=8455968"
-    },
-    {
-      "company": "N26",
-      "id": "5d1202242b8f7b11",
-      "location": "Berlin",
-      "posted_at": "2026-12-07T04:40:42-05:00",
-      "regions": [
-        "europe"
-      ],
-      "remote": false,
-      "signal": "Relocation package",
-      "source": "ats:greenhouse",
-      "tags": [],
-      "title": "Legal Counsel Banking Law & Litigation",
-      "url": "https://n26.com/en-eu/careers/positions/8436991?gh_jid=8436991"
-    },
-    {
-      "company": "Prime Intellect",
-      "id": "b5c089b41ea75f57",
-      "location": "USA",
-      "posted_at": "2026-12-07T05:06:22+00:00",
-      "regions": [
-        "remote_us"
-      ],
-      "remote": true,
-      "signal": "Visa sponsorship",
-      "source": "jobicy",
-      "tags": [
-        "Software Engineering"
-      ],
-      "title": "Member of Technical Staff - Training Platform",
-      "url": "https://jobicy.com/jobs/167827-member-of-technical-staff-training-platform"
-    },
-    {
-      "company": "Prime Intellect",
-      "id": "98265300d9b27c51",
-      "location": "APAC,  USA",
-      "posted_at": "2026-12-07T05:06:08+00:00",
-      "regions": [
-        "remote_us"
-      ],
-      "remote": true,
-      "signal": "Visa sponsorship",
-      "source": "jobicy",
-      "tags": [
-        "DevOps & Infrastructure"
-      ],
-      "title": "Member of Technical Staff - GPU Infrastructure",
-      "url": "https://jobicy.com/jobs/167822-member-of-technical-staff-gpu-infrastructure"
-    },
-    {
-      "company": "N26",
       "id": "05797abe5f69f88a",
       "location": "Berlin",
       "posted_at": "2026-12-08T05:20:38-05:00",
@@ -4560,6 +4496,39 @@
       "tags": [],
       "title": "CAO Transformation Program Manager",
       "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8444348"
+    },
+    {
+      "company": "OpenAI",
+      "id": "e1ce33eb651c6c6d",
+      "location": "Abu Dhabi, UAE",
+      "posted_at": "2026-12-16T10:40:54.050000+00:00",
+      "regions": [
+        "uae"
+      ],
+      "remote": true,
+      "signal": "Relocation assistance",
+      "source": "ats:ashby",
+      "tags": [
+        "Forward Deployed Engineering",
+        "Forward Deployed Engineering"
+      ],
+      "title": "Manager, Forward Deployed Engineering - UAE",
+      "url": "https://jobs.ashbyhq.com/openai/a5d7531f-2440-49c4-90dd-6dd4039910de"
+    },
+    {
+      "company": "Affirm",
+      "id": "a54d4fb8f1c01fa1",
+      "location": "Remote Spain",
+      "posted_at": "2026-12-16T05:38:04-05:00",
+      "regions": [
+        "europe"
+      ],
+      "remote": true,
+      "signal": "Visa sponsorship",
+      "source": "ats:greenhouse",
+      "tags": [],
+      "title": "Senior Software Engineer, Backend (Analytics Engineering EU)",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8228475003"
     }
   ],
   "last_posted_at": "2026-12-15T22:24:45.722781+00:00",

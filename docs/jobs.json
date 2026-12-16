@@ -1,85 +1,6 @@
 [
   {
     "company": "N26",
-    "id": "ddc39d6741f10e1d",
-    "location": "Madrid",
-    "posted_at": "2026-12-07T05:23:06-05:00",
-    "regions": [
-      "europe"
-    ],
-    "remote": false,
-    "signal": "Relocation package",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "Head of Cloud & AI Risk",
-    "url": "https://n26.com/en-eu/careers/positions/8456143?gh_jid=8456143"
-  },
-  {
-    "company": "N26",
-    "id": "3d60cad95b0a4c85",
-    "location": "Berlin",
-    "posted_at": "2026-12-07T05:21:29-05:00",
-    "regions": [
-      "europe"
-    ],
-    "remote": false,
-    "signal": "Relocation package",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "Head of Cloud & AI Risk",
-    "url": "https://n26.com/en-eu/careers/positions/8455968?gh_jid=8455968"
-  },
-  {
-    "company": "N26",
-    "id": "5d1202242b8f7b11",
-    "location": "Berlin",
-    "posted_at": "2026-12-07T04:40:42-05:00",
-    "regions": [
-      "europe"
-    ],
-    "remote": false,
-    "signal": "Relocation package",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "Legal Counsel Banking Law & Litigation",
-    "url": "https://n26.com/en-eu/careers/positions/8436991?gh_jid=8436991"
-  },
-  {
-    "company": "Prime Intellect",
-    "id": "b5c089b41ea75f57",
-    "location": "USA",
-    "posted_at": "2026-12-07T05:06:22+00:00",
-    "regions": [
-      "remote_us"
-    ],
-    "remote": true,
-    "signal": "Visa sponsorship",
-    "source": "jobicy",
-    "tags": [
-      "Software Engineering"
-    ],
-    "title": "Member of Technical Staff - Training Platform",
-    "url": "https://jobicy.com/jobs/167827-member-of-technical-staff-training-platform"
-  },
-  {
-    "company": "Prime Intellect",
-    "id": "98265300d9b27c51",
-    "location": "APAC,  USA",
-    "posted_at": "2026-12-07T05:06:08+00:00",
-    "regions": [
-      "remote_us"
-    ],
-    "remote": true,
-    "signal": "Visa sponsorship",
-    "source": "jobicy",
-    "tags": [
-      "DevOps & Infrastructure"
-    ],
-    "title": "Member of Technical Staff - GPU Infrastructure",
-    "url": "https://jobicy.com/jobs/167822-member-of-technical-staff-gpu-infrastructure"
-  },
-  {
-    "company": "N26",
     "id": "05797abe5f69f88a",
     "location": "Berlin",
     "posted_at": "2026-12-08T05:20:38-05:00",
@@ -868,142 +789,194 @@
     "url": "https://jobs.ashbyhq.com/openai/eb0fb75f-82f0-4906-a815-c32f3d22ad95"
   },
   {
-    "title": "Staff Machine Learning Engineer, Content Understanding",
     "company": "Pinterest",
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8268923",
+    "id": "2519f0cc0106b8e0",
     "location": "San Francisco, CA, US; Remote, US",
     "posted_at": "2026-12-15T14:05:09-05:00",
-    "source": "ats:greenhouse",
-    "remote": true,
-    "tags": [],
     "regions": [
       "remote_us"
     ],
+    "remote": true,
     "signal": "Relocation assistance",
-    "id": "2519f0cc0106b8e0"
+    "source": "ats:greenhouse",
+    "tags": [],
+    "title": "Staff Machine Learning Engineer, Content Understanding",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8268923"
   },
   {
-    "title": "Sr. Software Engineer",
     "company": "Pinterest",
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8430980",
+    "id": "196213d2b57ca2ee",
     "location": "Dublin, IE",
     "posted_at": "2026-12-15T11:17:06-05:00",
-    "source": "ats:greenhouse",
-    "remote": false,
-    "tags": [],
     "regions": [
       "europe"
     ],
+    "remote": false,
     "signal": "Relocation assistance",
-    "id": "196213d2b57ca2ee"
+    "source": "ats:greenhouse",
+    "tags": [],
+    "title": "Sr. Software Engineer",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8430980"
   },
   {
-    "title": "Senior Fraud Risk Management Analyst",
     "company": "N26",
-    "url": "https://n26.com/en-eu/careers/positions/8456811?gh_jid=8456811",
+    "id": "fef40a3178f487fd",
     "location": "Berlin",
     "posted_at": "2026-12-15T10:59:17-05:00",
-    "source": "ats:greenhouse",
-    "remote": false,
-    "tags": [],
     "regions": [
       "europe"
     ],
+    "remote": false,
     "signal": "Relocation package",
-    "id": "fef40a3178f487fd"
+    "source": "ats:greenhouse",
+    "tags": [],
+    "title": "Senior Fraud Risk Management Analyst",
+    "url": "https://n26.com/en-eu/careers/positions/8456811?gh_jid=8456811"
   },
   {
-    "title": "Sr. Client Account Manager, Financial Services",
     "company": "Pinterest",
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8475845",
+    "id": "440ef96ec748f49e",
     "location": "Toronto, ON, CA",
     "posted_at": "2026-12-14T19:16:23-05:00",
-    "source": "ats:greenhouse",
-    "remote": false,
-    "tags": [],
     "regions": [
       "canada"
     ],
+    "remote": false,
     "signal": "Relocation assistance",
-    "id": "440ef96ec748f49e"
+    "source": "ats:greenhouse",
+    "tags": [],
+    "title": "Sr. Client Account Manager, Financial Services",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8475845"
   },
   {
-    "title": "Sr. People Tech Specialist",
     "company": "Pinterest",
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8434999",
+    "id": "31a22d9219a212e6",
     "location": "San Francisco, CA, US; Remote, US",
     "posted_at": "2026-12-14T17:53:14-05:00",
-    "source": "ats:greenhouse",
-    "remote": true,
-    "tags": [],
     "regions": [
       "remote_us"
     ],
+    "remote": true,
     "signal": "Relocation assistance",
-    "id": "31a22d9219a212e6"
+    "source": "ats:greenhouse",
+    "tags": [],
+    "title": "Sr. People Tech Specialist",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8434999"
   },
   {
-    "title": "Sr. People Tech Specialist, Knowledge & Employee Self-Service",
     "company": "Pinterest",
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8427652",
+    "id": "06e4b67723abc8cc",
     "location": "San Francisco, CA, US; Remote, US",
     "posted_at": "2026-12-14T17:52:59-05:00",
-    "source": "ats:greenhouse",
-    "remote": true,
-    "tags": [],
     "regions": [
       "remote_us"
     ],
+    "remote": true,
     "signal": "Relocation assistance",
-    "id": "06e4b67723abc8cc"
+    "source": "ats:greenhouse",
+    "tags": [],
+    "title": "Sr. People Tech Specialist, Knowledge & Employee Self-Service",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8427652"
   },
   {
-    "title": "GTM Strategy & Operations, Technical Success",
     "company": "OpenAI",
-    "url": "https://jobs.ashbyhq.com/openai/c7fb8105-f760-40a6-84dc-0a49f9ed93da",
+    "id": "756c8f8a5a318d3d",
     "location": "London, UK",
     "posted_at": "2026-12-14T22:04:53.198000+00:00",
-    "source": "ats:ashby",
+    "regions": [
+      "europe"
+    ],
     "remote": true,
+    "signal": "Relocation support",
+    "source": "ats:ashby",
     "tags": [
       "Go To Market",
       "Strategy & Operations"
     ],
+    "title": "GTM Strategy & Operations, Technical Success",
+    "url": "https://jobs.ashbyhq.com/openai/c7fb8105-f760-40a6-84dc-0a49f9ed93da"
+  },
+  {
+    "company": "Pinterest",
+    "id": "e3ef28fc032c420c",
+    "location": "San Francisco, CA, US; New York, NY, US; Remote, US",
+    "posted_at": "2026-12-14T16:24:54-05:00",
+    "regions": [
+      "remote_us"
+    ],
+    "remote": true,
+    "signal": "Relocation assistance",
+    "source": "ats:greenhouse",
+    "tags": [],
+    "title": "Sr. Lead Project & Program Manager",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8454917"
+  },
+  {
+    "company": "Pinterest",
+    "id": "60dad98b1ccbe9b3",
+    "location": "Chicago, IL, US; Remote, US",
+    "posted_at": "2026-12-14T16:03:23-05:00",
+    "regions": [
+      "remote_us"
+    ],
+    "remote": true,
+    "signal": "Relocation assistance",
+    "source": "ats:greenhouse",
+    "tags": [],
+    "title": "CAO Transformation Program Manager",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8444348"
+  },
+  {
+    "title": "Manager, Forward Deployed Engineering - UAE",
+    "company": "OpenAI",
+    "url": "https://jobs.ashbyhq.com/openai/a5d7531f-2440-49c4-90dd-6dd4039910de",
+    "location": "Abu Dhabi, UAE",
+    "posted_at": "2026-12-16T10:40:54.050000+00:00",
+    "source": "ats:ashby",
+    "remote": true,
+    "tags": [
+      "Forward Deployed Engineering",
+      "Forward Deployed Engineering"
+    ],
+    "regions": [
+      "uae"
+    ],
+    "signal": "Relocation assistance",
+    "id": "e1ce33eb651c6c6d"
+  },
+  {
+    "title": "Senior Software Engineer, Backend (Analytics Engineering EU)",
+    "company": "Affirm",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8228475003",
+    "location": "Remote Spain",
+    "posted_at": "2026-12-16T05:38:04-05:00",
+    "source": "ats:greenhouse",
+    "remote": true,
+    "tags": [],
     "regions": [
       "europe"
     ],
-    "signal": "Relocation support",
-    "id": "756c8f8a5a318d3d"
+    "signal": "Visa sponsorship",
+    "id": "a54d4fb8f1c01fa1"
   },
   {
-    "title": "Sr. Lead Project & Program Manager",
-    "company": "Pinterest",
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8454917",
-    "location": "San Francisco, CA, US; New York, NY, US; Remote, US",
-    "posted_at": "2026-12-14T16:24:54-05:00",
-    "source": "ats:greenhouse",
-    "remote": true,
-    "tags": [],
+    "company": "N26",
+    "id": "ddc39d6741f10e1d",
+    "location": "Madrid",
+    "posted_at": "2026-12-07T05:23:06-05:00",
+    "published_at": "2026-12-15T22:24:45.722781+00:00",
+    "receipts": {
+      "telegram": "187"
+    },
     "regions": [
-      "remote_us"
+      "europe"
     ],
-    "signal": "Relocation assistance",
-    "id": "e3ef28fc032c420c"
-  },
-  {
-    "title": "CAO Transformation Program Manager",
-    "company": "Pinterest",
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8444348",
-    "location": "Chicago, IL, US; Remote, US",
-    "posted_at": "2026-12-14T16:03:23-05:00",
+    "remote": false,
+    "signal": "Relocation package",
     "source": "ats:greenhouse",
-    "remote": true,
     "tags": [],
-    "regions": [
-      "remote_us"
-    ],
-    "signal": "Relocation assistance",
-    "id": "60dad98b1ccbe9b3"
+    "title": "Head of Cloud & AI Risk",
+    "url": "https://n26.com/en-eu/careers/positions/8456143?gh_jid=8456143"
   },
   {
     "company": "Think Academy US",
@@ -1986,24 +1959,5 @@
     "tags": [],
     "title": "Senior Software Engineer II",
     "url": "https://www.samsara.com/company/careers/roles/8354253?gh_jid=8354253"
-  },
-  {
-    "company": "Pinterest",
-    "id": "ef08ae4677dab3d0",
-    "location": "Singapore, SG",
-    "posted_at": "2026-11-05T02:05:43-05:00",
-    "published_at": "2026-11-13T18:00:17.123012+00:00",
-    "receipts": {
-      "telegram": "137"
-    },
-    "regions": [
-      "singapore"
-    ],
-    "remote": false,
-    "signal": "Relocation assistance",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "Sr. Business Intelligence Analyst",
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8350415"
   }
 ]
