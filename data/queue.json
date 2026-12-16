@@ -2,6 +2,25 @@
   "history": [
     {
       "company": "N26",
+      "id": "05797abe5f69f88a",
+      "location": "Berlin",
+      "posted_at": "2026-12-08T05:20:38-05:00",
+      "published_at": "2026-12-16T13:51:03.601358+00:00",
+      "receipts": {
+        "telegram": "188"
+      },
+      "regions": [
+        "europe"
+      ],
+      "remote": false,
+      "signal": "Relocation package",
+      "source": "ats:greenhouse",
+      "tags": [],
+      "title": "Lead, Technology Strategy & Execution",
+      "url": "https://n26.com/en-eu/careers/positions/8420311?gh_jid=8420311"
+    },
+    {
+      "company": "N26",
       "id": "ddc39d6741f10e1d",
       "location": "Madrid",
       "posted_at": "2026-12-07T05:23:06-05:00",
@@ -3572,21 +3591,6 @@
   "items": [
     {
       "company": "N26",
-      "id": "05797abe5f69f88a",
-      "location": "Berlin",
-      "posted_at": "2026-12-08T05:20:38-05:00",
-      "regions": [
-        "europe"
-      ],
-      "remote": false,
-      "signal": "Relocation package",
-      "source": "ats:greenhouse",
-      "tags": [],
-      "title": "Lead, Technology Strategy & Execution",
-      "url": "https://n26.com/en-eu/careers/positions/8420311?gh_jid=8420311"
-    },
-    {
-      "company": "N26",
       "id": "742eaf97b1088226",
       "location": "Berlin",
       "posted_at": "2026-12-08T04:36:08-05:00",
@@ -4531,9 +4535,8 @@
       "url": "https://job-boards.greenhouse.io/affirm/jobs/8228475003"
     }
   ],
-  "last_posted_at": "2026-12-15T22:24:45.722781+00:00",
+  "last_posted_at": "2026-12-16T13:51:03.601358+00:00",
   "posted": {
-    "2026-12-01": 1,
     "2026-12-03": 1,
     "2026-12-04": 2,
     "2026-12-05": 2,
@@ -4546,6 +4549,7 @@
     "2026-12-12": 1,
     "2026-12-13": 1,
     "2026-12-14": 1,
-    "2026-12-15": 1
+    "2026-12-15": 1,
+    "2026-12-16": 1
   }
 }
