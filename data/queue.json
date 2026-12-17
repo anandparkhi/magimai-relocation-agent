@@ -1,6 +1,25 @@
 {
   "history": [
     {
+      "company": "Pinterest",
+      "id": "227d65f56663d198",
+      "location": "Dublin, IE",
+      "posted_at": "2026-12-08T04:14:27-05:00",
+      "published_at": "2026-12-17T15:49:56.971701+00:00",
+      "receipts": {
+        "telegram": "190"
+      },
+      "regions": [
+        "europe"
+      ],
+      "remote": false,
+      "signal": "Relocation assistance",
+      "source": "ats:greenhouse",
+      "tags": [],
+      "title": "Client Partner, UK Mid-Market",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8456541"
+    },
+    {
       "company": "N26",
       "id": "742eaf97b1088226",
       "location": "Berlin",
@@ -3609,21 +3628,6 @@
   ],
   "items": [
     {
-      "company": "Pinterest",
-      "id": "227d65f56663d198",
-      "location": "Dublin, IE",
-      "posted_at": "2026-12-08T04:14:27-05:00",
-      "regions": [
-        "europe"
-      ],
-      "remote": false,
-      "signal": "Relocation assistance",
-      "source": "ats:greenhouse",
-      "tags": [],
-      "title": "Client Partner, UK Mid-Market",
-      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8456541"
-    },
-    {
       "company": "Anthropic",
       "id": "d33b69c49ad0c63b",
       "location": "USA",
@@ -4583,7 +4587,7 @@
       "url": "https://n26.com/en-eu/careers/positions/8494459?gh_jid=8494459"
     }
   ],
-  "last_posted_at": "2026-12-17T09:03:59.292038+00:00",
+  "last_posted_at": "2026-12-17T15:49:56.971701+00:00",
   "posted": {
     "2026-12-03": 1,
     "2026-12-04": 2,
@@ -4599,6 +4603,6 @@
     "2026-12-14": 1,
     "2026-12-15": 1,
     "2026-12-16": 1,
-    "2026-12-17": 1
+    "2026-12-17": 2
   }
 }
