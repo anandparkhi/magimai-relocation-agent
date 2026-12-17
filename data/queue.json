@@ -2,6 +2,25 @@
   "history": [
     {
       "company": "N26",
+      "id": "742eaf97b1088226",
+      "location": "Berlin",
+      "posted_at": "2026-12-08T04:36:08-05:00",
+      "published_at": "2026-12-17T09:03:59.292038+00:00",
+      "receipts": {
+        "telegram": "189"
+      },
+      "regions": [
+        "europe"
+      ],
+      "remote": false,
+      "signal": "Relocation package",
+      "source": "ats:greenhouse",
+      "tags": [],
+      "title": "Head of Business Internal Audit",
+      "url": "https://n26.com/en-eu/careers/positions/8462206?gh_jid=8462206"
+    },
+    {
+      "company": "N26",
       "id": "05797abe5f69f88a",
       "location": "Berlin",
       "posted_at": "2026-12-08T05:20:38-05:00",
@@ -3590,21 +3609,6 @@
   ],
   "items": [
     {
-      "company": "N26",
-      "id": "742eaf97b1088226",
-      "location": "Berlin",
-      "posted_at": "2026-12-08T04:36:08-05:00",
-      "regions": [
-        "europe"
-      ],
-      "remote": false,
-      "signal": "Relocation package",
-      "source": "ats:greenhouse",
-      "tags": [],
-      "title": "Head of Business Internal Audit",
-      "url": "https://n26.com/en-eu/careers/positions/8462206?gh_jid=8462206"
-    },
-    {
       "company": "Pinterest",
       "id": "227d65f56663d198",
       "location": "Dublin, IE",
@@ -4579,7 +4583,7 @@
       "url": "https://n26.com/en-eu/careers/positions/8494459?gh_jid=8494459"
     }
   ],
-  "last_posted_at": "2026-12-16T13:51:03.601358+00:00",
+  "last_posted_at": "2026-12-17T09:03:59.292038+00:00",
   "posted": {
     "2026-12-03": 1,
     "2026-12-04": 2,
@@ -4594,6 +4598,7 @@
     "2026-12-13": 1,
     "2026-12-14": 1,
     "2026-12-15": 1,
-    "2026-12-16": 1
+    "2026-12-16": 1,
+    "2026-12-17": 1
   }
 }
