@@ -1,21 +1,6 @@
 [
   {
     "company": "N26",
-    "id": "05797abe5f69f88a",
-    "location": "Berlin",
-    "posted_at": "2026-12-08T05:20:38-05:00",
-    "regions": [
-      "europe"
-    ],
-    "remote": false,
-    "signal": "Relocation package",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "Lead, Technology Strategy & Execution",
-    "url": "https://n26.com/en-eu/careers/positions/8420311?gh_jid=8420311"
-  },
-  {
-    "company": "N26",
     "id": "742eaf97b1088226",
     "location": "Berlin",
     "posted_at": "2026-12-08T04:36:08-05:00",
@@ -43,54 +28,6 @@
     "tags": [],
     "title": "Client Partner, UK Mid-Market",
     "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8456541"
-  },
-  {
-    "company": "OpenAI",
-    "id": "5af7b1ccfac91043",
-    "location": "Abu Dhabi, UAE",
-    "posted_at": "2026-12-07T23:30:37.664000+00:00",
-    "regions": [
-      "uae"
-    ],
-    "remote": true,
-    "signal": "Relocation assistance",
-    "source": "ats:ashby",
-    "tags": [
-      "Forward Deployed Engineering",
-      "Forward Deployed Engineering"
-    ],
-    "title": "Deployment Lead - UAE",
-    "url": "https://jobs.ashbyhq.com/openai/fab04f0a-42b2-4a96-9f03-db4819b5acd7"
-  },
-  {
-    "company": "Pinterest",
-    "id": "1ed6d13d9c8d7c6b",
-    "location": "San Francisco, CA, US; Remote, US",
-    "posted_at": "2026-12-07T18:06:02-05:00",
-    "regions": [
-      "remote_us"
-    ],
-    "remote": true,
-    "signal": "Relocation assistance",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "Director, Technical Program Management",
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7494656"
-  },
-  {
-    "company": "Pinterest",
-    "id": "7efadb0adaff4c56",
-    "location": "San Francisco, CA, US; Seattle, WA, US; Remote, US",
-    "posted_at": "2026-12-07T15:42:00-05:00",
-    "regions": [
-      "remote_us"
-    ],
-    "remote": true,
-    "signal": "Relocation assistance",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "Director of Product Management, Safety",
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8430338"
   },
   {
     "company": "Anthropic",
@@ -295,21 +232,6 @@
     "tags": [],
     "title": "Director, Sales SMB",
     "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8430273"
-  },
-  {
-    "company": "Pinterest",
-    "id": "cf6fa63febc2fa96",
-    "location": "San Francisco, CA, US; Remote, US",
-    "posted_at": "2026-12-07T14:07:24-05:00",
-    "regions": [
-      "remote_us"
-    ],
-    "remote": true,
-    "signal": "Relocation assistance",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "Engineering Manager II, Observability",
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8399949"
   },
   {
     "company": "Samsara",
@@ -927,37 +849,163 @@
     "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8444348"
   },
   {
-    "title": "Manager, Forward Deployed Engineering - UAE",
     "company": "OpenAI",
-    "url": "https://jobs.ashbyhq.com/openai/a5d7531f-2440-49c4-90dd-6dd4039910de",
+    "id": "e1ce33eb651c6c6d",
     "location": "Abu Dhabi, UAE",
     "posted_at": "2026-12-16T10:40:54.050000+00:00",
-    "source": "ats:ashby",
+    "regions": [
+      "uae"
+    ],
     "remote": true,
+    "signal": "Relocation assistance",
+    "source": "ats:ashby",
     "tags": [
       "Forward Deployed Engineering",
       "Forward Deployed Engineering"
     ],
-    "regions": [
-      "uae"
-    ],
-    "signal": "Relocation assistance",
-    "id": "e1ce33eb651c6c6d"
+    "title": "Manager, Forward Deployed Engineering - UAE",
+    "url": "https://jobs.ashbyhq.com/openai/a5d7531f-2440-49c4-90dd-6dd4039910de"
   },
   {
-    "title": "Senior Software Engineer, Backend (Analytics Engineering EU)",
     "company": "Affirm",
-    "url": "https://job-boards.greenhouse.io/affirm/jobs/8228475003",
+    "id": "a54d4fb8f1c01fa1",
     "location": "Remote Spain",
     "posted_at": "2026-12-16T05:38:04-05:00",
+    "regions": [
+      "europe"
+    ],
+    "remote": true,
+    "signal": "Visa sponsorship",
+    "source": "ats:greenhouse",
+    "tags": [],
+    "title": "Senior Software Engineer, Backend (Analytics Engineering EU)",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8228475003"
+  },
+  {
+    "title": "Senior Security Engineer, IT Security",
+    "company": "Flex",
+    "url": "https://job-boards.greenhouse.io/flex/jobs/4765207005",
+    "location": "New York, NY; Remote - Global; San Francisco, CA",
+    "posted_at": "2026-12-16T15:37:18-05:00",
     "source": "ats:greenhouse",
     "remote": true,
+    "tags": [],
+    "regions": [
+      "remote_us"
+    ],
+    "signal": "Relocation assistance",
+    "id": "13d0c01d3ddf0b59"
+  },
+  {
+    "title": "Senior Security Engineer, Application Security",
+    "company": "Flex",
+    "url": "https://job-boards.greenhouse.io/flex/jobs/4765175005",
+    "location": "New York, NY; Remote - Global; San Francisco, CA",
+    "posted_at": "2026-12-16T15:19:18-05:00",
+    "source": "ats:greenhouse",
+    "remote": true,
+    "tags": [],
+    "regions": [
+      "remote_us"
+    ],
+    "signal": "Relocation assistance",
+    "id": "2e1467c00953b3bc"
+  },
+  {
+    "title": "Global Head of Design, Engineering, and Construction",
+    "company": "Anthropic",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5511457008",
+    "location": "Remote-Friendly (Travel Required), United States",
+    "posted_at": "2026-12-16T14:37:20-05:00",
+    "source": "ats:greenhouse",
+    "remote": true,
+    "tags": [],
+    "regions": [
+      "remote_us"
+    ],
+    "signal": "Visa sponsorship",
+    "id": "e93c2e09a5a08bd5"
+  },
+  {
+    "title": "Business Development Representative",
+    "company": "Anthropic",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5496910008",
+    "location": "Dublin, IE",
+    "posted_at": "2026-12-16T12:08:48-05:00",
+    "source": "ats:greenhouse",
+    "remote": false,
     "tags": [],
     "regions": [
       "europe"
     ],
     "signal": "Visa sponsorship",
-    "id": "a54d4fb8f1c01fa1"
+    "id": "04f063784ad06877"
+  },
+  {
+    "title": "CGI Artist",
+    "company": "Above and Beyond Therapy",
+    "url": "https://above.teamtailor.com/jobs/8898764-cgi-artist",
+    "location": "",
+    "posted_at": "2026-12-16T17:54:02+01:00",
+    "source": "ats:teamtailor",
+    "remote": false,
+    "tags": [
+      "Physical Design"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "signal": "LLM: Explicit mention of work permit and relocation assistance available",
+    "id": "04e00b52a6c11915"
+  },
+  {
+    "title": "Software Engineer II, Risk Engineering",
+    "company": "Flex",
+    "url": "https://job-boards.greenhouse.io/flex/jobs/4765102005",
+    "location": "Remote - Global",
+    "posted_at": "2026-12-16T11:30:51-05:00",
+    "source": "ats:greenhouse",
+    "remote": true,
+    "tags": [],
+    "regions": [
+      "remote_us"
+    ],
+    "signal": "Relocation assistance",
+    "id": "efab7ac11a9d8fa0"
+  },
+  {
+    "title": "ICT GRC – Risk & Compliance Manager",
+    "company": "N26",
+    "url": "https://n26.com/en-eu/careers/positions/8494459?gh_jid=8494459",
+    "location": "Madrid",
+    "posted_at": "2026-12-16T09:29:38-05:00",
+    "source": "ats:greenhouse",
+    "remote": false,
+    "tags": [],
+    "regions": [
+      "europe"
+    ],
+    "signal": "Relocation package",
+    "id": "20be4d66bd34b6ad"
+  },
+  {
+    "company": "N26",
+    "id": "05797abe5f69f88a",
+    "location": "Berlin",
+    "posted_at": "2026-12-08T05:20:38-05:00",
+    "published_at": "2026-12-16T13:51:03.601358+00:00",
+    "receipts": {
+      "telegram": "188"
+    },
+    "regions": [
+      "europe"
+    ],
+    "remote": false,
+    "signal": "Relocation package",
+    "source": "ats:greenhouse",
+    "tags": [],
+    "title": "Lead, Technology Strategy & Execution",
+    "url": "https://n26.com/en-eu/careers/positions/8420311?gh_jid=8420311"
   },
   {
     "company": "N26",
@@ -1940,24 +1988,5 @@
     "tags": [],
     "title": "Data Director, Growth and Marketing",
     "url": "https://job-boards.greenhouse.io/monzo/jobs/8336726"
-  },
-  {
-    "company": "Samsara",
-    "id": "2e2b16c2a1f8473a",
-    "location": "Remote - US",
-    "posted_at": "2026-11-05T21:09:17-05:00",
-    "published_at": "2026-11-14T09:39:15.181662+00:00",
-    "receipts": {
-      "telegram": "138"
-    },
-    "regions": [
-      "remote_us"
-    ],
-    "remote": true,
-    "signal": "Relocation assistance",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "Senior Software Engineer II",
-    "url": "https://www.samsara.com/company/careers/roles/8354253?gh_jid=8354253"
   }
 ]
