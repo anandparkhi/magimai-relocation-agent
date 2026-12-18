@@ -1,6 +1,27 @@
 {
   "history": [
     {
+      "company": "Anthropic",
+      "id": "d33b69c49ad0c63b",
+      "location": "USA",
+      "posted_at": "2026-12-09T12:03:06+00:00",
+      "published_at": "2026-12-18T08:59:52.720636+00:00",
+      "receipts": {
+        "telegram": "191"
+      },
+      "regions": [
+        "remote_us"
+      ],
+      "remote": true,
+      "signal": "Visa sponsorship",
+      "source": "jobicy",
+      "tags": [
+        "Sales"
+      ],
+      "title": "Applied AI Architect, Public Sector (State & Local Government)",
+      "url": "https://jobicy.com/jobs/168212-applied-ai-architect-public-sector-state-local-government"
+    },
+    {
       "company": "Pinterest",
       "id": "227d65f56663d198",
       "location": "Dublin, IE",
@@ -3629,23 +3650,6 @@
   "items": [
     {
       "company": "Anthropic",
-      "id": "d33b69c49ad0c63b",
-      "location": "USA",
-      "posted_at": "2026-12-09T12:03:06+00:00",
-      "regions": [
-        "remote_us"
-      ],
-      "remote": true,
-      "signal": "Visa sponsorship",
-      "source": "jobicy",
-      "tags": [
-        "Sales"
-      ],
-      "title": "Applied AI Architect, Public Sector (State & Local Government)",
-      "url": "https://jobicy.com/jobs/168212-applied-ai-architect-public-sector-state-local-government"
-    },
-    {
-      "company": "Anthropic",
       "id": "719a0b20d6d98227",
       "location": "USA",
       "posted_at": "2026-12-09T12:02:53+00:00",
@@ -4622,9 +4626,8 @@
       "url": "https://above.teamtailor.com/jobs/8898242-technical-project-manager"
     }
   ],
-  "last_posted_at": "2026-12-17T15:49:56.971701+00:00",
+  "last_posted_at": "2026-12-18T08:59:52.720636+00:00",
   "posted": {
-    "2026-12-03": 1,
     "2026-12-04": 2,
     "2026-12-05": 2,
     "2026-12-06": 2,
@@ -4638,6 +4641,7 @@
     "2026-12-14": 1,
     "2026-12-15": 1,
     "2026-12-16": 1,
-    "2026-12-17": 2
+    "2026-12-17": 2,
+    "2026-12-18": 1
   }
 }
