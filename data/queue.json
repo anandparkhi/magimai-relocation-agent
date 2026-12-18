@@ -2,6 +2,27 @@
   "history": [
     {
       "company": "Anthropic",
+      "id": "719a0b20d6d98227",
+      "location": "USA",
+      "posted_at": "2026-12-09T12:02:53+00:00",
+      "published_at": "2026-12-18T15:39:08.057104+00:00",
+      "receipts": {
+        "telegram": "192"
+      },
+      "regions": [
+        "remote_us"
+      ],
+      "remote": true,
+      "signal": "Visa sponsorship",
+      "source": "jobicy",
+      "tags": [
+        "Sales"
+      ],
+      "title": "Applied AI Architect, Public Sector (GovTech)",
+      "url": "https://jobicy.com/jobs/168206-applied-ai-architect-public-sector-govtech"
+    },
+    {
+      "company": "Anthropic",
       "id": "d33b69c49ad0c63b",
       "location": "USA",
       "posted_at": "2026-12-09T12:03:06+00:00",
@@ -3649,23 +3670,6 @@
   ],
   "items": [
     {
-      "company": "Anthropic",
-      "id": "719a0b20d6d98227",
-      "location": "USA",
-      "posted_at": "2026-12-09T12:02:53+00:00",
-      "regions": [
-        "remote_us"
-      ],
-      "remote": true,
-      "signal": "Visa sponsorship",
-      "source": "jobicy",
-      "tags": [
-        "Sales"
-      ],
-      "title": "Applied AI Architect, Public Sector (GovTech)",
-      "url": "https://jobicy.com/jobs/168206-applied-ai-architect-public-sector-govtech"
-    },
-    {
       "company": "Affirm",
       "id": "04edbca8d047d5ff",
       "location": "Remote Spain",
@@ -4626,7 +4630,7 @@
       "url": "https://above.teamtailor.com/jobs/8898242-technical-project-manager"
     }
   ],
-  "last_posted_at": "2026-12-18T08:59:52.720636+00:00",
+  "last_posted_at": "2026-12-18T15:39:08.057104+00:00",
   "posted": {
     "2026-12-04": 2,
     "2026-12-05": 2,
@@ -4642,6 +4646,6 @@
     "2026-12-15": 1,
     "2026-12-16": 1,
     "2026-12-17": 2,
-    "2026-12-18": 1
+    "2026-12-18": 2
   }
 }
