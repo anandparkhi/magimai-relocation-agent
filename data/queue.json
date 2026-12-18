@@ -3662,51 +3662,6 @@
       "url": "https://jobicy.com/jobs/168206-applied-ai-architect-public-sector-govtech"
     },
     {
-      "company": "Pinterest",
-      "id": "cdab2972409421a9",
-      "location": "San Francisco, CA, US; Remote, US",
-      "posted_at": "2026-12-08T17:13:00-05:00",
-      "regions": [
-        "remote_us"
-      ],
-      "remote": true,
-      "signal": "Relocation assistance",
-      "source": "ats:greenhouse",
-      "tags": [],
-      "title": "Sr. Staff Machine Learning Engineer, Growth Science",
-      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8464429"
-    },
-    {
-      "company": "Pinterest",
-      "id": "85cafe152434bff8",
-      "location": "San Francisco, CA, US; Remote, US",
-      "posted_at": "2026-12-08T14:20:39-05:00",
-      "regions": [
-        "remote_us"
-      ],
-      "remote": true,
-      "signal": "Relocation assistance",
-      "source": "ats:greenhouse",
-      "tags": [],
-      "title": "Sr. Software Engineer, Big Data, tvScientific",
-      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8402429"
-    },
-    {
-      "company": "N26",
-      "id": "ddf38061d8e80312",
-      "location": "Barcelona",
-      "posted_at": "2026-12-08T09:13:25-05:00",
-      "regions": [
-        "europe"
-      ],
-      "remote": false,
-      "signal": "Relocation package",
-      "source": "ats:greenhouse",
-      "tags": [],
-      "title": "Lead, Technology Strategy & Execution",
-      "url": "https://n26.com/en-eu/careers/positions/8463000?gh_jid=8463000"
-    },
-    {
       "company": "Affirm",
       "id": "04edbca8d047d5ff",
       "location": "Remote Spain",
@@ -4585,6 +4540,86 @@
       "tags": [],
       "title": "ICT GRC – Risk & Compliance Manager",
       "url": "https://n26.com/en-eu/careers/positions/8494459?gh_jid=8494459"
+    },
+    {
+      "company": "Anthropic",
+      "id": "a8420aeea6bb65ce",
+      "location": "Remote-Friendly (Travel Required), United States",
+      "posted_at": "2026-12-17T19:04:03-05:00",
+      "regions": [
+        "remote_us"
+      ],
+      "remote": true,
+      "signal": "Visa sponsorship",
+      "source": "ats:greenhouse",
+      "tags": [],
+      "title": "OT Security Engineer, Physical Security and Building Systems",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5513121008"
+    },
+    {
+      "company": "OpenAI",
+      "id": "f570473598a7b51a",
+      "location": "Dublin, Ireland",
+      "posted_at": "2026-12-17T15:52:46.335000+00:00",
+      "regions": [
+        "europe"
+      ],
+      "remote": false,
+      "signal": "Relocation assistance",
+      "source": "ats:ashby",
+      "tags": [
+        "Go To Market",
+        "Sales"
+      ],
+      "title": "Enterprise Account Associate - EMEA (Arabic Speaking)",
+      "url": "https://jobs.ashbyhq.com/openai/2c97f0c7-203f-44da-a9ea-875e9a755a82"
+    },
+    {
+      "company": "Anthropic",
+      "id": "428670a4e5c99bfb",
+      "location": "London, UK",
+      "posted_at": "2026-12-17T09:26:30-05:00",
+      "regions": [
+        "europe"
+      ],
+      "remote": false,
+      "signal": "Visa sponsorship",
+      "source": "ats:greenhouse",
+      "tags": [],
+      "title": "Head of International Public Sector",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5513212008"
+    },
+    {
+      "company": "Anthropic",
+      "id": "e8f8659730d78f0a",
+      "location": "Dublin, IE",
+      "posted_at": "2026-12-17T07:45:29-05:00",
+      "regions": [
+        "europe"
+      ],
+      "remote": false,
+      "signal": "Visa sponsorship",
+      "source": "ats:greenhouse",
+      "tags": [],
+      "title": "Manager, Applied AI Architects Startups EMEA (New Business)",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5513387008"
+    },
+    {
+      "company": "Above and Beyond Therapy",
+      "id": "69e3a1f0613f5bd5",
+      "location": "",
+      "posted_at": "2026-12-16T16:28:24+01:00",
+      "regions": [
+        "europe"
+      ],
+      "remote": false,
+      "signal": "LLM: Work permit and relocation assistance explicitly offered",
+      "source": "ats:teamtailor",
+      "tags": [
+        "Engineering"
+      ],
+      "title": "Technical Project Manager",
+      "url": "https://above.teamtailor.com/jobs/8898242-technical-project-manager"
     }
   ],
   "last_posted_at": "2026-12-17T15:49:56.971701+00:00",
