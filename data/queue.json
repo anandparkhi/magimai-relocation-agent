@@ -1,6 +1,25 @@
 {
   "history": [
     {
+      "company": "Affirm",
+      "id": "04edbca8d047d5ff",
+      "location": "Remote Spain",
+      "posted_at": "2026-12-10T09:43:39-05:00",
+      "published_at": "2026-12-19T08:47:55.610684+00:00",
+      "receipts": {
+        "telegram": "193"
+      },
+      "regions": [
+        "europe"
+      ],
+      "remote": true,
+      "signal": "Visa sponsorship",
+      "source": "ats:greenhouse",
+      "tags": [],
+      "title": "Staff Machine Learning Engineer (Credit International ML)",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8231488003"
+    },
+    {
       "company": "Anthropic",
       "id": "719a0b20d6d98227",
       "location": "USA",
@@ -3670,21 +3689,6 @@
   ],
   "items": [
     {
-      "company": "Affirm",
-      "id": "04edbca8d047d5ff",
-      "location": "Remote Spain",
-      "posted_at": "2026-12-10T09:43:39-05:00",
-      "regions": [
-        "europe"
-      ],
-      "remote": true,
-      "signal": "Visa sponsorship",
-      "source": "ats:greenhouse",
-      "tags": [],
-      "title": "Staff Machine Learning Engineer (Credit International ML)",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8231488003"
-    },
-    {
       "company": "N26",
       "id": "f9e268d67b2a4c0f",
       "location": "Madrid",
@@ -4704,9 +4708,8 @@
       "url": "https://jobs.ashbyhq.com/openai/54d62cf0-405f-4436-9400-dccf783a8673"
     }
   ],
-  "last_posted_at": "2026-12-18T15:39:08.057104+00:00",
+  "last_posted_at": "2026-12-19T08:47:55.610684+00:00",
   "posted": {
-    "2026-12-04": 2,
     "2026-12-05": 2,
     "2026-12-06": 2,
     "2026-12-07": 1,
@@ -4720,6 +4723,7 @@
     "2026-12-15": 1,
     "2026-12-16": 1,
     "2026-12-17": 2,
-    "2026-12-18": 2
+    "2026-12-18": 2,
+    "2026-12-19": 1
   }
 }
