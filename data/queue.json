@@ -1,6 +1,25 @@
 {
   "history": [
     {
+      "company": "N26",
+      "id": "f9e268d67b2a4c0f",
+      "location": "Madrid",
+      "posted_at": "2026-12-10T09:39:56-05:00",
+      "published_at": "2026-12-19T14:49:16.844595+00:00",
+      "receipts": {
+        "telegram": "194"
+      },
+      "regions": [
+        "europe"
+      ],
+      "remote": false,
+      "signal": "Relocation package",
+      "source": "ats:greenhouse",
+      "tags": [],
+      "title": "Sanctions Operations Analyst",
+      "url": "https://n26.com/en-eu/careers/positions/8456046?gh_jid=8456046"
+    },
+    {
       "company": "Affirm",
       "id": "04edbca8d047d5ff",
       "location": "Remote Spain",
@@ -3689,21 +3708,6 @@
   ],
   "items": [
     {
-      "company": "N26",
-      "id": "f9e268d67b2a4c0f",
-      "location": "Madrid",
-      "posted_at": "2026-12-10T09:39:56-05:00",
-      "regions": [
-        "europe"
-      ],
-      "remote": false,
-      "signal": "Relocation package",
-      "source": "ats:greenhouse",
-      "tags": [],
-      "title": "Sanctions Operations Analyst",
-      "url": "https://n26.com/en-eu/careers/positions/8456046?gh_jid=8456046"
-    },
-    {
       "company": "Roboflow",
       "id": "d624f65035d7df05",
       "location": "USA",
@@ -4708,7 +4712,7 @@
       "url": "https://jobs.ashbyhq.com/openai/54d62cf0-405f-4436-9400-dccf783a8673"
     }
   ],
-  "last_posted_at": "2026-12-19T08:47:55.610684+00:00",
+  "last_posted_at": "2026-12-19T14:49:16.844595+00:00",
   "posted": {
     "2026-12-05": 2,
     "2026-12-06": 2,
@@ -4724,6 +4728,6 @@
     "2026-12-16": 1,
     "2026-12-17": 2,
     "2026-12-18": 2,
-    "2026-12-19": 1
+    "2026-12-19": 2
   }
 }
