@@ -3765,36 +3765,6 @@
       "url": "https://n26.com/en-eu/careers/positions/8456048?gh_jid=8456048"
     },
     {
-      "company": "Pinterest",
-      "id": "a0035dc7b6d59eef",
-      "location": "San Francisco, CA, US; Remote, US",
-      "posted_at": "2026-12-09T16:29:02-05:00",
-      "regions": [
-        "remote_us"
-      ],
-      "remote": true,
-      "signal": "Relocation assistance",
-      "source": "ats:greenhouse",
-      "tags": [],
-      "title": "Sr. Counsel",
-      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8413811"
-    },
-    {
-      "company": "Pinterest",
-      "id": "28900cb25f9e9e3f",
-      "location": "Dublin, IE",
-      "posted_at": "2026-12-09T12:00:45-05:00",
-      "regions": [
-        "europe"
-      ],
-      "remote": false,
-      "signal": "Relocation assistance",
-      "source": "ats:greenhouse",
-      "tags": [],
-      "title": "Director, Sales SMB",
-      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8430273"
-    },
-    {
       "company": "Samsara",
       "id": "f62e5e0a45c02f89",
       "location": "London - UK2",
@@ -4628,6 +4598,110 @@
       ],
       "title": "Technical Project Manager",
       "url": "https://above.teamtailor.com/jobs/8898242-technical-project-manager"
+    },
+    {
+      "company": "Kodiak AI, Inc.",
+      "id": "5481efb700e0b120",
+      "location": "USA",
+      "posted_at": "2026-12-19T02:50:26+00:00",
+      "regions": [
+        "remote_us"
+      ],
+      "remote": true,
+      "signal": "Visa sponsorship",
+      "source": "jobicy",
+      "tags": [
+        "Business Development"
+      ],
+      "title": "Vice President of Commercialization",
+      "url": "https://jobicy.com/jobs/163158-vice-president-of-commercialization"
+    },
+    {
+      "company": "OpenAI",
+      "id": "7f37c4fa74a71f24",
+      "location": "Singapore",
+      "posted_at": "2026-12-18T21:59:19.950000+00:00",
+      "regions": [
+        "singapore"
+      ],
+      "remote": true,
+      "signal": "Relocation assistance",
+      "source": "ats:ashby",
+      "tags": [
+        "User Operations",
+        "Support Delivery"
+      ],
+      "title": "AI Support Engineer, Ads - Singapore (Weekend Shift)",
+      "url": "https://jobs.ashbyhq.com/openai/0c3aa73b-88a5-4d1d-bdab-aea49e214b95"
+    },
+    {
+      "company": "OpenAI",
+      "id": "cfd4e2f8e42726cc",
+      "location": "Singapore",
+      "posted_at": "2026-12-18T21:59:17.872000+00:00",
+      "regions": [
+        "singapore"
+      ],
+      "remote": true,
+      "signal": "Relocation assistance",
+      "source": "ats:ashby",
+      "tags": [
+        "User Operations",
+        "Support Delivery"
+      ],
+      "title": "AI Support Engineer, Ads - Singapore",
+      "url": "https://jobs.ashbyhq.com/openai/f3eb3180-aba2-42a6-bad7-3f3404fb7b3e"
+    },
+    {
+      "company": "Pinterest",
+      "id": "3d2d6ce2a06a2a89",
+      "location": "San Francisco, CA, US; Remote, US",
+      "posted_at": "2026-12-18T16:29:06-05:00",
+      "regions": [
+        "remote_us"
+      ],
+      "remote": true,
+      "signal": "Relocation assistance",
+      "source": "ats:greenhouse",
+      "tags": [],
+      "title": "IT Helpdesk Specialist II",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8495523"
+    },
+    {
+      "company": "OpenAI",
+      "id": "a599d6bacfc6c778",
+      "location": "London, UK",
+      "posted_at": "2026-12-18T15:52:41.403000+00:00",
+      "regions": [
+        "europe"
+      ],
+      "remote": false,
+      "signal": "Relocation assistance",
+      "source": "ats:ashby",
+      "tags": [
+        "Go To Market",
+        "Technical Success"
+      ],
+      "title": "Applied AI Engineer, Plugins",
+      "url": "https://jobs.ashbyhq.com/openai/9bd42fb4-5017-410e-bb3f-7b1e4636cdfb"
+    },
+    {
+      "company": "OpenAI",
+      "id": "760fcd8209343fea",
+      "location": "Singapore",
+      "posted_at": "2026-12-18T09:35:33.240000+00:00",
+      "regions": [
+        "singapore"
+      ],
+      "remote": true,
+      "signal": "Relocation assistance",
+      "source": "ats:ashby",
+      "tags": [
+        "Go To Market",
+        "Technical Success"
+      ],
+      "title": "Value Engineer, APAC",
+      "url": "https://jobs.ashbyhq.com/openai/54d62cf0-405f-4436-9400-dccf783a8673"
     }
   ],
   "last_posted_at": "2026-12-18T15:39:08.057104+00:00",

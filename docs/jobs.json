@@ -1,39 +1,5 @@
 [
   {
-    "company": "Anthropic",
-    "id": "d33b69c49ad0c63b",
-    "location": "USA",
-    "posted_at": "2026-12-09T12:03:06+00:00",
-    "regions": [
-      "remote_us"
-    ],
-    "remote": true,
-    "signal": "Visa sponsorship",
-    "source": "jobicy",
-    "tags": [
-      "Sales"
-    ],
-    "title": "Applied AI Architect, Public Sector (State & Local Government)",
-    "url": "https://jobicy.com/jobs/168212-applied-ai-architect-public-sector-state-local-government"
-  },
-  {
-    "company": "Anthropic",
-    "id": "719a0b20d6d98227",
-    "location": "USA",
-    "posted_at": "2026-12-09T12:02:53+00:00",
-    "regions": [
-      "remote_us"
-    ],
-    "remote": true,
-    "signal": "Visa sponsorship",
-    "source": "jobicy",
-    "tags": [
-      "Sales"
-    ],
-    "title": "Applied AI Architect, Public Sector (GovTech)",
-    "url": "https://jobicy.com/jobs/168206-applied-ai-architect-public-sector-govtech"
-  },
-  {
     "company": "Affirm",
     "id": "04edbca8d047d5ff",
     "location": "Remote Spain",
@@ -127,36 +93,6 @@
     "tags": [],
     "title": "Fraud Investigations Analyst",
     "url": "https://n26.com/en-eu/careers/positions/8456048?gh_jid=8456048"
-  },
-  {
-    "company": "Pinterest",
-    "id": "a0035dc7b6d59eef",
-    "location": "San Francisco, CA, US; Remote, US",
-    "posted_at": "2026-12-09T16:29:02-05:00",
-    "regions": [
-      "remote_us"
-    ],
-    "remote": true,
-    "signal": "Relocation assistance",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "Sr. Counsel",
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8413811"
-  },
-  {
-    "company": "Pinterest",
-    "id": "28900cb25f9e9e3f",
-    "location": "Dublin, IE",
-    "posted_at": "2026-12-09T12:00:45-05:00",
-    "regions": [
-      "europe"
-    ],
-    "remote": false,
-    "signal": "Relocation assistance",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "Director, Sales SMB",
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8430273"
   },
   {
     "company": "Samsara",
@@ -914,84 +850,230 @@
     "url": "https://n26.com/en-eu/careers/positions/8494459?gh_jid=8494459"
   },
   {
-    "title": "OT Security Engineer, Physical Security and Building Systems",
     "company": "Anthropic",
-    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5513121008",
+    "id": "a8420aeea6bb65ce",
     "location": "Remote-Friendly (Travel Required), United States",
     "posted_at": "2026-12-17T19:04:03-05:00",
+    "regions": [
+      "remote_us"
+    ],
+    "remote": true,
+    "signal": "Visa sponsorship",
+    "source": "ats:greenhouse",
+    "tags": [],
+    "title": "OT Security Engineer, Physical Security and Building Systems",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5513121008"
+  },
+  {
+    "company": "OpenAI",
+    "id": "f570473598a7b51a",
+    "location": "Dublin, Ireland",
+    "posted_at": "2026-12-17T15:52:46.335000+00:00",
+    "regions": [
+      "europe"
+    ],
+    "remote": false,
+    "signal": "Relocation assistance",
+    "source": "ats:ashby",
+    "tags": [
+      "Go To Market",
+      "Sales"
+    ],
+    "title": "Enterprise Account Associate - EMEA (Arabic Speaking)",
+    "url": "https://jobs.ashbyhq.com/openai/2c97f0c7-203f-44da-a9ea-875e9a755a82"
+  },
+  {
+    "company": "Anthropic",
+    "id": "428670a4e5c99bfb",
+    "location": "London, UK",
+    "posted_at": "2026-12-17T09:26:30-05:00",
+    "regions": [
+      "europe"
+    ],
+    "remote": false,
+    "signal": "Visa sponsorship",
+    "source": "ats:greenhouse",
+    "tags": [],
+    "title": "Head of International Public Sector",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5513212008"
+  },
+  {
+    "company": "Anthropic",
+    "id": "e8f8659730d78f0a",
+    "location": "Dublin, IE",
+    "posted_at": "2026-12-17T07:45:29-05:00",
+    "regions": [
+      "europe"
+    ],
+    "remote": false,
+    "signal": "Visa sponsorship",
+    "source": "ats:greenhouse",
+    "tags": [],
+    "title": "Manager, Applied AI Architects Startups EMEA (New Business)",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5513387008"
+  },
+  {
+    "company": "Above and Beyond Therapy",
+    "id": "69e3a1f0613f5bd5",
+    "location": "",
+    "posted_at": "2026-12-16T16:28:24+01:00",
+    "regions": [
+      "europe"
+    ],
+    "remote": false,
+    "signal": "LLM: Work permit and relocation assistance explicitly offered",
+    "source": "ats:teamtailor",
+    "tags": [
+      "Engineering"
+    ],
+    "title": "Technical Project Manager",
+    "url": "https://above.teamtailor.com/jobs/8898242-technical-project-manager"
+  },
+  {
+    "title": "Vice President of Commercialization",
+    "company": "Kodiak AI, Inc.",
+    "url": "https://jobicy.com/jobs/163158-vice-president-of-commercialization",
+    "location": "USA",
+    "posted_at": "2026-12-19T02:50:26+00:00",
+    "source": "jobicy",
+    "remote": true,
+    "tags": [
+      "Business Development"
+    ],
+    "regions": [
+      "remote_us"
+    ],
+    "signal": "Visa sponsorship",
+    "id": "5481efb700e0b120"
+  },
+  {
+    "title": "AI Support Engineer, Ads - Singapore (Weekend Shift)",
+    "company": "OpenAI",
+    "url": "https://jobs.ashbyhq.com/openai/0c3aa73b-88a5-4d1d-bdab-aea49e214b95",
+    "location": "Singapore",
+    "posted_at": "2026-12-18T21:59:19.950000+00:00",
+    "source": "ats:ashby",
+    "remote": true,
+    "tags": [
+      "User Operations",
+      "Support Delivery"
+    ],
+    "regions": [
+      "singapore"
+    ],
+    "signal": "Relocation assistance",
+    "id": "7f37c4fa74a71f24"
+  },
+  {
+    "title": "AI Support Engineer, Ads - Singapore",
+    "company": "OpenAI",
+    "url": "https://jobs.ashbyhq.com/openai/f3eb3180-aba2-42a6-bad7-3f3404fb7b3e",
+    "location": "Singapore",
+    "posted_at": "2026-12-18T21:59:17.872000+00:00",
+    "source": "ats:ashby",
+    "remote": true,
+    "tags": [
+      "User Operations",
+      "Support Delivery"
+    ],
+    "regions": [
+      "singapore"
+    ],
+    "signal": "Relocation assistance",
+    "id": "cfd4e2f8e42726cc"
+  },
+  {
+    "title": "IT Helpdesk Specialist II",
+    "company": "Pinterest",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8495523",
+    "location": "San Francisco, CA, US; Remote, US",
+    "posted_at": "2026-12-18T16:29:06-05:00",
     "source": "ats:greenhouse",
     "remote": true,
     "tags": [],
     "regions": [
       "remote_us"
     ],
-    "signal": "Visa sponsorship",
-    "id": "a8420aeea6bb65ce"
+    "signal": "Relocation assistance",
+    "id": "3d2d6ce2a06a2a89"
   },
   {
-    "title": "Enterprise Account Associate - EMEA (Arabic Speaking)",
+    "title": "Applied AI Engineer, Plugins",
     "company": "OpenAI",
-    "url": "https://jobs.ashbyhq.com/openai/2c97f0c7-203f-44da-a9ea-875e9a755a82",
-    "location": "Dublin, Ireland",
-    "posted_at": "2026-12-17T15:52:46.335000+00:00",
+    "url": "https://jobs.ashbyhq.com/openai/9bd42fb4-5017-410e-bb3f-7b1e4636cdfb",
+    "location": "London, UK",
+    "posted_at": "2026-12-18T15:52:41.403000+00:00",
     "source": "ats:ashby",
     "remote": false,
     "tags": [
       "Go To Market",
-      "Sales"
+      "Technical Success"
     ],
     "regions": [
       "europe"
     ],
     "signal": "Relocation assistance",
-    "id": "f570473598a7b51a"
+    "id": "a599d6bacfc6c778"
   },
   {
-    "title": "Head of International Public Sector",
-    "company": "Anthropic",
-    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5513212008",
-    "location": "London, UK",
-    "posted_at": "2026-12-17T09:26:30-05:00",
-    "source": "ats:greenhouse",
-    "remote": false,
-    "tags": [],
-    "regions": [
-      "europe"
-    ],
-    "signal": "Visa sponsorship",
-    "id": "428670a4e5c99bfb"
-  },
-  {
-    "title": "Manager, Applied AI Architects Startups EMEA (New Business)",
-    "company": "Anthropic",
-    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5513387008",
-    "location": "Dublin, IE",
-    "posted_at": "2026-12-17T07:45:29-05:00",
-    "source": "ats:greenhouse",
-    "remote": false,
-    "tags": [],
-    "regions": [
-      "europe"
-    ],
-    "signal": "Visa sponsorship",
-    "id": "e8f8659730d78f0a"
-  },
-  {
-    "title": "Technical Project Manager",
-    "company": "Above and Beyond Therapy",
-    "url": "https://above.teamtailor.com/jobs/8898242-technical-project-manager",
-    "location": "",
-    "posted_at": "2026-12-16T16:28:24+01:00",
-    "source": "ats:teamtailor",
-    "remote": false,
+    "title": "Value Engineer, APAC",
+    "company": "OpenAI",
+    "url": "https://jobs.ashbyhq.com/openai/54d62cf0-405f-4436-9400-dccf783a8673",
+    "location": "Singapore",
+    "posted_at": "2026-12-18T09:35:33.240000+00:00",
+    "source": "ats:ashby",
+    "remote": true,
     "tags": [
-      "Engineering"
+      "Go To Market",
+      "Technical Success"
     ],
     "regions": [
-      "europe"
+      "singapore"
     ],
-    "signal": "LLM: Work permit and relocation assistance explicitly offered",
-    "id": "69e3a1f0613f5bd5"
+    "signal": "Relocation assistance",
+    "id": "760fcd8209343fea"
+  },
+  {
+    "company": "Anthropic",
+    "id": "719a0b20d6d98227",
+    "location": "USA",
+    "posted_at": "2026-12-09T12:02:53+00:00",
+    "published_at": "2026-12-18T15:39:08.057104+00:00",
+    "receipts": {
+      "telegram": "192"
+    },
+    "regions": [
+      "remote_us"
+    ],
+    "remote": true,
+    "signal": "Visa sponsorship",
+    "source": "jobicy",
+    "tags": [
+      "Sales"
+    ],
+    "title": "Applied AI Architect, Public Sector (GovTech)",
+    "url": "https://jobicy.com/jobs/168206-applied-ai-architect-public-sector-govtech"
+  },
+  {
+    "company": "Anthropic",
+    "id": "d33b69c49ad0c63b",
+    "location": "USA",
+    "posted_at": "2026-12-09T12:03:06+00:00",
+    "published_at": "2026-12-18T08:59:52.720636+00:00",
+    "receipts": {
+      "telegram": "191"
+    },
+    "regions": [
+      "remote_us"
+    ],
+    "remote": true,
+    "signal": "Visa sponsorship",
+    "source": "jobicy",
+    "tags": [
+      "Sales"
+    ],
+    "title": "Applied AI Architect, Public Sector (State & Local Government)",
+    "url": "https://jobicy.com/jobs/168212-applied-ai-architect-public-sector-state-local-government"
   },
   {
     "company": "Pinterest",
@@ -1951,45 +2033,5 @@
     ],
     "title": "Business Development Associate",
     "url": "https://jobicy.com/jobs/154811-business-development-associate"
-  },
-  {
-    "company": "YipitData",
-    "id": "455b10ac7178ce3e",
-    "location": "USA",
-    "posted_at": "2026-11-08T03:00:05+00:00",
-    "published_at": "2026-11-16T10:23:03.805399+00:00",
-    "receipts": {
-      "telegram": "142"
-    },
-    "regions": [
-      "remote_us"
-    ],
-    "remote": true,
-    "signal": "Visa sponsorship",
-    "source": "jobicy",
-    "tags": [
-      "Data Science & Analytics"
-    ],
-    "title": "Data Scientist, Corporate",
-    "url": "https://jobicy.com/jobs/154813-data-scientist-corporate"
-  },
-  {
-    "company": "Pinterest",
-    "id": "a4b450e65f796921",
-    "location": "San Francisco, CA, US; Remote, US",
-    "posted_at": "2026-11-06T19:11:08-05:00",
-    "published_at": "2026-11-15T17:13:12.088968+00:00",
-    "receipts": {
-      "telegram": "141"
-    },
-    "regions": [
-      "remote_us"
-    ],
-    "remote": true,
-    "signal": "Relocation assistance",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "Sr. Product Designer - Measurement, Data, & AI",
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8249279"
   }
 ]
