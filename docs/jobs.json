@@ -1,100 +1,5 @@
 [
   {
-    "company": "Affirm",
-    "id": "04edbca8d047d5ff",
-    "location": "Remote Spain",
-    "posted_at": "2026-12-10T09:43:39-05:00",
-    "regions": [
-      "europe"
-    ],
-    "remote": true,
-    "signal": "Visa sponsorship",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "Staff Machine Learning Engineer (Credit International ML)",
-    "url": "https://job-boards.greenhouse.io/affirm/jobs/8231488003"
-  },
-  {
-    "company": "N26",
-    "id": "f9e268d67b2a4c0f",
-    "location": "Madrid",
-    "posted_at": "2026-12-10T09:39:56-05:00",
-    "regions": [
-      "europe"
-    ],
-    "remote": false,
-    "signal": "Relocation package",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "Sanctions Operations Analyst",
-    "url": "https://n26.com/en-eu/careers/positions/8456046?gh_jid=8456046"
-  },
-  {
-    "company": "Roboflow",
-    "id": "d624f65035d7df05",
-    "location": "USA",
-    "posted_at": "2026-12-10T12:14:02+00:00",
-    "regions": [
-      "remote_us"
-    ],
-    "remote": true,
-    "signal": "Relocation bonus",
-    "source": "jobicy",
-    "tags": [
-      "HR & Recruiting"
-    ],
-    "title": "GTM Recruiter",
-    "url": "https://jobicy.com/jobs/168337-gtm-recruiter-2"
-  },
-  {
-    "company": "Monzo",
-    "id": "21901e270ef2f4fe",
-    "location": "London; Remote (UK)",
-    "posted_at": "2026-12-10T06:46:01-05:00",
-    "regions": [
-      "europe"
-    ],
-    "remote": true,
-    "signal": "Sponsor visa",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "Senior Credit Analyst, Credit Decisioning Platform",
-    "url": "https://job-boards.greenhouse.io/monzo/jobs/8472795"
-  },
-  {
-    "company": "OpenAI",
-    "id": "68173acd432e52de",
-    "location": "London, UK",
-    "posted_at": "2026-12-10T09:41:30.668000+00:00",
-    "regions": [
-      "europe"
-    ],
-    "remote": true,
-    "signal": "Relocation assistance",
-    "source": "ats:ashby",
-    "tags": [
-      "Go To Market",
-      "Sales"
-    ],
-    "title": "Enterprise Account Associate - EMEA",
-    "url": "https://jobs.ashbyhq.com/openai/a87671c9-0960-4be9-a9be-028e41bfb60e"
-  },
-  {
-    "company": "N26",
-    "id": "131a25cd7019c94c",
-    "location": "Madrid, Spain",
-    "posted_at": "2026-12-10T04:20:32-05:00",
-    "regions": [
-      "europe"
-    ],
-    "remote": false,
-    "signal": "Relocation package",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "Fraud Investigations Analyst",
-    "url": "https://n26.com/en-eu/careers/positions/8456048?gh_jid=8456048"
-  },
-  {
     "company": "Samsara",
     "id": "f62e5e0a45c02f89",
     "location": "London - UK2",
@@ -180,36 +85,6 @@
     ],
     "title": "Global Safety Investigations Specialist",
     "url": "https://jobs.ashbyhq.com/openai/e90ef6c6-f010-431b-85f4-398cc49459e2"
-  },
-  {
-    "company": "Pinterest",
-    "id": "1f0786934e7fef0f",
-    "location": "San Francisco, CA, US; Remote, US",
-    "posted_at": "2026-12-10T19:37:21-05:00",
-    "regions": [
-      "remote_us"
-    ],
-    "remote": true,
-    "signal": "Relocation assistance",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "Sr. Staff Technical Program Manager, Infrastructure",
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8458036"
-  },
-  {
-    "company": "Pinterest",
-    "id": "ddf0a3ab447e0566",
-    "location": "San Francisco, CA, US; Remote, US",
-    "posted_at": "2026-12-10T19:14:15-05:00",
-    "regions": [
-      "remote_us"
-    ],
-    "remote": true,
-    "signal": "Relocation assistance",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "Staff Systems Engineer, People Data",
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8359577"
   },
   {
     "company": "Anthropic",
@@ -330,66 +205,6 @@
     "tags": [],
     "title": "Staff+ Software Engineer, Multi-Agent Systems",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5508560008"
-  },
-  {
-    "company": "Anthropic",
-    "id": "2d4f2653d10e92ee",
-    "location": "New York City, NY; Remote-Friendly (Travel Required), United States; San Francisco, CA; Seattle, WA; Washington, DC",
-    "posted_at": "2026-12-10T13:48:35-05:00",
-    "regions": [
-      "remote_us"
-    ],
-    "remote": true,
-    "signal": "Visa sponsorship",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "Head of GSOC",
-    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5504706008"
-  },
-  {
-    "company": "Anthropic",
-    "id": "d7ca01bdf1d2a61f",
-    "location": "Munich, Germany",
-    "posted_at": "2026-12-10T11:39:34-05:00",
-    "regions": [
-      "europe"
-    ],
-    "remote": false,
-    "signal": "Visa sponsorship",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "Enterprise Account Executive, Cyber",
-    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507652008"
-  },
-  {
-    "company": "Anthropic",
-    "id": "38a70adb19520264",
-    "location": "London, UK",
-    "posted_at": "2026-12-10T11:24:09-05:00",
-    "regions": [
-      "europe"
-    ],
-    "remote": false,
-    "signal": "Visa sponsorship",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "EMEA Communications Associate",
-    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5506393008"
-  },
-  {
-    "company": "Anthropic",
-    "id": "736329bf4246019a",
-    "location": "London, UK",
-    "posted_at": "2026-12-10T11:22:03-05:00",
-    "regions": [
-      "europe"
-    ],
-    "remote": false,
-    "signal": "Visa sponsorship",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "UK & Nordics Communications Lead",
-    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5506389008"
   },
   {
     "company": "Pinterest",
@@ -930,108 +745,146 @@
     "url": "https://above.teamtailor.com/jobs/8898242-technical-project-manager"
   },
   {
-    "title": "Vice President of Commercialization",
     "company": "Kodiak AI, Inc.",
-    "url": "https://jobicy.com/jobs/163158-vice-president-of-commercialization",
+    "id": "5481efb700e0b120",
     "location": "USA",
     "posted_at": "2026-12-19T02:50:26+00:00",
-    "source": "jobicy",
+    "regions": [
+      "remote_us"
+    ],
     "remote": true,
+    "signal": "Visa sponsorship",
+    "source": "jobicy",
     "tags": [
       "Business Development"
     ],
-    "regions": [
-      "remote_us"
-    ],
-    "signal": "Visa sponsorship",
-    "id": "5481efb700e0b120"
+    "title": "Vice President of Commercialization",
+    "url": "https://jobicy.com/jobs/163158-vice-president-of-commercialization"
   },
   {
-    "title": "AI Support Engineer, Ads - Singapore (Weekend Shift)",
     "company": "OpenAI",
-    "url": "https://jobs.ashbyhq.com/openai/0c3aa73b-88a5-4d1d-bdab-aea49e214b95",
+    "id": "7f37c4fa74a71f24",
     "location": "Singapore",
     "posted_at": "2026-12-18T21:59:19.950000+00:00",
-    "source": "ats:ashby",
+    "regions": [
+      "singapore"
+    ],
     "remote": true,
+    "signal": "Relocation assistance",
+    "source": "ats:ashby",
     "tags": [
       "User Operations",
       "Support Delivery"
     ],
-    "regions": [
-      "singapore"
-    ],
-    "signal": "Relocation assistance",
-    "id": "7f37c4fa74a71f24"
+    "title": "AI Support Engineer, Ads - Singapore (Weekend Shift)",
+    "url": "https://jobs.ashbyhq.com/openai/0c3aa73b-88a5-4d1d-bdab-aea49e214b95"
   },
   {
-    "title": "AI Support Engineer, Ads - Singapore",
     "company": "OpenAI",
-    "url": "https://jobs.ashbyhq.com/openai/f3eb3180-aba2-42a6-bad7-3f3404fb7b3e",
+    "id": "cfd4e2f8e42726cc",
     "location": "Singapore",
     "posted_at": "2026-12-18T21:59:17.872000+00:00",
-    "source": "ats:ashby",
+    "regions": [
+      "singapore"
+    ],
     "remote": true,
+    "signal": "Relocation assistance",
+    "source": "ats:ashby",
     "tags": [
       "User Operations",
       "Support Delivery"
     ],
-    "regions": [
-      "singapore"
-    ],
-    "signal": "Relocation assistance",
-    "id": "cfd4e2f8e42726cc"
+    "title": "AI Support Engineer, Ads - Singapore",
+    "url": "https://jobs.ashbyhq.com/openai/f3eb3180-aba2-42a6-bad7-3f3404fb7b3e"
   },
   {
-    "title": "IT Helpdesk Specialist II",
     "company": "Pinterest",
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8495523",
+    "id": "3d2d6ce2a06a2a89",
     "location": "San Francisco, CA, US; Remote, US",
     "posted_at": "2026-12-18T16:29:06-05:00",
-    "source": "ats:greenhouse",
-    "remote": true,
-    "tags": [],
     "regions": [
       "remote_us"
     ],
+    "remote": true,
     "signal": "Relocation assistance",
-    "id": "3d2d6ce2a06a2a89"
+    "source": "ats:greenhouse",
+    "tags": [],
+    "title": "IT Helpdesk Specialist II",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8495523"
   },
   {
-    "title": "Applied AI Engineer, Plugins",
     "company": "OpenAI",
-    "url": "https://jobs.ashbyhq.com/openai/9bd42fb4-5017-410e-bb3f-7b1e4636cdfb",
+    "id": "a599d6bacfc6c778",
     "location": "London, UK",
     "posted_at": "2026-12-18T15:52:41.403000+00:00",
-    "source": "ats:ashby",
-    "remote": false,
-    "tags": [
-      "Go To Market",
-      "Technical Success"
-    ],
     "regions": [
       "europe"
     ],
+    "remote": false,
     "signal": "Relocation assistance",
-    "id": "a599d6bacfc6c778"
-  },
-  {
-    "title": "Value Engineer, APAC",
-    "company": "OpenAI",
-    "url": "https://jobs.ashbyhq.com/openai/54d62cf0-405f-4436-9400-dccf783a8673",
-    "location": "Singapore",
-    "posted_at": "2026-12-18T09:35:33.240000+00:00",
     "source": "ats:ashby",
-    "remote": true,
     "tags": [
       "Go To Market",
       "Technical Success"
     ],
+    "title": "Applied AI Engineer, Plugins",
+    "url": "https://jobs.ashbyhq.com/openai/9bd42fb4-5017-410e-bb3f-7b1e4636cdfb"
+  },
+  {
+    "company": "OpenAI",
+    "id": "760fcd8209343fea",
+    "location": "Singapore",
+    "posted_at": "2026-12-18T09:35:33.240000+00:00",
     "regions": [
       "singapore"
     ],
+    "remote": true,
     "signal": "Relocation assistance",
-    "id": "760fcd8209343fea"
+    "source": "ats:ashby",
+    "tags": [
+      "Go To Market",
+      "Technical Success"
+    ],
+    "title": "Value Engineer, APAC",
+    "url": "https://jobs.ashbyhq.com/openai/54d62cf0-405f-4436-9400-dccf783a8673"
+  },
+  {
+    "company": "N26",
+    "id": "f9e268d67b2a4c0f",
+    "location": "Madrid",
+    "posted_at": "2026-12-10T09:39:56-05:00",
+    "published_at": "2026-12-19T14:49:16.844595+00:00",
+    "receipts": {
+      "telegram": "194"
+    },
+    "regions": [
+      "europe"
+    ],
+    "remote": false,
+    "signal": "Relocation package",
+    "source": "ats:greenhouse",
+    "tags": [],
+    "title": "Sanctions Operations Analyst",
+    "url": "https://n26.com/en-eu/careers/positions/8456046?gh_jid=8456046"
+  },
+  {
+    "company": "Affirm",
+    "id": "04edbca8d047d5ff",
+    "location": "Remote Spain",
+    "posted_at": "2026-12-10T09:43:39-05:00",
+    "published_at": "2026-12-19T08:47:55.610684+00:00",
+    "receipts": {
+      "telegram": "193"
+    },
+    "regions": [
+      "europe"
+    ],
+    "remote": true,
+    "signal": "Visa sponsorship",
+    "source": "ats:greenhouse",
+    "tags": [],
+    "title": "Staff Machine Learning Engineer (Credit International ML)",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8231488003"
   },
   {
     "company": "Anthropic",
@@ -1993,45 +1846,5 @@
     "tags": [],
     "title": "Complaints Audit Manager",
     "url": "https://n26.com/en-eu/careers/positions/8364763?gh_jid=8364763"
-  },
-  {
-    "company": "Monzo",
-    "id": "58862fe66efcc992",
-    "location": "Cardiff, London or Remote (UK); London; Remote (UK)",
-    "posted_at": "2026-11-09T04:08:37-05:00",
-    "published_at": "2026-11-17T11:21:17.997215+00:00",
-    "receipts": {
-      "telegram": "144"
-    },
-    "regions": [
-      "europe"
-    ],
-    "remote": true,
-    "signal": "Sponsor your visa",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "Analytics Engineering Manager, FinCrime",
-    "url": "https://job-boards.greenhouse.io/monzo/jobs/8281171"
-  },
-  {
-    "company": "YipitData",
-    "id": "1527a225985e258c",
-    "location": "USA",
-    "posted_at": "2026-11-08T03:00:03+00:00",
-    "published_at": "2026-11-16T20:39:15.208919+00:00",
-    "receipts": {
-      "telegram": "143"
-    },
-    "regions": [
-      "remote_us"
-    ],
-    "remote": true,
-    "signal": "Visa sponsorship",
-    "source": "jobicy",
-    "tags": [
-      "Business Development"
-    ],
-    "title": "Business Development Associate",
-    "url": "https://jobicy.com/jobs/154811-business-development-associate"
   }
 ]

@@ -3708,71 +3708,6 @@
   ],
   "items": [
     {
-      "company": "Roboflow",
-      "id": "d624f65035d7df05",
-      "location": "USA",
-      "posted_at": "2026-12-10T12:14:02+00:00",
-      "regions": [
-        "remote_us"
-      ],
-      "remote": true,
-      "signal": "Relocation bonus",
-      "source": "jobicy",
-      "tags": [
-        "HR & Recruiting"
-      ],
-      "title": "GTM Recruiter",
-      "url": "https://jobicy.com/jobs/168337-gtm-recruiter-2"
-    },
-    {
-      "company": "Monzo",
-      "id": "21901e270ef2f4fe",
-      "location": "London; Remote (UK)",
-      "posted_at": "2026-12-10T06:46:01-05:00",
-      "regions": [
-        "europe"
-      ],
-      "remote": true,
-      "signal": "Sponsor visa",
-      "source": "ats:greenhouse",
-      "tags": [],
-      "title": "Senior Credit Analyst, Credit Decisioning Platform",
-      "url": "https://job-boards.greenhouse.io/monzo/jobs/8472795"
-    },
-    {
-      "company": "OpenAI",
-      "id": "68173acd432e52de",
-      "location": "London, UK",
-      "posted_at": "2026-12-10T09:41:30.668000+00:00",
-      "regions": [
-        "europe"
-      ],
-      "remote": true,
-      "signal": "Relocation assistance",
-      "source": "ats:ashby",
-      "tags": [
-        "Go To Market",
-        "Sales"
-      ],
-      "title": "Enterprise Account Associate - EMEA",
-      "url": "https://jobs.ashbyhq.com/openai/a87671c9-0960-4be9-a9be-028e41bfb60e"
-    },
-    {
-      "company": "N26",
-      "id": "131a25cd7019c94c",
-      "location": "Madrid, Spain",
-      "posted_at": "2026-12-10T04:20:32-05:00",
-      "regions": [
-        "europe"
-      ],
-      "remote": false,
-      "signal": "Relocation package",
-      "source": "ats:greenhouse",
-      "tags": [],
-      "title": "Fraud Investigations Analyst",
-      "url": "https://n26.com/en-eu/careers/positions/8456048?gh_jid=8456048"
-    },
-    {
       "company": "Samsara",
       "id": "f62e5e0a45c02f89",
       "location": "London - UK2",
@@ -3858,36 +3793,6 @@
       ],
       "title": "Global Safety Investigations Specialist",
       "url": "https://jobs.ashbyhq.com/openai/e90ef6c6-f010-431b-85f4-398cc49459e2"
-    },
-    {
-      "company": "Pinterest",
-      "id": "1f0786934e7fef0f",
-      "location": "San Francisco, CA, US; Remote, US",
-      "posted_at": "2026-12-10T19:37:21-05:00",
-      "regions": [
-        "remote_us"
-      ],
-      "remote": true,
-      "signal": "Relocation assistance",
-      "source": "ats:greenhouse",
-      "tags": [],
-      "title": "Sr. Staff Technical Program Manager, Infrastructure",
-      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8458036"
-    },
-    {
-      "company": "Pinterest",
-      "id": "ddf0a3ab447e0566",
-      "location": "San Francisco, CA, US; Remote, US",
-      "posted_at": "2026-12-10T19:14:15-05:00",
-      "regions": [
-        "remote_us"
-      ],
-      "remote": true,
-      "signal": "Relocation assistance",
-      "source": "ats:greenhouse",
-      "tags": [],
-      "title": "Staff Systems Engineer, People Data",
-      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8359577"
     },
     {
       "company": "Anthropic",
@@ -4008,66 +3913,6 @@
       "tags": [],
       "title": "Staff+ Software Engineer, Multi-Agent Systems",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5508560008"
-    },
-    {
-      "company": "Anthropic",
-      "id": "2d4f2653d10e92ee",
-      "location": "New York City, NY; Remote-Friendly (Travel Required), United States; San Francisco, CA; Seattle, WA; Washington, DC",
-      "posted_at": "2026-12-10T13:48:35-05:00",
-      "regions": [
-        "remote_us"
-      ],
-      "remote": true,
-      "signal": "Visa sponsorship",
-      "source": "ats:greenhouse",
-      "tags": [],
-      "title": "Head of GSOC",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5504706008"
-    },
-    {
-      "company": "Anthropic",
-      "id": "d7ca01bdf1d2a61f",
-      "location": "Munich, Germany",
-      "posted_at": "2026-12-10T11:39:34-05:00",
-      "regions": [
-        "europe"
-      ],
-      "remote": false,
-      "signal": "Visa sponsorship",
-      "source": "ats:greenhouse",
-      "tags": [],
-      "title": "Enterprise Account Executive, Cyber",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507652008"
-    },
-    {
-      "company": "Anthropic",
-      "id": "38a70adb19520264",
-      "location": "London, UK",
-      "posted_at": "2026-12-10T11:24:09-05:00",
-      "regions": [
-        "europe"
-      ],
-      "remote": false,
-      "signal": "Visa sponsorship",
-      "source": "ats:greenhouse",
-      "tags": [],
-      "title": "EMEA Communications Associate",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5506393008"
-    },
-    {
-      "company": "Anthropic",
-      "id": "736329bf4246019a",
-      "location": "London, UK",
-      "posted_at": "2026-12-10T11:22:03-05:00",
-      "regions": [
-        "europe"
-      ],
-      "remote": false,
-      "signal": "Visa sponsorship",
-      "source": "ats:greenhouse",
-      "tags": [],
-      "title": "UK & Nordics Communications Lead",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5506389008"
     },
     {
       "company": "Pinterest",
