@@ -1,6 +1,25 @@
 {
   "history": [
     {
+      "company": "N26",
+      "id": "772328c7217a3186",
+      "location": "Madrid",
+      "posted_at": "2026-12-14T11:07:00-05:00",
+      "published_at": "2026-12-21T19:37:36.268119+00:00",
+      "receipts": {
+        "telegram": "198"
+      },
+      "regions": [
+        "europe"
+      ],
+      "remote": false,
+      "signal": "Relocation package",
+      "source": "ats:greenhouse",
+      "tags": [],
+      "title": "AFC Analyst",
+      "url": "https://n26.com/en-eu/careers/positions/8473123?gh_jid=8473123"
+    },
+    {
       "company": "Pinterest",
       "id": "3eeee1d014e207df",
       "location": "New York, NY, US; San Francisco, CA, US; Remote, US",
@@ -3768,21 +3787,6 @@
   ],
   "items": [
     {
-      "company": "N26",
-      "id": "772328c7217a3186",
-      "location": "Madrid",
-      "posted_at": "2026-12-14T11:07:00-05:00",
-      "regions": [
-        "europe"
-      ],
-      "remote": false,
-      "signal": "Relocation package",
-      "source": "ats:greenhouse",
-      "tags": [],
-      "title": "AFC Analyst",
-      "url": "https://n26.com/en-eu/careers/positions/8473123?gh_jid=8473123"
-    },
-    {
       "company": "Pinterest",
       "id": "a08f70e05709ee62",
       "location": "Singapore, SG",
@@ -4413,7 +4417,7 @@
       "url": "https://jobs.ashbyhq.com/openai/efd1ae4b-baf8-4956-8e1b-3d4157371b98"
     }
   ],
-  "last_posted_at": "2026-12-21T09:55:30.130849+00:00",
+  "last_posted_at": "2026-12-21T19:37:36.268119+00:00",
   "posted": {
     "2026-12-07": 1,
     "2026-12-08": 2,
@@ -4429,6 +4433,6 @@
     "2026-12-18": 2,
     "2026-12-19": 2,
     "2026-12-20": 2,
-    "2026-12-21": 1
+    "2026-12-21": 2
   }
 }
