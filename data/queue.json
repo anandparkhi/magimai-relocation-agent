@@ -1,6 +1,27 @@
 {
   "history": [
     {
+      "company": "Monzo",
+      "id": "01c01ce91c7ae474",
+      "location": "UK",
+      "posted_at": "2026-12-14T11:57:59+00:00",
+      "published_at": "2026-12-23T16:50:31.228347+00:00",
+      "receipts": {
+        "telegram": "202"
+      },
+      "regions": [
+        "europe"
+      ],
+      "remote": true,
+      "signal": "Sponsor visa",
+      "source": "jobicy",
+      "tags": [
+        "Data Science & Analytics"
+      ],
+      "title": "Senior Data Scientist",
+      "url": "https://jobicy.com/jobs/168991-senior-data-scientist-11"
+    },
+    {
       "company": "OpenAI",
       "id": "c67eafbb6fd66712",
       "location": "Stockholm, Sweden",
@@ -3851,23 +3872,6 @@
   "items": [
     {
       "company": "Monzo",
-      "id": "01c01ce91c7ae474",
-      "location": "UK",
-      "posted_at": "2026-12-14T11:57:59+00:00",
-      "regions": [
-        "europe"
-      ],
-      "remote": true,
-      "signal": "Sponsor visa",
-      "source": "jobicy",
-      "tags": [
-        "Data Science & Analytics"
-      ],
-      "title": "Senior Data Scientist",
-      "url": "https://jobicy.com/jobs/168991-senior-data-scientist-11"
-    },
-    {
-      "company": "Monzo",
       "id": "22aa355be31d89ed",
       "location": "UK",
       "posted_at": "2026-12-14T11:57:56+00:00",
@@ -4612,7 +4616,7 @@
       "url": "https://jobs.ashbyhq.com/openai/0c82062e-e8d5-44dd-9a32-926b05e437d3"
     }
   ],
-  "last_posted_at": "2026-12-23T09:23:17.225873+00:00",
+  "last_posted_at": "2026-12-23T16:50:31.228347+00:00",
   "posted": {
     "2026-12-09": 1,
     "2026-12-10": 1,
@@ -4628,6 +4632,6 @@
     "2026-12-20": 2,
     "2026-12-21": 2,
     "2026-12-22": 2,
-    "2026-12-23": 1
+    "2026-12-23": 2
   }
 }
