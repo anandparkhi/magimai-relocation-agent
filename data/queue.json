@@ -2,6 +2,25 @@
   "history": [
     {
       "company": "Pinterest",
+      "id": "196213d2b57ca2ee",
+      "location": "Dublin, IE",
+      "posted_at": "2026-12-15T11:17:06-05:00",
+      "published_at": "2026-12-24T16:50:43.491204+00:00",
+      "receipts": {
+        "telegram": "204"
+      },
+      "regions": [
+        "europe"
+      ],
+      "remote": false,
+      "signal": "Relocation assistance",
+      "source": "ats:greenhouse",
+      "tags": [],
+      "title": "Sr. Software Engineer",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8430980"
+    },
+    {
+      "company": "Pinterest",
       "id": "2519f0cc0106b8e0",
       "location": "San Francisco, CA, US; Remote, US",
       "posted_at": "2026-12-15T14:05:09-05:00",
@@ -3890,21 +3909,6 @@
   ],
   "items": [
     {
-      "company": "Pinterest",
-      "id": "196213d2b57ca2ee",
-      "location": "Dublin, IE",
-      "posted_at": "2026-12-15T11:17:06-05:00",
-      "regions": [
-        "europe"
-      ],
-      "remote": false,
-      "signal": "Relocation assistance",
-      "source": "ats:greenhouse",
-      "tags": [],
-      "title": "Sr. Software Engineer",
-      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8430980"
-    },
-    {
       "company": "N26",
       "id": "fef40a3178f487fd",
       "location": "Berlin",
@@ -4555,7 +4559,7 @@
       "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8403647"
     }
   ],
-  "last_posted_at": "2026-12-24T09:39:50.671630+00:00",
+  "last_posted_at": "2026-12-24T16:50:43.491204+00:00",
   "posted": {
     "2026-12-10": 1,
     "2026-12-11": 1,
@@ -4571,6 +4575,6 @@
     "2026-12-21": 2,
     "2026-12-22": 2,
     "2026-12-23": 2,
-    "2026-12-24": 1
+    "2026-12-24": 2
   }
 }
