@@ -1,6 +1,28 @@
 {
   "history": [
     {
+      "company": "OpenAI",
+      "id": "e1ce33eb651c6c6d",
+      "location": "Abu Dhabi, UAE",
+      "posted_at": "2026-12-16T10:40:54.050000+00:00",
+      "published_at": "2026-12-25T09:42:30.546395+00:00",
+      "receipts": {
+        "telegram": "205"
+      },
+      "regions": [
+        "uae"
+      ],
+      "remote": true,
+      "signal": "Relocation assistance",
+      "source": "ats:ashby",
+      "tags": [
+        "Forward Deployed Engineering",
+        "Forward Deployed Engineering"
+      ],
+      "title": "Manager, Forward Deployed Engineering - UAE",
+      "url": "https://jobs.ashbyhq.com/openai/a5d7531f-2440-49c4-90dd-6dd4039910de"
+    },
+    {
       "company": "Pinterest",
       "id": "196213d2b57ca2ee",
       "location": "Dublin, IE",
@@ -3909,24 +3931,6 @@
   ],
   "items": [
     {
-      "company": "OpenAI",
-      "id": "e1ce33eb651c6c6d",
-      "location": "Abu Dhabi, UAE",
-      "posted_at": "2026-12-16T10:40:54.050000+00:00",
-      "regions": [
-        "uae"
-      ],
-      "remote": true,
-      "signal": "Relocation assistance",
-      "source": "ats:ashby",
-      "tags": [
-        "Forward Deployed Engineering",
-        "Forward Deployed Engineering"
-      ],
-      "title": "Manager, Forward Deployed Engineering - UAE",
-      "url": "https://jobs.ashbyhq.com/openai/a5d7531f-2440-49c4-90dd-6dd4039910de"
-    },
-    {
       "company": "Affirm",
       "id": "a54d4fb8f1c01fa1",
       "location": "Remote Spain",
@@ -4664,9 +4668,8 @@
       "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510439"
     }
   ],
-  "last_posted_at": "2026-12-24T16:50:43.491204+00:00",
+  "last_posted_at": "2026-12-25T09:42:30.546395+00:00",
   "posted": {
-    "2026-12-10": 1,
     "2026-12-11": 1,
     "2026-12-12": 1,
     "2026-12-13": 1,
@@ -4680,6 +4683,7 @@
     "2026-12-21": 2,
     "2026-12-22": 2,
     "2026-12-23": 2,
-    "2026-12-24": 2
+    "2026-12-24": 2,
+    "2026-12-25": 1
   }
 }
