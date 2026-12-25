@@ -1,6 +1,25 @@
 {
   "history": [
     {
+      "company": "Affirm",
+      "id": "a54d4fb8f1c01fa1",
+      "location": "Remote Spain",
+      "posted_at": "2026-12-16T05:38:04-05:00",
+      "published_at": "2026-12-25T16:56:56.519107+00:00",
+      "receipts": {
+        "telegram": "206"
+      },
+      "regions": [
+        "europe"
+      ],
+      "remote": true,
+      "signal": "Visa sponsorship",
+      "source": "ats:greenhouse",
+      "tags": [],
+      "title": "Senior Software Engineer, Backend (Analytics Engineering EU)",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8228475003"
+    },
+    {
       "company": "OpenAI",
       "id": "e1ce33eb651c6c6d",
       "location": "Abu Dhabi, UAE",
@@ -3931,21 +3950,6 @@
   ],
   "items": [
     {
-      "company": "Affirm",
-      "id": "a54d4fb8f1c01fa1",
-      "location": "Remote Spain",
-      "posted_at": "2026-12-16T05:38:04-05:00",
-      "regions": [
-        "europe"
-      ],
-      "remote": true,
-      "signal": "Visa sponsorship",
-      "source": "ats:greenhouse",
-      "tags": [],
-      "title": "Senior Software Engineer, Backend (Analytics Engineering EU)",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8228475003"
-    },
-    {
       "company": "Flex",
       "id": "13d0c01d3ddf0b59",
       "location": "New York, NY; Remote - Global; San Francisco, CA",
@@ -4668,7 +4672,7 @@
       "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510439"
     }
   ],
-  "last_posted_at": "2026-12-25T09:42:30.546395+00:00",
+  "last_posted_at": "2026-12-25T16:56:56.519107+00:00",
   "posted": {
     "2026-12-11": 1,
     "2026-12-12": 1,
@@ -4684,6 +4688,6 @@
     "2026-12-22": 2,
     "2026-12-23": 2,
     "2026-12-24": 2,
-    "2026-12-25": 1
+    "2026-12-25": 2
   }
 }
