@@ -3909,21 +3909,6 @@
   ],
   "items": [
     {
-      "company": "N26",
-      "id": "fef40a3178f487fd",
-      "location": "Berlin",
-      "posted_at": "2026-12-15T10:59:17-05:00",
-      "regions": [
-        "europe"
-      ],
-      "remote": false,
-      "signal": "Relocation package",
-      "source": "ats:greenhouse",
-      "tags": [],
-      "title": "Senior Fraud Risk Management Analyst",
-      "url": "https://n26.com/en-eu/careers/positions/8456811?gh_jid=8456811"
-    },
-    {
       "company": "OpenAI",
       "id": "e1ce33eb651c6c6d",
       "location": "Abu Dhabi, UAE",
@@ -4557,6 +4542,126 @@
       "tags": [],
       "title": "Senior Manager, Engineering, Business Integrity",
       "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8403647"
+    },
+    {
+      "company": "Pinterest",
+      "id": "64ee4f707bf5c8fc",
+      "location": "Dublin, IE",
+      "posted_at": "2026-12-24T16:28:29-05:00",
+      "regions": [
+        "europe"
+      ],
+      "remote": false,
+      "signal": "Relocation assistance",
+      "source": "ats:greenhouse",
+      "tags": [],
+      "title": "Client Account Manager, Mid-Market, Germany",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510441"
+    },
+    {
+      "company": "Pinterest",
+      "id": "993d0c6556ff2c9b",
+      "location": "Dublin, IE",
+      "posted_at": "2026-12-24T16:27:01-05:00",
+      "regions": [
+        "europe"
+      ],
+      "remote": false,
+      "signal": "Relocation assistance",
+      "source": "ats:greenhouse",
+      "tags": [],
+      "title": "Client Partner, Mid-Marker, Germany",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510445"
+    },
+    {
+      "company": "Pinterest",
+      "id": "d070ab1f7549efd6",
+      "location": "Dublin, IE",
+      "posted_at": "2026-12-24T16:25:52-05:00",
+      "regions": [
+        "europe"
+      ],
+      "remote": false,
+      "signal": "Relocation assistance",
+      "source": "ats:greenhouse",
+      "tags": [],
+      "title": "Client Partner, Mid-Market Germany",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510435"
+    },
+    {
+      "company": "Pinterest",
+      "id": "0ec1300e32dd40c2",
+      "location": "Dublin, IE",
+      "posted_at": "2026-12-24T14:22:24-05:00",
+      "regions": [
+        "europe"
+      ],
+      "remote": false,
+      "signal": "Relocation assistance",
+      "source": "ats:greenhouse",
+      "tags": [],
+      "title": "Sr. Client Partner, Mid-Market, Germany",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510407"
+    },
+    {
+      "company": "Pinterest",
+      "id": "2e6f46d5e22474c4",
+      "location": "Dublin, IE",
+      "posted_at": "2026-12-24T11:52:20-05:00",
+      "regions": [
+        "europe"
+      ],
+      "remote": false,
+      "signal": "Relocation assistance",
+      "source": "ats:greenhouse",
+      "tags": [],
+      "title": "Sr. Client Account Manager, Mid-Market, Germany",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510405"
+    },
+    {
+      "company": "Pinterest",
+      "id": "b498927dfc3a214e",
+      "location": "Dublin, IE",
+      "posted_at": "2026-12-24T11:51:55-05:00",
+      "regions": [
+        "europe"
+      ],
+      "remote": false,
+      "signal": "Relocation assistance",
+      "source": "ats:greenhouse",
+      "tags": [],
+      "title": "Industry Manager, Mid-Market, Germany",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510433"
+    },
+    {
+      "company": "Pinterest",
+      "id": "0b4a06b415831ac1",
+      "location": "Dublin, IE",
+      "posted_at": "2026-12-24T11:27:26-05:00",
+      "regions": [
+        "europe"
+      ],
+      "remote": false,
+      "signal": "Relocation assistance",
+      "source": "ats:greenhouse",
+      "tags": [],
+      "title": "Client Partner, Mid-Market France",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510417"
+    },
+    {
+      "company": "Pinterest",
+      "id": "d61035919abc7cc4",
+      "location": "Dublin, IE",
+      "posted_at": "2026-12-24T11:27:09-05:00",
+      "regions": [
+        "europe"
+      ],
+      "remote": false,
+      "signal": "Relocation assistance",
+      "source": "ats:greenhouse",
+      "tags": [],
+      "title": "Client Account Manager, Mid-Market France",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510439"
     }
   ],
   "last_posted_at": "2026-12-24T16:50:43.491204+00:00",

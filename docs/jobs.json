@@ -1,50 +1,5 @@
 [
   {
-    "company": "Pinterest",
-    "id": "2519f0cc0106b8e0",
-    "location": "San Francisco, CA, US; Remote, US",
-    "posted_at": "2026-12-15T14:05:09-05:00",
-    "regions": [
-      "remote_us"
-    ],
-    "remote": true,
-    "signal": "Relocation assistance",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "Staff Machine Learning Engineer, Content Understanding",
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8268923"
-  },
-  {
-    "company": "Pinterest",
-    "id": "196213d2b57ca2ee",
-    "location": "Dublin, IE",
-    "posted_at": "2026-12-15T11:17:06-05:00",
-    "regions": [
-      "europe"
-    ],
-    "remote": false,
-    "signal": "Relocation assistance",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "Sr. Software Engineer",
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8430980"
-  },
-  {
-    "company": "N26",
-    "id": "fef40a3178f487fd",
-    "location": "Berlin",
-    "posted_at": "2026-12-15T10:59:17-05:00",
-    "regions": [
-      "europe"
-    ],
-    "remote": false,
-    "signal": "Relocation package",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "Senior Fraud Risk Management Analyst",
-    "url": "https://n26.com/en-eu/careers/positions/8456811?gh_jid=8456811"
-  },
-  {
     "company": "OpenAI",
     "id": "e1ce33eb651c6c6d",
     "location": "Abu Dhabi, UAE",
@@ -588,96 +543,254 @@
     "url": "https://jobs.ashbyhq.com/openai/0c82062e-e8d5-44dd-9a32-926b05e437d3"
   },
   {
-    "title": "Senior Clinical Research Associate - Medical Devices",
     "company": "Anteris Technologies",
-    "url": "https://jobicy.com/jobs/171027-senior-clinical-research-associate-medical-devices",
+    "id": "714af57dc38aec75",
     "location": "USA",
     "posted_at": "2026-12-24T02:56:53+00:00",
-    "source": "jobicy",
-    "remote": true,
-    "tags": [
-      "Healthcare & Medical"
-    ],
     "regions": [
       "remote_us"
     ],
+    "remote": true,
     "signal": "Visa sponsorship",
-    "id": "714af57dc38aec75"
+    "source": "jobicy",
+    "tags": [
+      "Healthcare & Medical"
+    ],
+    "title": "Senior Clinical Research Associate - Medical Devices",
+    "url": "https://jobicy.com/jobs/171027-senior-clinical-research-associate-medical-devices"
   },
   {
-    "title": "Client Account Manager II",
     "company": "Pinterest",
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510429",
+    "id": "7eecc74608636999",
     "location": "Toronto, ON, CA",
     "posted_at": "2026-12-23T11:24:03-05:00",
-    "source": "ats:greenhouse",
-    "remote": false,
-    "tags": [],
     "regions": [
       "canada"
     ],
+    "remote": false,
     "signal": "Relocation assistance",
-    "id": "7eecc74608636999"
+    "source": "ats:greenhouse",
+    "tags": [],
+    "title": "Client Account Manager II",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510429"
   },
   {
-    "title": "Sr. Client Partner, Mid-Market",
     "company": "Pinterest",
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510403",
+    "id": "adccff3c5db128bf",
     "location": "Toronto, ON, CA",
     "posted_at": "2026-12-23T11:14:46-05:00",
-    "source": "ats:greenhouse",
-    "remote": false,
-    "tags": [],
     "regions": [
       "canada"
     ],
+    "remote": false,
     "signal": "Relocation assistance",
-    "id": "adccff3c5db128bf"
+    "source": "ats:greenhouse",
+    "tags": [],
+    "title": "Sr. Client Partner, Mid-Market",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510403"
   },
   {
-    "title": "Industry Manager II, Mid-Market",
     "company": "Pinterest",
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510427",
+    "id": "9be04c2cd4bd9f13",
     "location": "Toronto, ON, CA",
     "posted_at": "2026-12-23T11:08:42-05:00",
-    "source": "ats:greenhouse",
-    "remote": false,
-    "tags": [],
     "regions": [
       "canada"
     ],
+    "remote": false,
     "signal": "Relocation assistance",
-    "id": "9be04c2cd4bd9f13"
+    "source": "ats:greenhouse",
+    "tags": [],
+    "title": "Industry Manager II, Mid-Market",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510427"
   },
   {
-    "title": "Client Partner II",
     "company": "Pinterest",
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510415",
+    "id": "f82a27666693ae7d",
     "location": "Toronto, ON, CA",
     "posted_at": "2026-12-23T10:59:49-05:00",
-    "source": "ats:greenhouse",
-    "remote": false,
-    "tags": [],
     "regions": [
       "canada"
     ],
+    "remote": false,
     "signal": "Relocation assistance",
-    "id": "f82a27666693ae7d"
+    "source": "ats:greenhouse",
+    "tags": [],
+    "title": "Client Partner II",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510415"
   },
   {
-    "title": "Senior Manager, Engineering, Business Integrity",
     "company": "Pinterest",
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8403647",
+    "id": "1a4a74bf95624b72",
     "location": "Toronto, ON, CA",
     "posted_at": "2026-12-23T09:36:59-05:00",
+    "regions": [
+      "canada"
+    ],
+    "remote": false,
+    "signal": "Relocation assistance",
+    "source": "ats:greenhouse",
+    "tags": [],
+    "title": "Senior Manager, Engineering, Business Integrity",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8403647"
+  },
+  {
+    "title": "Client Account Manager, Mid-Market, Germany",
+    "company": "Pinterest",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510441",
+    "location": "Dublin, IE",
+    "posted_at": "2026-12-24T16:28:29-05:00",
     "source": "ats:greenhouse",
     "remote": false,
     "tags": [],
     "regions": [
-      "canada"
+      "europe"
     ],
     "signal": "Relocation assistance",
-    "id": "1a4a74bf95624b72"
+    "id": "64ee4f707bf5c8fc"
+  },
+  {
+    "title": "Client Partner, Mid-Marker, Germany",
+    "company": "Pinterest",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510445",
+    "location": "Dublin, IE",
+    "posted_at": "2026-12-24T16:27:01-05:00",
+    "source": "ats:greenhouse",
+    "remote": false,
+    "tags": [],
+    "regions": [
+      "europe"
+    ],
+    "signal": "Relocation assistance",
+    "id": "993d0c6556ff2c9b"
+  },
+  {
+    "title": "Client Partner, Mid-Market Germany",
+    "company": "Pinterest",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510435",
+    "location": "Dublin, IE",
+    "posted_at": "2026-12-24T16:25:52-05:00",
+    "source": "ats:greenhouse",
+    "remote": false,
+    "tags": [],
+    "regions": [
+      "europe"
+    ],
+    "signal": "Relocation assistance",
+    "id": "d070ab1f7549efd6"
+  },
+  {
+    "title": "Sr. Client Partner, Mid-Market, Germany",
+    "company": "Pinterest",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510407",
+    "location": "Dublin, IE",
+    "posted_at": "2026-12-24T14:22:24-05:00",
+    "source": "ats:greenhouse",
+    "remote": false,
+    "tags": [],
+    "regions": [
+      "europe"
+    ],
+    "signal": "Relocation assistance",
+    "id": "0ec1300e32dd40c2"
+  },
+  {
+    "title": "Sr. Client Account Manager, Mid-Market, Germany",
+    "company": "Pinterest",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510405",
+    "location": "Dublin, IE",
+    "posted_at": "2026-12-24T11:52:20-05:00",
+    "source": "ats:greenhouse",
+    "remote": false,
+    "tags": [],
+    "regions": [
+      "europe"
+    ],
+    "signal": "Relocation assistance",
+    "id": "2e6f46d5e22474c4"
+  },
+  {
+    "title": "Industry Manager, Mid-Market, Germany",
+    "company": "Pinterest",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510433",
+    "location": "Dublin, IE",
+    "posted_at": "2026-12-24T11:51:55-05:00",
+    "source": "ats:greenhouse",
+    "remote": false,
+    "tags": [],
+    "regions": [
+      "europe"
+    ],
+    "signal": "Relocation assistance",
+    "id": "b498927dfc3a214e"
+  },
+  {
+    "title": "Client Partner, Mid-Market France",
+    "company": "Pinterest",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510417",
+    "location": "Dublin, IE",
+    "posted_at": "2026-12-24T11:27:26-05:00",
+    "source": "ats:greenhouse",
+    "remote": false,
+    "tags": [],
+    "regions": [
+      "europe"
+    ],
+    "signal": "Relocation assistance",
+    "id": "0b4a06b415831ac1"
+  },
+  {
+    "title": "Client Account Manager, Mid-Market France",
+    "company": "Pinterest",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510439",
+    "location": "Dublin, IE",
+    "posted_at": "2026-12-24T11:27:09-05:00",
+    "source": "ats:greenhouse",
+    "remote": false,
+    "tags": [],
+    "regions": [
+      "europe"
+    ],
+    "signal": "Relocation assistance",
+    "id": "d61035919abc7cc4"
+  },
+  {
+    "company": "Pinterest",
+    "id": "196213d2b57ca2ee",
+    "location": "Dublin, IE",
+    "posted_at": "2026-12-15T11:17:06-05:00",
+    "published_at": "2026-12-24T16:50:43.491204+00:00",
+    "receipts": {
+      "telegram": "204"
+    },
+    "regions": [
+      "europe"
+    ],
+    "remote": false,
+    "signal": "Relocation assistance",
+    "source": "ats:greenhouse",
+    "tags": [],
+    "title": "Sr. Software Engineer",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8430980"
+  },
+  {
+    "company": "Pinterest",
+    "id": "2519f0cc0106b8e0",
+    "location": "San Francisco, CA, US; Remote, US",
+    "posted_at": "2026-12-15T14:05:09-05:00",
+    "published_at": "2026-12-24T09:39:50.671630+00:00",
+    "receipts": {
+      "telegram": "203"
+    },
+    "regions": [
+      "remote_us"
+    ],
+    "remote": true,
+    "signal": "Relocation assistance",
+    "source": "ats:greenhouse",
+    "tags": [],
+    "title": "Staff Machine Learning Engineer, Content Understanding",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8268923"
   },
   {
     "company": "Monzo",
@@ -1643,45 +1756,5 @@
     ],
     "title": "Senior Staff Software Engineer, Partner Integrations",
     "url": "https://jobicy.com/jobs/155313-senior-staff-software-engineer-partner-integrations"
-  },
-  {
-    "company": "Flex",
-    "id": "770049a142bc8d8d",
-    "location": "USA",
-    "posted_at": "2026-11-14T03:00:24+00:00",
-    "published_at": "2026-11-22T10:31:53.293269+00:00",
-    "receipts": {
-      "telegram": "154"
-    },
-    "regions": [
-      "remote_us"
-    ],
-    "remote": true,
-    "signal": "Relocation assistance",
-    "source": "jobicy",
-    "tags": [
-      "Web, UI & UX Design"
-    ],
-    "title": "Staff Product Designer (Contract)",
-    "url": "https://jobicy.com/jobs/155321-staff-product-designer-contract"
-  },
-  {
-    "company": "Pinterest",
-    "id": "0017765fd72c1cfc",
-    "location": "San Francisco, CA, US; Remote, US",
-    "posted_at": "2026-11-12T14:42:59-05:00",
-    "published_at": "2026-11-21T17:44:55.246283+00:00",
-    "receipts": {
-      "telegram": "153"
-    },
-    "regions": [
-      "remote_us"
-    ],
-    "remote": true,
-    "signal": "Relocation assistance",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "Sales Analytics Intern 2027 (USA)",
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8214783"
   }
 ]
