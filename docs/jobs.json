@@ -1,145 +1,5 @@
 [
   {
-    "company": "OpenAI",
-    "id": "e1ce33eb651c6c6d",
-    "location": "Abu Dhabi, UAE",
-    "posted_at": "2026-12-16T10:40:54.050000+00:00",
-    "regions": [
-      "uae"
-    ],
-    "remote": true,
-    "signal": "Relocation assistance",
-    "source": "ats:ashby",
-    "tags": [
-      "Forward Deployed Engineering",
-      "Forward Deployed Engineering"
-    ],
-    "title": "Manager, Forward Deployed Engineering - UAE",
-    "url": "https://jobs.ashbyhq.com/openai/a5d7531f-2440-49c4-90dd-6dd4039910de"
-  },
-  {
-    "company": "Affirm",
-    "id": "a54d4fb8f1c01fa1",
-    "location": "Remote Spain",
-    "posted_at": "2026-12-16T05:38:04-05:00",
-    "regions": [
-      "europe"
-    ],
-    "remote": true,
-    "signal": "Visa sponsorship",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "Senior Software Engineer, Backend (Analytics Engineering EU)",
-    "url": "https://job-boards.greenhouse.io/affirm/jobs/8228475003"
-  },
-  {
-    "company": "Flex",
-    "id": "13d0c01d3ddf0b59",
-    "location": "New York, NY; Remote - Global; San Francisco, CA",
-    "posted_at": "2026-12-16T15:37:18-05:00",
-    "regions": [
-      "remote_us"
-    ],
-    "remote": true,
-    "signal": "Relocation assistance",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "Senior Security Engineer, IT Security",
-    "url": "https://job-boards.greenhouse.io/flex/jobs/4765207005"
-  },
-  {
-    "company": "Flex",
-    "id": "2e1467c00953b3bc",
-    "location": "New York, NY; Remote - Global; San Francisco, CA",
-    "posted_at": "2026-12-16T15:19:18-05:00",
-    "regions": [
-      "remote_us"
-    ],
-    "remote": true,
-    "signal": "Relocation assistance",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "Senior Security Engineer, Application Security",
-    "url": "https://job-boards.greenhouse.io/flex/jobs/4765175005"
-  },
-  {
-    "company": "Anthropic",
-    "id": "e93c2e09a5a08bd5",
-    "location": "Remote-Friendly (Travel Required), United States",
-    "posted_at": "2026-12-16T14:37:20-05:00",
-    "regions": [
-      "remote_us"
-    ],
-    "remote": true,
-    "signal": "Visa sponsorship",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "Global Head of Design, Engineering, and Construction",
-    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5511457008"
-  },
-  {
-    "company": "Anthropic",
-    "id": "04f063784ad06877",
-    "location": "Dublin, IE",
-    "posted_at": "2026-12-16T12:08:48-05:00",
-    "regions": [
-      "europe"
-    ],
-    "remote": false,
-    "signal": "Visa sponsorship",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "Business Development Representative",
-    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5496910008"
-  },
-  {
-    "company": "Above and Beyond Therapy",
-    "id": "04e00b52a6c11915",
-    "location": "",
-    "posted_at": "2026-12-16T17:54:02+01:00",
-    "regions": [
-      "europe"
-    ],
-    "remote": false,
-    "signal": "LLM: Explicit mention of work permit and relocation assistance available",
-    "source": "ats:teamtailor",
-    "tags": [
-      "Physical Design"
-    ],
-    "title": "CGI Artist",
-    "url": "https://above.teamtailor.com/jobs/8898764-cgi-artist"
-  },
-  {
-    "company": "Flex",
-    "id": "efab7ac11a9d8fa0",
-    "location": "Remote - Global",
-    "posted_at": "2026-12-16T11:30:51-05:00",
-    "regions": [
-      "remote_us"
-    ],
-    "remote": true,
-    "signal": "Relocation assistance",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "Software Engineer II, Risk Engineering",
-    "url": "https://job-boards.greenhouse.io/flex/jobs/4765102005"
-  },
-  {
-    "company": "N26",
-    "id": "20be4d66bd34b6ad",
-    "location": "Madrid",
-    "posted_at": "2026-12-16T09:29:38-05:00",
-    "regions": [
-      "europe"
-    ],
-    "remote": false,
-    "signal": "Relocation package",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "ICT GRC – Risk & Compliance Manager",
-    "url": "https://n26.com/en-eu/careers/positions/8494459?gh_jid=8494459"
-  },
-  {
     "company": "Anthropic",
     "id": "a8420aeea6bb65ce",
     "location": "Remote-Friendly (Travel Required), United States",
@@ -201,23 +61,6 @@
     "tags": [],
     "title": "Manager, Applied AI Architects Startups EMEA (New Business)",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5513387008"
-  },
-  {
-    "company": "Above and Beyond Therapy",
-    "id": "69e3a1f0613f5bd5",
-    "location": "",
-    "posted_at": "2026-12-16T16:28:24+01:00",
-    "regions": [
-      "europe"
-    ],
-    "remote": false,
-    "signal": "LLM: Work permit and relocation assistance explicitly offered",
-    "source": "ats:teamtailor",
-    "tags": [
-      "Engineering"
-    ],
-    "title": "Technical Project Manager",
-    "url": "https://above.teamtailor.com/jobs/8898242-technical-project-manager"
   },
   {
     "company": "Kodiak AI, Inc.",
@@ -635,124 +478,182 @@
     "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8403647"
   },
   {
-    "title": "Client Account Manager, Mid-Market, Germany",
     "company": "Pinterest",
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510441",
+    "id": "64ee4f707bf5c8fc",
     "location": "Dublin, IE",
     "posted_at": "2026-12-24T16:28:29-05:00",
-    "source": "ats:greenhouse",
-    "remote": false,
-    "tags": [],
     "regions": [
       "europe"
     ],
+    "remote": false,
     "signal": "Relocation assistance",
-    "id": "64ee4f707bf5c8fc"
+    "source": "ats:greenhouse",
+    "tags": [],
+    "title": "Client Account Manager, Mid-Market, Germany",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510441"
   },
   {
-    "title": "Client Partner, Mid-Marker, Germany",
     "company": "Pinterest",
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510445",
+    "id": "993d0c6556ff2c9b",
     "location": "Dublin, IE",
     "posted_at": "2026-12-24T16:27:01-05:00",
-    "source": "ats:greenhouse",
-    "remote": false,
-    "tags": [],
     "regions": [
       "europe"
     ],
+    "remote": false,
     "signal": "Relocation assistance",
-    "id": "993d0c6556ff2c9b"
+    "source": "ats:greenhouse",
+    "tags": [],
+    "title": "Client Partner, Mid-Marker, Germany",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510445"
   },
   {
-    "title": "Client Partner, Mid-Market Germany",
     "company": "Pinterest",
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510435",
+    "id": "d070ab1f7549efd6",
     "location": "Dublin, IE",
     "posted_at": "2026-12-24T16:25:52-05:00",
-    "source": "ats:greenhouse",
-    "remote": false,
-    "tags": [],
     "regions": [
       "europe"
     ],
+    "remote": false,
     "signal": "Relocation assistance",
-    "id": "d070ab1f7549efd6"
+    "source": "ats:greenhouse",
+    "tags": [],
+    "title": "Client Partner, Mid-Market Germany",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510435"
   },
   {
-    "title": "Sr. Client Partner, Mid-Market, Germany",
     "company": "Pinterest",
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510407",
+    "id": "0ec1300e32dd40c2",
     "location": "Dublin, IE",
     "posted_at": "2026-12-24T14:22:24-05:00",
-    "source": "ats:greenhouse",
-    "remote": false,
-    "tags": [],
     "regions": [
       "europe"
     ],
+    "remote": false,
     "signal": "Relocation assistance",
-    "id": "0ec1300e32dd40c2"
+    "source": "ats:greenhouse",
+    "tags": [],
+    "title": "Sr. Client Partner, Mid-Market, Germany",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510407"
   },
   {
-    "title": "Sr. Client Account Manager, Mid-Market, Germany",
     "company": "Pinterest",
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510405",
+    "id": "2e6f46d5e22474c4",
     "location": "Dublin, IE",
     "posted_at": "2026-12-24T11:52:20-05:00",
-    "source": "ats:greenhouse",
-    "remote": false,
-    "tags": [],
     "regions": [
       "europe"
     ],
+    "remote": false,
     "signal": "Relocation assistance",
-    "id": "2e6f46d5e22474c4"
+    "source": "ats:greenhouse",
+    "tags": [],
+    "title": "Sr. Client Account Manager, Mid-Market, Germany",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510405"
   },
   {
-    "title": "Industry Manager, Mid-Market, Germany",
     "company": "Pinterest",
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510433",
+    "id": "b498927dfc3a214e",
     "location": "Dublin, IE",
     "posted_at": "2026-12-24T11:51:55-05:00",
-    "source": "ats:greenhouse",
-    "remote": false,
-    "tags": [],
     "regions": [
       "europe"
     ],
+    "remote": false,
     "signal": "Relocation assistance",
-    "id": "b498927dfc3a214e"
+    "source": "ats:greenhouse",
+    "tags": [],
+    "title": "Industry Manager, Mid-Market, Germany",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510433"
   },
   {
-    "title": "Client Partner, Mid-Market France",
     "company": "Pinterest",
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510417",
+    "id": "0b4a06b415831ac1",
     "location": "Dublin, IE",
     "posted_at": "2026-12-24T11:27:26-05:00",
-    "source": "ats:greenhouse",
-    "remote": false,
-    "tags": [],
     "regions": [
       "europe"
     ],
+    "remote": false,
     "signal": "Relocation assistance",
-    "id": "0b4a06b415831ac1"
+    "source": "ats:greenhouse",
+    "tags": [],
+    "title": "Client Partner, Mid-Market France",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510417"
   },
   {
-    "title": "Client Account Manager, Mid-Market France",
     "company": "Pinterest",
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510439",
+    "id": "d61035919abc7cc4",
     "location": "Dublin, IE",
     "posted_at": "2026-12-24T11:27:09-05:00",
-    "source": "ats:greenhouse",
-    "remote": false,
-    "tags": [],
     "regions": [
       "europe"
     ],
+    "remote": false,
     "signal": "Relocation assistance",
-    "id": "d61035919abc7cc4"
+    "source": "ats:greenhouse",
+    "tags": [],
+    "title": "Client Account Manager, Mid-Market France",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510439"
+  },
+  {
+    "title": "General Manager, AI Test & Evaluation Products",
+    "company": "CoVar",
+    "url": "https://jobicy.com/jobs/171716-general-manager-ai-test-evaluation-products",
+    "location": "USA",
+    "posted_at": "2026-12-26T03:20:33+00:00",
+    "source": "jobicy",
+    "remote": true,
+    "tags": [
+      "Business Development"
+    ],
+    "regions": [
+      "remote_us"
+    ],
+    "signal": "Relocation assistance",
+    "id": "19684276db2f87c6"
+  },
+  {
+    "company": "Affirm",
+    "id": "a54d4fb8f1c01fa1",
+    "location": "Remote Spain",
+    "posted_at": "2026-12-16T05:38:04-05:00",
+    "published_at": "2026-12-25T16:56:56.519107+00:00",
+    "receipts": {
+      "telegram": "206"
+    },
+    "regions": [
+      "europe"
+    ],
+    "remote": true,
+    "signal": "Visa sponsorship",
+    "source": "ats:greenhouse",
+    "tags": [],
+    "title": "Senior Software Engineer, Backend (Analytics Engineering EU)",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8228475003"
+  },
+  {
+    "company": "OpenAI",
+    "id": "e1ce33eb651c6c6d",
+    "location": "Abu Dhabi, UAE",
+    "posted_at": "2026-12-16T10:40:54.050000+00:00",
+    "published_at": "2026-12-25T09:42:30.546395+00:00",
+    "receipts": {
+      "telegram": "205"
+    },
+    "regions": [
+      "uae"
+    ],
+    "remote": true,
+    "signal": "Relocation assistance",
+    "source": "ats:ashby",
+    "tags": [
+      "Forward Deployed Engineering",
+      "Forward Deployed Engineering"
+    ],
+    "title": "Manager, Forward Deployed Engineering - UAE",
+    "url": "https://jobs.ashbyhq.com/openai/a5d7531f-2440-49c4-90dd-6dd4039910de"
   },
   {
     "company": "Pinterest",
@@ -1714,47 +1615,5 @@
     ],
     "title": "Sales Enablement Lead",
     "url": "https://jobs.ashbyhq.com/openai/6dc6b517-c0e3-453d-924a-ffe13e36d28b"
-  },
-  {
-    "company": "Above and Beyond Therapy",
-    "id": "7a532a44e0d8a5f7",
-    "location": "USA",
-    "posted_at": "2026-11-15T04:02:18+00:00",
-    "published_at": "2026-11-23T11:31:49.491174+00:00",
-    "receipts": {
-      "telegram": "156"
-    },
-    "regions": [
-      "remote_us"
-    ],
-    "remote": true,
-    "signal": "Relocation bonus",
-    "source": "jobicy",
-    "tags": [
-      "Healthcare & Medical"
-    ],
-    "title": "Board Certified Assistant Behavior Analyst (BCABA) Sign on Bonus!",
-    "url": "https://jobicy.com/jobs/162275-board-certified-assistant-behavior-analyst-bcaba-sign-on-bonus"
-  },
-  {
-    "company": "Flex",
-    "id": "370527fb2f6c58d1",
-    "location": "Anywhere",
-    "posted_at": "2026-11-14T03:00:10+00:00",
-    "published_at": "2026-11-22T18:00:13.957278+00:00",
-    "receipts": {
-      "telegram": "155"
-    },
-    "regions": [
-      "remote_us"
-    ],
-    "remote": true,
-    "signal": "Relocation assistance",
-    "source": "jobicy",
-    "tags": [
-      "Software Engineering"
-    ],
-    "title": "Senior Staff Software Engineer, Partner Integrations",
-    "url": "https://jobicy.com/jobs/155313-senior-staff-software-engineer-partner-integrations"
   }
 ]

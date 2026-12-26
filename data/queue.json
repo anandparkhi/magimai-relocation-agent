@@ -3950,113 +3950,6 @@
   ],
   "items": [
     {
-      "company": "Flex",
-      "id": "13d0c01d3ddf0b59",
-      "location": "New York, NY; Remote - Global; San Francisco, CA",
-      "posted_at": "2026-12-16T15:37:18-05:00",
-      "regions": [
-        "remote_us"
-      ],
-      "remote": true,
-      "signal": "Relocation assistance",
-      "source": "ats:greenhouse",
-      "tags": [],
-      "title": "Senior Security Engineer, IT Security",
-      "url": "https://job-boards.greenhouse.io/flex/jobs/4765207005"
-    },
-    {
-      "company": "Flex",
-      "id": "2e1467c00953b3bc",
-      "location": "New York, NY; Remote - Global; San Francisco, CA",
-      "posted_at": "2026-12-16T15:19:18-05:00",
-      "regions": [
-        "remote_us"
-      ],
-      "remote": true,
-      "signal": "Relocation assistance",
-      "source": "ats:greenhouse",
-      "tags": [],
-      "title": "Senior Security Engineer, Application Security",
-      "url": "https://job-boards.greenhouse.io/flex/jobs/4765175005"
-    },
-    {
-      "company": "Anthropic",
-      "id": "e93c2e09a5a08bd5",
-      "location": "Remote-Friendly (Travel Required), United States",
-      "posted_at": "2026-12-16T14:37:20-05:00",
-      "regions": [
-        "remote_us"
-      ],
-      "remote": true,
-      "signal": "Visa sponsorship",
-      "source": "ats:greenhouse",
-      "tags": [],
-      "title": "Global Head of Design, Engineering, and Construction",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5511457008"
-    },
-    {
-      "company": "Anthropic",
-      "id": "04f063784ad06877",
-      "location": "Dublin, IE",
-      "posted_at": "2026-12-16T12:08:48-05:00",
-      "regions": [
-        "europe"
-      ],
-      "remote": false,
-      "signal": "Visa sponsorship",
-      "source": "ats:greenhouse",
-      "tags": [],
-      "title": "Business Development Representative",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5496910008"
-    },
-    {
-      "company": "Above and Beyond Therapy",
-      "id": "04e00b52a6c11915",
-      "location": "",
-      "posted_at": "2026-12-16T17:54:02+01:00",
-      "regions": [
-        "europe"
-      ],
-      "remote": false,
-      "signal": "LLM: Explicit mention of work permit and relocation assistance available",
-      "source": "ats:teamtailor",
-      "tags": [
-        "Physical Design"
-      ],
-      "title": "CGI Artist",
-      "url": "https://above.teamtailor.com/jobs/8898764-cgi-artist"
-    },
-    {
-      "company": "Flex",
-      "id": "efab7ac11a9d8fa0",
-      "location": "Remote - Global",
-      "posted_at": "2026-12-16T11:30:51-05:00",
-      "regions": [
-        "remote_us"
-      ],
-      "remote": true,
-      "signal": "Relocation assistance",
-      "source": "ats:greenhouse",
-      "tags": [],
-      "title": "Software Engineer II, Risk Engineering",
-      "url": "https://job-boards.greenhouse.io/flex/jobs/4765102005"
-    },
-    {
-      "company": "N26",
-      "id": "20be4d66bd34b6ad",
-      "location": "Madrid",
-      "posted_at": "2026-12-16T09:29:38-05:00",
-      "regions": [
-        "europe"
-      ],
-      "remote": false,
-      "signal": "Relocation package",
-      "source": "ats:greenhouse",
-      "tags": [],
-      "title": "ICT GRC – Risk & Compliance Manager",
-      "url": "https://n26.com/en-eu/careers/positions/8494459?gh_jid=8494459"
-    },
-    {
       "company": "Anthropic",
       "id": "a8420aeea6bb65ce",
       "location": "Remote-Friendly (Travel Required), United States",
@@ -4118,23 +4011,6 @@
       "tags": [],
       "title": "Manager, Applied AI Architects Startups EMEA (New Business)",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5513387008"
-    },
-    {
-      "company": "Above and Beyond Therapy",
-      "id": "69e3a1f0613f5bd5",
-      "location": "",
-      "posted_at": "2026-12-16T16:28:24+01:00",
-      "regions": [
-        "europe"
-      ],
-      "remote": false,
-      "signal": "LLM: Work permit and relocation assistance explicitly offered",
-      "source": "ats:teamtailor",
-      "tags": [
-        "Engineering"
-      ],
-      "title": "Technical Project Manager",
-      "url": "https://above.teamtailor.com/jobs/8898242-technical-project-manager"
     },
     {
       "company": "Kodiak AI, Inc.",
@@ -4670,6 +4546,23 @@
       "tags": [],
       "title": "Client Account Manager, Mid-Market France",
       "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510439"
+    },
+    {
+      "company": "CoVar",
+      "id": "19684276db2f87c6",
+      "location": "USA",
+      "posted_at": "2026-12-26T03:20:33+00:00",
+      "regions": [
+        "remote_us"
+      ],
+      "remote": true,
+      "signal": "Relocation assistance",
+      "source": "jobicy",
+      "tags": [
+        "Business Development"
+      ],
+      "title": "General Manager, AI Test & Evaluation Products",
+      "url": "https://jobicy.com/jobs/171716-general-manager-ai-test-evaluation-products"
     }
   ],
   "last_posted_at": "2026-12-25T16:56:56.519107+00:00",
