@@ -1,6 +1,28 @@
 {
   "history": [
     {
+      "company": "OpenAI",
+      "id": "f570473598a7b51a",
+      "location": "Dublin, Ireland",
+      "posted_at": "2026-12-17T15:52:46.335000+00:00",
+      "published_at": "2026-12-26T15:43:48.819603+00:00",
+      "receipts": {
+        "telegram": "208"
+      },
+      "regions": [
+        "europe"
+      ],
+      "remote": false,
+      "signal": "Relocation assistance",
+      "source": "ats:ashby",
+      "tags": [
+        "Go To Market",
+        "Sales"
+      ],
+      "title": "Enterprise Account Associate - EMEA (Arabic Speaking)",
+      "url": "https://jobs.ashbyhq.com/openai/2c97f0c7-203f-44da-a9ea-875e9a755a82"
+    },
+    {
       "company": "Anthropic",
       "id": "a8420aeea6bb65ce",
       "location": "Remote-Friendly (Travel Required), United States",
@@ -3969,24 +3991,6 @@
   ],
   "items": [
     {
-      "company": "OpenAI",
-      "id": "f570473598a7b51a",
-      "location": "Dublin, Ireland",
-      "posted_at": "2026-12-17T15:52:46.335000+00:00",
-      "regions": [
-        "europe"
-      ],
-      "remote": false,
-      "signal": "Relocation assistance",
-      "source": "ats:ashby",
-      "tags": [
-        "Go To Market",
-        "Sales"
-      ],
-      "title": "Enterprise Account Associate - EMEA (Arabic Speaking)",
-      "url": "https://jobs.ashbyhq.com/openai/2c97f0c7-203f-44da-a9ea-875e9a755a82"
-    },
-    {
       "company": "Anthropic",
       "id": "428670a4e5c99bfb",
       "location": "London, UK",
@@ -4569,7 +4573,7 @@
       "url": "https://jobicy.com/jobs/171716-general-manager-ai-test-evaluation-products"
     }
   ],
-  "last_posted_at": "2026-12-26T09:16:03.742087+00:00",
+  "last_posted_at": "2026-12-26T15:43:48.819603+00:00",
   "posted": {
     "2026-12-12": 1,
     "2026-12-13": 1,
@@ -4585,6 +4589,6 @@
     "2026-12-23": 2,
     "2026-12-24": 2,
     "2026-12-25": 2,
-    "2026-12-26": 1
+    "2026-12-26": 2
   }
 }
