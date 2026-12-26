@@ -1,6 +1,25 @@
 {
   "history": [
     {
+      "company": "Anthropic",
+      "id": "a8420aeea6bb65ce",
+      "location": "Remote-Friendly (Travel Required), United States",
+      "posted_at": "2026-12-17T19:04:03-05:00",
+      "published_at": "2026-12-26T09:16:03.742087+00:00",
+      "receipts": {
+        "telegram": "207"
+      },
+      "regions": [
+        "remote_us"
+      ],
+      "remote": true,
+      "signal": "Visa sponsorship",
+      "source": "ats:greenhouse",
+      "tags": [],
+      "title": "OT Security Engineer, Physical Security and Building Systems",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5513121008"
+    },
+    {
       "company": "Affirm",
       "id": "a54d4fb8f1c01fa1",
       "location": "Remote Spain",
@@ -3950,21 +3969,6 @@
   ],
   "items": [
     {
-      "company": "Anthropic",
-      "id": "a8420aeea6bb65ce",
-      "location": "Remote-Friendly (Travel Required), United States",
-      "posted_at": "2026-12-17T19:04:03-05:00",
-      "regions": [
-        "remote_us"
-      ],
-      "remote": true,
-      "signal": "Visa sponsorship",
-      "source": "ats:greenhouse",
-      "tags": [],
-      "title": "OT Security Engineer, Physical Security and Building Systems",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5513121008"
-    },
-    {
       "company": "OpenAI",
       "id": "f570473598a7b51a",
       "location": "Dublin, Ireland",
@@ -4565,9 +4569,8 @@
       "url": "https://jobicy.com/jobs/171716-general-manager-ai-test-evaluation-products"
     }
   ],
-  "last_posted_at": "2026-12-25T16:56:56.519107+00:00",
+  "last_posted_at": "2026-12-26T09:16:03.742087+00:00",
   "posted": {
-    "2026-12-11": 1,
     "2026-12-12": 1,
     "2026-12-13": 1,
     "2026-12-14": 1,
@@ -4581,6 +4584,7 @@
     "2026-12-22": 2,
     "2026-12-23": 2,
     "2026-12-24": 2,
-    "2026-12-25": 2
+    "2026-12-25": 2,
+    "2026-12-26": 1
   }
 }
