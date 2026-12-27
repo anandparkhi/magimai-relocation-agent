@@ -1,6 +1,27 @@
 {
   "history": [
     {
+      "company": "Kodiak AI, Inc.",
+      "id": "5481efb700e0b120",
+      "location": "USA",
+      "posted_at": "2026-12-19T02:50:26+00:00",
+      "published_at": "2026-12-27T09:39:59.012325+00:00",
+      "receipts": {
+        "telegram": "209"
+      },
+      "regions": [
+        "remote_us"
+      ],
+      "remote": true,
+      "signal": "Visa sponsorship",
+      "source": "jobicy",
+      "tags": [
+        "Business Development"
+      ],
+      "title": "Vice President of Commercialization",
+      "url": "https://jobicy.com/jobs/163158-vice-president-of-commercialization"
+    },
+    {
       "company": "OpenAI",
       "id": "f570473598a7b51a",
       "location": "Dublin, Ireland",
@@ -3991,23 +4012,6 @@
   ],
   "items": [
     {
-      "company": "Kodiak AI, Inc.",
-      "id": "5481efb700e0b120",
-      "location": "USA",
-      "posted_at": "2026-12-19T02:50:26+00:00",
-      "regions": [
-        "remote_us"
-      ],
-      "remote": true,
-      "signal": "Visa sponsorship",
-      "source": "jobicy",
-      "tags": [
-        "Business Development"
-      ],
-      "title": "Vice President of Commercialization",
-      "url": "https://jobicy.com/jobs/163158-vice-president-of-commercialization"
-    },
-    {
       "company": "OpenAI",
       "id": "7f37c4fa74a71f24",
       "location": "Singapore",
@@ -4575,9 +4579,8 @@
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5519911008"
     }
   ],
-  "last_posted_at": "2026-12-26T15:43:48.819603+00:00",
+  "last_posted_at": "2026-12-27T09:39:59.012325+00:00",
   "posted": {
-    "2026-12-12": 1,
     "2026-12-13": 1,
     "2026-12-14": 1,
     "2026-12-15": 1,
@@ -4591,6 +4594,7 @@
     "2026-12-23": 2,
     "2026-12-24": 2,
     "2026-12-25": 2,
-    "2026-12-26": 2
+    "2026-12-26": 2,
+    "2026-12-27": 1
   }
 }
