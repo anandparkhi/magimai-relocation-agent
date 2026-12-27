@@ -3991,36 +3991,6 @@
   ],
   "items": [
     {
-      "company": "Anthropic",
-      "id": "428670a4e5c99bfb",
-      "location": "London, UK",
-      "posted_at": "2026-12-17T09:26:30-05:00",
-      "regions": [
-        "europe"
-      ],
-      "remote": false,
-      "signal": "Visa sponsorship",
-      "source": "ats:greenhouse",
-      "tags": [],
-      "title": "Head of International Public Sector",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5513212008"
-    },
-    {
-      "company": "Anthropic",
-      "id": "e8f8659730d78f0a",
-      "location": "Dublin, IE",
-      "posted_at": "2026-12-17T07:45:29-05:00",
-      "regions": [
-        "europe"
-      ],
-      "remote": false,
-      "signal": "Visa sponsorship",
-      "source": "ats:greenhouse",
-      "tags": [],
-      "title": "Manager, Applied AI Architects Startups EMEA (New Business)",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5513387008"
-    },
-    {
       "company": "Kodiak AI, Inc.",
       "id": "5481efb700e0b120",
       "location": "USA",
@@ -4571,6 +4541,38 @@
       ],
       "title": "General Manager, AI Test & Evaluation Products",
       "url": "https://jobicy.com/jobs/171716-general-manager-ai-test-evaluation-products"
+    },
+    {
+      "company": "Long View Systems",
+      "id": "36961977e010ef4c",
+      "location": "Canada",
+      "posted_at": "2026-12-27T01:31:00+00:00",
+      "regions": [
+        "canada"
+      ],
+      "remote": true,
+      "signal": "LLM: Posting mentions relocation and travel opportunities",
+      "source": "jobicy",
+      "tags": [
+        "Technical Support"
+      ],
+      "title": "Technical Consultant, D365 Finance & Operations",
+      "url": "https://jobicy.com/jobs/172028-technical-consultant-d365-finance-operations"
+    },
+    {
+      "company": "Anthropic",
+      "id": "2d4497388b93b47c",
+      "location": "Dublin, IE",
+      "posted_at": "2026-12-26T13:06:03-05:00",
+      "regions": [
+        "europe"
+      ],
+      "remote": false,
+      "signal": "Visa sponsorship",
+      "source": "ats:greenhouse",
+      "tags": [],
+      "title": "Commercial Counsel, EMEA",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5519911008"
     }
   ],
   "last_posted_at": "2026-12-26T15:43:48.819603+00:00",
