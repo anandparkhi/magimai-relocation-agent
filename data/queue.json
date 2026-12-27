@@ -1,6 +1,28 @@
 {
   "history": [
     {
+      "company": "OpenAI",
+      "id": "7f37c4fa74a71f24",
+      "location": "Singapore",
+      "posted_at": "2026-12-18T21:59:19.950000+00:00",
+      "published_at": "2026-12-27T16:37:20.976542+00:00",
+      "receipts": {
+        "telegram": "210"
+      },
+      "regions": [
+        "singapore"
+      ],
+      "remote": true,
+      "signal": "Relocation assistance",
+      "source": "ats:ashby",
+      "tags": [
+        "User Operations",
+        "Support Delivery"
+      ],
+      "title": "AI Support Engineer, Ads - Singapore (Weekend Shift)",
+      "url": "https://jobs.ashbyhq.com/openai/0c3aa73b-88a5-4d1d-bdab-aea49e214b95"
+    },
+    {
       "company": "Kodiak AI, Inc.",
       "id": "5481efb700e0b120",
       "location": "USA",
@@ -4013,24 +4035,6 @@
   "items": [
     {
       "company": "OpenAI",
-      "id": "7f37c4fa74a71f24",
-      "location": "Singapore",
-      "posted_at": "2026-12-18T21:59:19.950000+00:00",
-      "regions": [
-        "singapore"
-      ],
-      "remote": true,
-      "signal": "Relocation assistance",
-      "source": "ats:ashby",
-      "tags": [
-        "User Operations",
-        "Support Delivery"
-      ],
-      "title": "AI Support Engineer, Ads - Singapore (Weekend Shift)",
-      "url": "https://jobs.ashbyhq.com/openai/0c3aa73b-88a5-4d1d-bdab-aea49e214b95"
-    },
-    {
-      "company": "OpenAI",
       "id": "cfd4e2f8e42726cc",
       "location": "Singapore",
       "posted_at": "2026-12-18T21:59:17.872000+00:00",
@@ -4579,7 +4583,7 @@
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5519911008"
     }
   ],
-  "last_posted_at": "2026-12-27T09:39:59.012325+00:00",
+  "last_posted_at": "2026-12-27T16:37:20.976542+00:00",
   "posted": {
     "2026-12-13": 1,
     "2026-12-14": 1,
@@ -4595,6 +4599,6 @@
     "2026-12-24": 2,
     "2026-12-25": 2,
     "2026-12-26": 2,
-    "2026-12-27": 1
+    "2026-12-27": 2
   }
 }
