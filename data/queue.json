@@ -2,6 +2,28 @@
   "history": [
     {
       "company": "OpenAI",
+      "id": "45d73bdb49ab8f33",
+      "location": "Singapore",
+      "posted_at": "2026-12-21T07:26:05.185000+00:00",
+      "published_at": "2026-12-28T10:38:49.229160+00:00",
+      "receipts": {
+        "telegram": "211"
+      },
+      "regions": [
+        "singapore"
+      ],
+      "remote": true,
+      "signal": "Relocation assistance",
+      "source": "ats:ashby",
+      "tags": [
+        "User Operations",
+        "Support Delivery"
+      ],
+      "title": "Support Delivery Lead",
+      "url": "https://jobs.ashbyhq.com/openai/efd1ae4b-baf8-4956-8e1b-3d4157371b98"
+    },
+    {
+      "company": "OpenAI",
       "id": "7f37c4fa74a71f24",
       "location": "Singapore",
       "posted_at": "2026-12-18T21:59:19.950000+00:00",
@@ -4034,24 +4056,6 @@
   ],
   "items": [
     {
-      "company": "OpenAI",
-      "id": "45d73bdb49ab8f33",
-      "location": "Singapore",
-      "posted_at": "2026-12-21T07:26:05.185000+00:00",
-      "regions": [
-        "singapore"
-      ],
-      "remote": true,
-      "signal": "Relocation assistance",
-      "source": "ats:ashby",
-      "tags": [
-        "User Operations",
-        "Support Delivery"
-      ],
-      "title": "Support Delivery Lead",
-      "url": "https://jobs.ashbyhq.com/openai/efd1ae4b-baf8-4956-8e1b-3d4157371b98"
-    },
-    {
       "company": "Pinterest",
       "id": "f3ce434550613076",
       "location": "Palo Alto, CA, US; Remote, US",
@@ -4582,9 +4586,8 @@
       "url": "https://jobicy.com/jobs/172362-senior-machine-learning-manager-borrowing-2"
     }
   ],
-  "last_posted_at": "2026-12-27T16:37:20.976542+00:00",
+  "last_posted_at": "2026-12-28T10:38:49.229160+00:00",
   "posted": {
-    "2026-12-13": 1,
     "2026-12-14": 1,
     "2026-12-15": 1,
     "2026-12-16": 1,
@@ -4598,6 +4601,7 @@
     "2026-12-24": 2,
     "2026-12-25": 2,
     "2026-12-26": 2,
-    "2026-12-27": 2
+    "2026-12-27": 2,
+    "2026-12-28": 1
   }
 }
