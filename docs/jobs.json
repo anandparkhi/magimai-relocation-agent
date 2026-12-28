@@ -1,109 +1,5 @@
 [
   {
-    "company": "Kodiak AI, Inc.",
-    "id": "5481efb700e0b120",
-    "location": "USA",
-    "posted_at": "2026-12-19T02:50:26+00:00",
-    "regions": [
-      "remote_us"
-    ],
-    "remote": true,
-    "signal": "Visa sponsorship",
-    "source": "jobicy",
-    "tags": [
-      "Business Development"
-    ],
-    "title": "Vice President of Commercialization",
-    "url": "https://jobicy.com/jobs/163158-vice-president-of-commercialization"
-  },
-  {
-    "company": "OpenAI",
-    "id": "7f37c4fa74a71f24",
-    "location": "Singapore",
-    "posted_at": "2026-12-18T21:59:19.950000+00:00",
-    "regions": [
-      "singapore"
-    ],
-    "remote": true,
-    "signal": "Relocation assistance",
-    "source": "ats:ashby",
-    "tags": [
-      "User Operations",
-      "Support Delivery"
-    ],
-    "title": "AI Support Engineer, Ads - Singapore (Weekend Shift)",
-    "url": "https://jobs.ashbyhq.com/openai/0c3aa73b-88a5-4d1d-bdab-aea49e214b95"
-  },
-  {
-    "company": "OpenAI",
-    "id": "cfd4e2f8e42726cc",
-    "location": "Singapore",
-    "posted_at": "2026-12-18T21:59:17.872000+00:00",
-    "regions": [
-      "singapore"
-    ],
-    "remote": true,
-    "signal": "Relocation assistance",
-    "source": "ats:ashby",
-    "tags": [
-      "User Operations",
-      "Support Delivery"
-    ],
-    "title": "AI Support Engineer, Ads - Singapore",
-    "url": "https://jobs.ashbyhq.com/openai/f3eb3180-aba2-42a6-bad7-3f3404fb7b3e"
-  },
-  {
-    "company": "Pinterest",
-    "id": "3d2d6ce2a06a2a89",
-    "location": "San Francisco, CA, US; Remote, US",
-    "posted_at": "2026-12-18T16:29:06-05:00",
-    "regions": [
-      "remote_us"
-    ],
-    "remote": true,
-    "signal": "Relocation assistance",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "IT Helpdesk Specialist II",
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8495523"
-  },
-  {
-    "company": "OpenAI",
-    "id": "a599d6bacfc6c778",
-    "location": "London, UK",
-    "posted_at": "2026-12-18T15:52:41.403000+00:00",
-    "regions": [
-      "europe"
-    ],
-    "remote": false,
-    "signal": "Relocation assistance",
-    "source": "ats:ashby",
-    "tags": [
-      "Go To Market",
-      "Technical Success"
-    ],
-    "title": "Applied AI Engineer, Plugins",
-    "url": "https://jobs.ashbyhq.com/openai/9bd42fb4-5017-410e-bb3f-7b1e4636cdfb"
-  },
-  {
-    "company": "OpenAI",
-    "id": "760fcd8209343fea",
-    "location": "Singapore",
-    "posted_at": "2026-12-18T09:35:33.240000+00:00",
-    "regions": [
-      "singapore"
-    ],
-    "remote": true,
-    "signal": "Relocation assistance",
-    "source": "ats:ashby",
-    "tags": [
-      "Go To Market",
-      "Technical Success"
-    ],
-    "title": "Value Engineer, APAC",
-    "url": "https://jobs.ashbyhq.com/openai/54d62cf0-405f-4436-9400-dccf783a8673"
-  },
-  {
     "company": "OpenAI",
     "id": "45d73bdb49ab8f33",
     "location": "Singapore",
@@ -552,36 +448,147 @@
     "url": "https://jobicy.com/jobs/171716-general-manager-ai-test-evaluation-products"
   },
   {
-    "title": "Technical Consultant, D365 Finance & Operations",
     "company": "Long View Systems",
-    "url": "https://jobicy.com/jobs/172028-technical-consultant-d365-finance-operations",
+    "id": "36961977e010ef4c",
     "location": "Canada",
     "posted_at": "2026-12-27T01:31:00+00:00",
-    "source": "jobicy",
-    "remote": true,
-    "tags": [
-      "Technical Support"
-    ],
     "regions": [
       "canada"
     ],
+    "remote": true,
     "signal": "LLM: Posting mentions relocation and travel opportunities",
-    "id": "36961977e010ef4c"
+    "source": "jobicy",
+    "tags": [
+      "Technical Support"
+    ],
+    "title": "Technical Consultant, D365 Finance & Operations",
+    "url": "https://jobicy.com/jobs/172028-technical-consultant-d365-finance-operations"
   },
   {
-    "title": "Commercial Counsel, EMEA",
     "company": "Anthropic",
-    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5519911008",
+    "id": "2d4497388b93b47c",
     "location": "Dublin, IE",
     "posted_at": "2026-12-26T13:06:03-05:00",
-    "source": "ats:greenhouse",
-    "remote": false,
-    "tags": [],
     "regions": [
       "europe"
     ],
+    "remote": false,
     "signal": "Visa sponsorship",
-    "id": "2d4497388b93b47c"
+    "source": "ats:greenhouse",
+    "tags": [],
+    "title": "Commercial Counsel, EMEA",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5519911008"
+  },
+  {
+    "title": "Sr. Application Security Engineer",
+    "company": "Prosper",
+    "url": "https://jobicy.com/jobs/172396-sr-application-security-engineer-3",
+    "location": "USA",
+    "posted_at": "2026-12-28T05:52:04+00:00",
+    "source": "jobicy",
+    "remote": true,
+    "tags": [
+      "Cybersecurity"
+    ],
+    "regions": [
+      "remote_us"
+    ],
+    "signal": "LLM: Green card sponsorship explicitly mentioned for non-US citizens",
+    "id": "87093a789a7e8133"
+  },
+  {
+    "title": "Director, Credit Risk Analytics",
+    "company": "Prosper",
+    "url": "https://jobicy.com/jobs/172392-director-credit-risk-analytics-2",
+    "location": "USA",
+    "posted_at": "2026-12-28T05:51:43+00:00",
+    "source": "jobicy",
+    "remote": true,
+    "tags": [
+      "Data Science & Analytics"
+    ],
+    "regions": [
+      "remote_us"
+    ],
+    "signal": "LLM: Green card sponsorship explicitly stated for non-US citizens",
+    "id": "13a7d262fa85b8c9"
+  },
+  {
+    "title": "Data Scientist, Credit Risk Analytics (Sr. level open)",
+    "company": "Prosper",
+    "url": "https://jobicy.com/jobs/172389-data-scientist-credit-risk-analytics-sr-level-open-2",
+    "location": "USA",
+    "posted_at": "2026-12-28T05:51:38+00:00",
+    "source": "jobicy",
+    "remote": true,
+    "tags": [
+      "Data Science & Analytics"
+    ],
+    "regions": [
+      "remote_us"
+    ],
+    "signal": "LLM: Green card sponsorship explicitly mentioned; remote role",
+    "id": "8c0f4a685b5dd7b6"
+  },
+  {
+    "title": "Senior Machine Learning Manager, Borrowing",
+    "company": "Monzo",
+    "url": "https://jobicy.com/jobs/172362-senior-machine-learning-manager-borrowing-2",
+    "location": "UK",
+    "posted_at": "2026-12-28T03:50:41+00:00",
+    "source": "jobicy",
+    "remote": true,
+    "tags": [
+      "Data Science & Analytics"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "signal": "Sponsor visa",
+    "id": "3d99ac9525be6372"
+  },
+  {
+    "company": "OpenAI",
+    "id": "7f37c4fa74a71f24",
+    "location": "Singapore",
+    "posted_at": "2026-12-18T21:59:19.950000+00:00",
+    "published_at": "2026-12-27T16:37:20.976542+00:00",
+    "receipts": {
+      "telegram": "210"
+    },
+    "regions": [
+      "singapore"
+    ],
+    "remote": true,
+    "signal": "Relocation assistance",
+    "source": "ats:ashby",
+    "tags": [
+      "User Operations",
+      "Support Delivery"
+    ],
+    "title": "AI Support Engineer, Ads - Singapore (Weekend Shift)",
+    "url": "https://jobs.ashbyhq.com/openai/0c3aa73b-88a5-4d1d-bdab-aea49e214b95"
+  },
+  {
+    "company": "Kodiak AI, Inc.",
+    "id": "5481efb700e0b120",
+    "location": "USA",
+    "posted_at": "2026-12-19T02:50:26+00:00",
+    "published_at": "2026-12-27T09:39:59.012325+00:00",
+    "receipts": {
+      "telegram": "209"
+    },
+    "regions": [
+      "remote_us"
+    ],
+    "remote": true,
+    "signal": "Visa sponsorship",
+    "source": "jobicy",
+    "tags": [
+      "Business Development"
+    ],
+    "title": "Vice President of Commercialization",
+    "url": "https://jobicy.com/jobs/163158-vice-president-of-commercialization"
   },
   {
     "company": "OpenAI",
@@ -1546,43 +1553,5 @@
     "tags": [],
     "title": "Lead Industry Manager",
     "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7678354"
-  },
-  {
-    "company": "Pinterest",
-    "id": "10eec93d653a420c",
-    "location": "Toronto, ON, CA",
-    "posted_at": "2026-11-16T15:46:51-05:00",
-    "published_at": "2026-11-25T20:52:10.630616+00:00",
-    "receipts": {
-      "telegram": "160"
-    },
-    "regions": [
-      "canada"
-    ],
-    "remote": false,
-    "signal": "Relocation assistance",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "Sr. Client Account Manager, Retail (12 month fixed-term)",
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8384879"
-  },
-  {
-    "company": "Pinterest",
-    "id": "78ce51a815b3e22b",
-    "location": "San Francisco, CA, US; Remote, US",
-    "posted_at": "2026-11-16T21:56:07-05:00",
-    "published_at": "2026-11-25T11:54:39.969168+00:00",
-    "receipts": {
-      "telegram": "159"
-    },
-    "regions": [
-      "remote_us"
-    ],
-    "remote": true,
-    "signal": "Relocation assistance",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "Technical Program Manager II",
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8369211"
   }
 ]

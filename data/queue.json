@@ -4035,75 +4035,6 @@
   "items": [
     {
       "company": "OpenAI",
-      "id": "cfd4e2f8e42726cc",
-      "location": "Singapore",
-      "posted_at": "2026-12-18T21:59:17.872000+00:00",
-      "regions": [
-        "singapore"
-      ],
-      "remote": true,
-      "signal": "Relocation assistance",
-      "source": "ats:ashby",
-      "tags": [
-        "User Operations",
-        "Support Delivery"
-      ],
-      "title": "AI Support Engineer, Ads - Singapore",
-      "url": "https://jobs.ashbyhq.com/openai/f3eb3180-aba2-42a6-bad7-3f3404fb7b3e"
-    },
-    {
-      "company": "Pinterest",
-      "id": "3d2d6ce2a06a2a89",
-      "location": "San Francisco, CA, US; Remote, US",
-      "posted_at": "2026-12-18T16:29:06-05:00",
-      "regions": [
-        "remote_us"
-      ],
-      "remote": true,
-      "signal": "Relocation assistance",
-      "source": "ats:greenhouse",
-      "tags": [],
-      "title": "IT Helpdesk Specialist II",
-      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8495523"
-    },
-    {
-      "company": "OpenAI",
-      "id": "a599d6bacfc6c778",
-      "location": "London, UK",
-      "posted_at": "2026-12-18T15:52:41.403000+00:00",
-      "regions": [
-        "europe"
-      ],
-      "remote": false,
-      "signal": "Relocation assistance",
-      "source": "ats:ashby",
-      "tags": [
-        "Go To Market",
-        "Technical Success"
-      ],
-      "title": "Applied AI Engineer, Plugins",
-      "url": "https://jobs.ashbyhq.com/openai/9bd42fb4-5017-410e-bb3f-7b1e4636cdfb"
-    },
-    {
-      "company": "OpenAI",
-      "id": "760fcd8209343fea",
-      "location": "Singapore",
-      "posted_at": "2026-12-18T09:35:33.240000+00:00",
-      "regions": [
-        "singapore"
-      ],
-      "remote": true,
-      "signal": "Relocation assistance",
-      "source": "ats:ashby",
-      "tags": [
-        "Go To Market",
-        "Technical Success"
-      ],
-      "title": "Value Engineer, APAC",
-      "url": "https://jobs.ashbyhq.com/openai/54d62cf0-405f-4436-9400-dccf783a8673"
-    },
-    {
-      "company": "OpenAI",
       "id": "45d73bdb49ab8f33",
       "location": "Singapore",
       "posted_at": "2026-12-21T07:26:05.185000+00:00",
@@ -4581,6 +4512,74 @@
       "tags": [],
       "title": "Commercial Counsel, EMEA",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5519911008"
+    },
+    {
+      "company": "Prosper",
+      "id": "87093a789a7e8133",
+      "location": "USA",
+      "posted_at": "2026-12-28T05:52:04+00:00",
+      "regions": [
+        "remote_us"
+      ],
+      "remote": true,
+      "signal": "LLM: Green card sponsorship explicitly mentioned for non-US citizens",
+      "source": "jobicy",
+      "tags": [
+        "Cybersecurity"
+      ],
+      "title": "Sr. Application Security Engineer",
+      "url": "https://jobicy.com/jobs/172396-sr-application-security-engineer-3"
+    },
+    {
+      "company": "Prosper",
+      "id": "13a7d262fa85b8c9",
+      "location": "USA",
+      "posted_at": "2026-12-28T05:51:43+00:00",
+      "regions": [
+        "remote_us"
+      ],
+      "remote": true,
+      "signal": "LLM: Green card sponsorship explicitly stated for non-US citizens",
+      "source": "jobicy",
+      "tags": [
+        "Data Science & Analytics"
+      ],
+      "title": "Director, Credit Risk Analytics",
+      "url": "https://jobicy.com/jobs/172392-director-credit-risk-analytics-2"
+    },
+    {
+      "company": "Prosper",
+      "id": "8c0f4a685b5dd7b6",
+      "location": "USA",
+      "posted_at": "2026-12-28T05:51:38+00:00",
+      "regions": [
+        "remote_us"
+      ],
+      "remote": true,
+      "signal": "LLM: Green card sponsorship explicitly mentioned; remote role",
+      "source": "jobicy",
+      "tags": [
+        "Data Science & Analytics"
+      ],
+      "title": "Data Scientist, Credit Risk Analytics (Sr. level open)",
+      "url": "https://jobicy.com/jobs/172389-data-scientist-credit-risk-analytics-sr-level-open-2"
+    },
+    {
+      "company": "Monzo",
+      "id": "3d99ac9525be6372",
+      "location": "UK",
+      "posted_at": "2026-12-28T03:50:41+00:00",
+      "regions": [
+        "europe"
+      ],
+      "remote": true,
+      "signal": "Sponsor visa",
+      "source": "jobicy",
+      "tags": [
+        "Data Science & Analytics"
+      ],
+      "title": "Senior Machine Learning Manager, Borrowing",
+      "url": "https://jobicy.com/jobs/172362-senior-machine-learning-manager-borrowing-2"
     }
   ],
   "last_posted_at": "2026-12-27T16:37:20.976542+00:00",
