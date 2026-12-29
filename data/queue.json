@@ -2,6 +2,25 @@
   "history": [
     {
       "company": "Anthropic",
+      "id": "21148ad8629708f1",
+      "location": "Dublin, IE",
+      "posted_at": "2026-12-21T17:52:36-05:00",
+      "published_at": "2026-12-29T18:06:01.384707+00:00",
+      "receipts": {
+        "telegram": "214"
+      },
+      "regions": [
+        "europe"
+      ],
+      "remote": false,
+      "signal": "Visa sponsorship",
+      "source": "ats:greenhouse",
+      "tags": [],
+      "title": "Privacy Governance Lead",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515838008"
+    },
+    {
+      "company": "Anthropic",
       "id": "161a39a424470862",
       "location": "Dublin, IE",
       "posted_at": "2026-12-21T20:13:12-05:00",
@@ -4094,21 +4113,6 @@
   ],
   "items": [
     {
-      "company": "Anthropic",
-      "id": "21148ad8629708f1",
-      "location": "Dublin, IE",
-      "posted_at": "2026-12-21T17:52:36-05:00",
-      "regions": [
-        "europe"
-      ],
-      "remote": false,
-      "signal": "Visa sponsorship",
-      "source": "ats:greenhouse",
-      "tags": [],
-      "title": "Privacy Governance Lead",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515838008"
-    },
-    {
       "company": "Pinterest",
       "id": "76bb43ffd7b4914e",
       "location": "New York, NY, US; Remote, NY, US",
@@ -4628,7 +4632,7 @@
       "url": "https://jobicy.com/jobs/172970-enterprise-core-sales-engineer-dach-2"
     }
   ],
-  "last_posted_at": "2026-12-29T10:15:54.362171+00:00",
+  "last_posted_at": "2026-12-29T18:06:01.384707+00:00",
   "posted": {
     "2026-12-15": 1,
     "2026-12-16": 1,
@@ -4644,6 +4648,6 @@
     "2026-12-26": 2,
     "2026-12-27": 2,
     "2026-12-28": 2,
-    "2026-12-29": 1
+    "2026-12-29": 2
   }
 }
