@@ -1,38 +1,5 @@
 [
   {
-    "company": "OpenAI",
-    "id": "45d73bdb49ab8f33",
-    "location": "Singapore",
-    "posted_at": "2026-12-21T07:26:05.185000+00:00",
-    "regions": [
-      "singapore"
-    ],
-    "remote": true,
-    "signal": "Relocation assistance",
-    "source": "ats:ashby",
-    "tags": [
-      "User Operations",
-      "Support Delivery"
-    ],
-    "title": "Support Delivery Lead",
-    "url": "https://jobs.ashbyhq.com/openai/efd1ae4b-baf8-4956-8e1b-3d4157371b98"
-  },
-  {
-    "company": "Pinterest",
-    "id": "f3ce434550613076",
-    "location": "Palo Alto, CA, US; Remote, US",
-    "posted_at": "2026-12-21T22:10:21-05:00",
-    "regions": [
-      "remote_us"
-    ],
-    "remote": true,
-    "signal": "Relocation assistance",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "Sr. Technical Program Manager",
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8474066"
-  },
-  {
     "company": "Anthropic",
     "id": "161a39a424470862",
     "location": "Dublin, IE",
@@ -480,72 +447,147 @@
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5519911008"
   },
   {
-    "title": "Sr. Application Security Engineer",
     "company": "Prosper",
-    "url": "https://jobicy.com/jobs/172396-sr-application-security-engineer-3",
+    "id": "87093a789a7e8133",
     "location": "USA",
     "posted_at": "2026-12-28T05:52:04+00:00",
-    "source": "jobicy",
+    "regions": [
+      "remote_us"
+    ],
     "remote": true,
+    "signal": "LLM: Green card sponsorship explicitly mentioned for non-US citizens",
+    "source": "jobicy",
     "tags": [
       "Cybersecurity"
     ],
-    "regions": [
-      "remote_us"
-    ],
-    "signal": "LLM: Green card sponsorship explicitly mentioned for non-US citizens",
-    "id": "87093a789a7e8133"
+    "title": "Sr. Application Security Engineer",
+    "url": "https://jobicy.com/jobs/172396-sr-application-security-engineer-3"
   },
   {
-    "title": "Director, Credit Risk Analytics",
     "company": "Prosper",
-    "url": "https://jobicy.com/jobs/172392-director-credit-risk-analytics-2",
+    "id": "13a7d262fa85b8c9",
     "location": "USA",
     "posted_at": "2026-12-28T05:51:43+00:00",
-    "source": "jobicy",
-    "remote": true,
-    "tags": [
-      "Data Science & Analytics"
-    ],
     "regions": [
       "remote_us"
     ],
+    "remote": true,
     "signal": "LLM: Green card sponsorship explicitly stated for non-US citizens",
-    "id": "13a7d262fa85b8c9"
+    "source": "jobicy",
+    "tags": [
+      "Data Science & Analytics"
+    ],
+    "title": "Director, Credit Risk Analytics",
+    "url": "https://jobicy.com/jobs/172392-director-credit-risk-analytics-2"
   },
   {
-    "title": "Data Scientist, Credit Risk Analytics (Sr. level open)",
     "company": "Prosper",
-    "url": "https://jobicy.com/jobs/172389-data-scientist-credit-risk-analytics-sr-level-open-2",
+    "id": "8c0f4a685b5dd7b6",
     "location": "USA",
     "posted_at": "2026-12-28T05:51:38+00:00",
-    "source": "jobicy",
-    "remote": true,
-    "tags": [
-      "Data Science & Analytics"
-    ],
     "regions": [
       "remote_us"
     ],
+    "remote": true,
     "signal": "LLM: Green card sponsorship explicitly mentioned; remote role",
-    "id": "8c0f4a685b5dd7b6"
+    "source": "jobicy",
+    "tags": [
+      "Data Science & Analytics"
+    ],
+    "title": "Data Scientist, Credit Risk Analytics (Sr. level open)",
+    "url": "https://jobicy.com/jobs/172389-data-scientist-credit-risk-analytics-sr-level-open-2"
   },
   {
-    "title": "Senior Machine Learning Manager, Borrowing",
     "company": "Monzo",
-    "url": "https://jobicy.com/jobs/172362-senior-machine-learning-manager-borrowing-2",
+    "id": "3d99ac9525be6372",
     "location": "UK",
     "posted_at": "2026-12-28T03:50:41+00:00",
+    "regions": [
+      "europe"
+    ],
+    "remote": true,
+    "signal": "Sponsor visa",
+    "source": "jobicy",
+    "tags": [
+      "Data Science & Analytics"
+    ],
+    "title": "Senior Machine Learning Manager, Borrowing",
+    "url": "https://jobicy.com/jobs/172362-senior-machine-learning-manager-borrowing-2"
+  },
+  {
+    "title": "Enterprise Core Sales Engineer - France",
+    "company": "Samsara",
+    "url": "https://jobicy.com/jobs/172973-enterprise-core-sales-engineer-france-2",
+    "location": "France",
+    "posted_at": "2026-12-29T03:20:23+00:00",
     "source": "jobicy",
     "remote": true,
     "tags": [
-      "Data Science & Analytics"
+      "Sales"
     ],
     "regions": [
       "europe"
     ],
-    "signal": "Sponsor visa",
-    "id": "3d99ac9525be6372"
+    "signal": "Relocation assistance",
+    "id": "71f6230376da4982"
+  },
+  {
+    "title": "Enterprise Core Sales Engineer - DACH",
+    "company": "Samsara",
+    "url": "https://jobicy.com/jobs/172970-enterprise-core-sales-engineer-dach-2",
+    "location": "Germany",
+    "posted_at": "2026-12-29T03:17:54+00:00",
+    "source": "jobicy",
+    "remote": true,
+    "tags": [
+      "Sales"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "signal": "Relocation assistance",
+    "id": "895af5ce934b389d"
+  },
+  {
+    "company": "Pinterest",
+    "id": "f3ce434550613076",
+    "location": "Palo Alto, CA, US; Remote, US",
+    "posted_at": "2026-12-21T22:10:21-05:00",
+    "published_at": "2026-12-28T21:07:06.537625+00:00",
+    "receipts": {
+      "telegram": "212"
+    },
+    "regions": [
+      "remote_us"
+    ],
+    "remote": true,
+    "signal": "Relocation assistance",
+    "source": "ats:greenhouse",
+    "tags": [],
+    "title": "Sr. Technical Program Manager",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8474066"
+  },
+  {
+    "company": "OpenAI",
+    "id": "45d73bdb49ab8f33",
+    "location": "Singapore",
+    "posted_at": "2026-12-21T07:26:05.185000+00:00",
+    "published_at": "2026-12-28T10:38:49.229160+00:00",
+    "receipts": {
+      "telegram": "211"
+    },
+    "regions": [
+      "singapore"
+    ],
+    "remote": true,
+    "signal": "Relocation assistance",
+    "source": "ats:ashby",
+    "tags": [
+      "User Operations",
+      "Support Delivery"
+    ],
+    "title": "Support Delivery Lead",
+    "url": "https://jobs.ashbyhq.com/openai/efd1ae4b-baf8-4956-8e1b-3d4157371b98"
   },
   {
     "company": "OpenAI",
@@ -1515,43 +1557,5 @@
     ],
     "title": "Senior Software Development Engineer in Test (SDET)",
     "url": "https://jobicy.com/jobs/155928-senior-software-development-engineer-in-test-sdet-2"
-  },
-  {
-    "company": "Samsara",
-    "id": "0ea7f677346d2cfb",
-    "location": "Remote - US",
-    "posted_at": "2026-11-17T19:35:53-05:00",
-    "published_at": "2026-11-26T20:43:23.708755+00:00",
-    "receipts": {
-      "telegram": "162"
-    },
-    "regions": [
-      "remote_us"
-    ],
-    "remote": true,
-    "signal": "Relocation assistance",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "Contract and Billing Specialist - USA",
-    "url": "https://www.samsara.com/company/careers/roles/8397935?gh_jid=8397935"
-  },
-  {
-    "company": "Pinterest",
-    "id": "fb73bb25df76ac86",
-    "location": "Dublin, Ireland",
-    "posted_at": "2026-11-18T04:27:47-05:00",
-    "published_at": "2026-11-26T11:42:56.535697+00:00",
-    "receipts": {
-      "telegram": "161"
-    },
-    "regions": [
-      "europe"
-    ],
-    "remote": false,
-    "signal": "Relocation assistance",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "Lead Industry Manager",
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7678354"
   }
 ]
