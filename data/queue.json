@@ -4188,21 +4188,6 @@
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5508620008"
     },
     {
-      "company": "Monzo",
-      "id": "ed8666821e96eacd",
-      "location": "London; Remote (UK)",
-      "posted_at": "2026-12-21T04:17:51-05:00",
-      "regions": [
-        "europe"
-      ],
-      "remote": true,
-      "signal": "Sponsor visa",
-      "source": "ats:greenhouse",
-      "tags": [],
-      "title": "Principal, Business Borrowing & Underwriting",
-      "url": "https://job-boards.greenhouse.io/monzo/jobs/8498913"
-    },
-    {
       "company": "OpenAI",
       "id": "d66052078781d45f",
       "location": "Singapore",
@@ -4630,6 +4615,23 @@
       ],
       "title": "Enterprise Core Sales Engineer - DACH",
       "url": "https://jobicy.com/jobs/172970-enterprise-core-sales-engineer-dach-2"
+    },
+    {
+      "company": "Monzo",
+      "id": "5e7e97114eebfd92",
+      "location": "UK",
+      "posted_at": "2026-12-30T04:23:12+00:00",
+      "regions": [
+        "europe"
+      ],
+      "remote": true,
+      "signal": "Sponsor visa",
+      "source": "jobicy",
+      "tags": [
+        "Software Engineering"
+      ],
+      "title": "Senior Backend Engineer",
+      "url": "https://jobicy.com/jobs/173348-senior-backend-engineer"
     }
   ],
   "last_posted_at": "2026-12-29T18:06:01.384707+00:00",
