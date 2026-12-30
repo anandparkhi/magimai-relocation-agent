@@ -1,6 +1,25 @@
 {
   "history": [
     {
+      "company": "Pinterest",
+      "id": "76bb43ffd7b4914e",
+      "location": "New York, NY, US; Remote, NY, US",
+      "posted_at": "2026-12-21T15:44:32-05:00",
+      "published_at": "2026-12-30T10:07:26.840314+00:00",
+      "receipts": {
+        "telegram": "215"
+      },
+      "regions": [
+        "remote_us"
+      ],
+      "remote": true,
+      "signal": "Relocation assistance",
+      "source": "ats:greenhouse",
+      "tags": [],
+      "title": "HRBP Sr. Lead",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8477738"
+    },
+    {
       "company": "Anthropic",
       "id": "21148ad8629708f1",
       "location": "Dublin, IE",
@@ -4114,21 +4133,6 @@
   "items": [
     {
       "company": "Pinterest",
-      "id": "76bb43ffd7b4914e",
-      "location": "New York, NY, US; Remote, NY, US",
-      "posted_at": "2026-12-21T15:44:32-05:00",
-      "regions": [
-        "remote_us"
-      ],
-      "remote": true,
-      "signal": "Relocation assistance",
-      "source": "ats:greenhouse",
-      "tags": [],
-      "title": "HRBP Sr. Lead",
-      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8477738"
-    },
-    {
-      "company": "Pinterest",
       "id": "0d83b00b50ff1483",
       "location": "San Francisco, CA, US; Remote, US",
       "posted_at": "2026-12-21T13:14:19-05:00",
@@ -4634,9 +4638,8 @@
       "url": "https://jobicy.com/jobs/173348-senior-backend-engineer"
     }
   ],
-  "last_posted_at": "2026-12-29T18:06:01.384707+00:00",
+  "last_posted_at": "2026-12-30T10:07:26.840314+00:00",
   "posted": {
-    "2026-12-15": 1,
     "2026-12-16": 1,
     "2026-12-17": 2,
     "2026-12-18": 2,
@@ -4650,6 +4653,7 @@
     "2026-12-26": 2,
     "2026-12-27": 2,
     "2026-12-28": 2,
-    "2026-12-29": 2
+    "2026-12-29": 2,
+    "2026-12-30": 1
   }
 }
