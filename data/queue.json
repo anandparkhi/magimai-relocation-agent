@@ -2,6 +2,25 @@
   "history": [
     {
       "company": "Pinterest",
+      "id": "0d83b00b50ff1483",
+      "location": "San Francisco, CA, US; Remote, US",
+      "posted_at": "2026-12-21T13:14:19-05:00",
+      "published_at": "2026-12-30T17:41:17.079306+00:00",
+      "receipts": {
+        "telegram": "216"
+      },
+      "regions": [
+        "remote_us"
+      ],
+      "remote": true,
+      "signal": "Relocation assistance",
+      "source": "ats:greenhouse",
+      "tags": [],
+      "title": "Sr. Systems Engineer, Procurement Team",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8470928"
+    },
+    {
+      "company": "Pinterest",
       "id": "76bb43ffd7b4914e",
       "location": "New York, NY, US; Remote, NY, US",
       "posted_at": "2026-12-21T15:44:32-05:00",
@@ -4132,21 +4151,6 @@
   ],
   "items": [
     {
-      "company": "Pinterest",
-      "id": "0d83b00b50ff1483",
-      "location": "San Francisco, CA, US; Remote, US",
-      "posted_at": "2026-12-21T13:14:19-05:00",
-      "regions": [
-        "remote_us"
-      ],
-      "remote": true,
-      "signal": "Relocation assistance",
-      "source": "ats:greenhouse",
-      "tags": [],
-      "title": "Sr. Systems Engineer, Procurement Team",
-      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8470928"
-    },
-    {
       "company": "N26",
       "id": "149f86906ab080a0",
       "location": "Berlin",
@@ -4638,7 +4642,7 @@
       "url": "https://jobicy.com/jobs/173348-senior-backend-engineer"
     }
   ],
-  "last_posted_at": "2026-12-30T10:07:26.840314+00:00",
+  "last_posted_at": "2026-12-30T17:41:17.079306+00:00",
   "posted": {
     "2026-12-16": 1,
     "2026-12-17": 2,
@@ -4654,6 +4658,6 @@
     "2026-12-27": 2,
     "2026-12-28": 2,
     "2026-12-29": 2,
-    "2026-12-30": 1
+    "2026-12-30": 2
   }
 }
