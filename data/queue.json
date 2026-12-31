@@ -1,6 +1,25 @@
 {
   "history": [
     {
+      "company": "Pinterest",
+      "id": "eb3e903edbc6dd51",
+      "location": "Los Angeles, CA, US; Remote, US",
+      "posted_at": "2026-12-22T19:34:30-05:00",
+      "published_at": "2026-12-31T17:43:58.329163+00:00",
+      "receipts": {
+        "telegram": "218"
+      },
+      "regions": [
+        "remote_us"
+      ],
+      "remote": true,
+      "signal": "Relocation assistance",
+      "source": "ats:greenhouse",
+      "tags": [],
+      "title": "Sr. Counsel, Securities & Governance",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8473816"
+    },
+    {
       "company": "OpenAI",
       "id": "d66052078781d45f",
       "location": "Singapore",
@@ -4174,21 +4193,6 @@
   "items": [
     {
       "company": "Pinterest",
-      "id": "eb3e903edbc6dd51",
-      "location": "Los Angeles, CA, US; Remote, US",
-      "posted_at": "2026-12-22T19:34:30-05:00",
-      "regions": [
-        "remote_us"
-      ],
-      "remote": true,
-      "signal": "Relocation assistance",
-      "source": "ats:greenhouse",
-      "tags": [],
-      "title": "Sr. Counsel, Securities & Governance",
-      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8473816"
-    },
-    {
-      "company": "Pinterest",
       "id": "6f5281da24c604c4",
       "location": "San Francisco, CA, US; Remote, US",
       "posted_at": "2026-12-22T19:15:42-05:00",
@@ -4601,7 +4605,7 @@
       "url": "https://jobicy.com/jobs/173348-senior-backend-engineer"
     }
   ],
-  "last_posted_at": "2026-12-31T09:59:09.831123+00:00",
+  "last_posted_at": "2026-12-31T17:43:58.329163+00:00",
   "posted": {
     "2026-12-17": 2,
     "2026-12-18": 2,
@@ -4617,6 +4621,6 @@
     "2026-12-28": 2,
     "2026-12-29": 2,
     "2026-12-30": 2,
-    "2026-12-31": 1
+    "2026-12-31": 2
   }
 }
