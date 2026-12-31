@@ -4151,51 +4151,6 @@
   ],
   "items": [
     {
-      "company": "N26",
-      "id": "149f86906ab080a0",
-      "location": "Berlin",
-      "posted_at": "2026-12-21T10:33:56-05:00",
-      "regions": [
-        "europe"
-      ],
-      "remote": false,
-      "signal": "Relocation package",
-      "source": "ats:greenhouse",
-      "tags": [],
-      "title": "Executive Assistant to the COO",
-      "url": "https://n26.com/en-eu/careers/positions/8497734?gh_jid=8497734"
-    },
-    {
-      "company": "Anthropic",
-      "id": "3ceef491c824ad7f",
-      "location": "Dublin, IE",
-      "posted_at": "2026-12-21T05:42:53-05:00",
-      "regions": [
-        "europe"
-      ],
-      "remote": false,
-      "signal": "Visa sponsorship",
-      "source": "ats:greenhouse",
-      "tags": [],
-      "title": "International Revenue Accounting",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5511175008"
-    },
-    {
-      "company": "Anthropic",
-      "id": "f3c5e79152f62e62",
-      "location": "Dublin, IE",
-      "posted_at": "2026-12-21T05:39:01-05:00",
-      "regions": [
-        "europe"
-      ],
-      "remote": false,
-      "signal": "Visa sponsorship",
-      "source": "ats:greenhouse",
-      "tags": [],
-      "title": "Finance Systems, Senior Business Systems Analyst, Accounting (International)",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5508620008"
-    },
-    {
       "company": "OpenAI",
       "id": "d66052078781d45f",
       "location": "Singapore",

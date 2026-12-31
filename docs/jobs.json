@@ -1,80 +1,5 @@
 [
   {
-    "company": "Pinterest",
-    "id": "76bb43ffd7b4914e",
-    "location": "New York, NY, US; Remote, NY, US",
-    "posted_at": "2026-12-21T15:44:32-05:00",
-    "regions": [
-      "remote_us"
-    ],
-    "remote": true,
-    "signal": "Relocation assistance",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "HRBP Sr. Lead",
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8477738"
-  },
-  {
-    "company": "Pinterest",
-    "id": "0d83b00b50ff1483",
-    "location": "San Francisco, CA, US; Remote, US",
-    "posted_at": "2026-12-21T13:14:19-05:00",
-    "regions": [
-      "remote_us"
-    ],
-    "remote": true,
-    "signal": "Relocation assistance",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "Sr. Systems Engineer, Procurement Team",
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8470928"
-  },
-  {
-    "company": "N26",
-    "id": "149f86906ab080a0",
-    "location": "Berlin",
-    "posted_at": "2026-12-21T10:33:56-05:00",
-    "regions": [
-      "europe"
-    ],
-    "remote": false,
-    "signal": "Relocation package",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "Executive Assistant to the COO",
-    "url": "https://n26.com/en-eu/careers/positions/8497734?gh_jid=8497734"
-  },
-  {
-    "company": "Anthropic",
-    "id": "3ceef491c824ad7f",
-    "location": "Dublin, IE",
-    "posted_at": "2026-12-21T05:42:53-05:00",
-    "regions": [
-      "europe"
-    ],
-    "remote": false,
-    "signal": "Visa sponsorship",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "International Revenue Accounting",
-    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5511175008"
-  },
-  {
-    "company": "Anthropic",
-    "id": "f3c5e79152f62e62",
-    "location": "Dublin, IE",
-    "posted_at": "2026-12-21T05:39:01-05:00",
-    "regions": [
-      "europe"
-    ],
-    "remote": false,
-    "signal": "Visa sponsorship",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "Finance Systems, Senior Business Systems Analyst, Accounting (International)",
-    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5508620008"
-  },
-  {
     "company": "OpenAI",
     "id": "d66052078781d45f",
     "location": "Singapore",
@@ -504,21 +429,59 @@
     "url": "https://jobicy.com/jobs/172970-enterprise-core-sales-engineer-dach-2"
   },
   {
-    "title": "Senior Backend Engineer",
     "company": "Monzo",
-    "url": "https://jobicy.com/jobs/173348-senior-backend-engineer",
+    "id": "5e7e97114eebfd92",
     "location": "UK",
     "posted_at": "2026-12-30T04:23:12+00:00",
-    "source": "jobicy",
-    "remote": true,
-    "tags": [
-      "Software Engineering"
-    ],
     "regions": [
       "europe"
     ],
+    "remote": true,
     "signal": "Sponsor visa",
-    "id": "5e7e97114eebfd92"
+    "source": "jobicy",
+    "tags": [
+      "Software Engineering"
+    ],
+    "title": "Senior Backend Engineer",
+    "url": "https://jobicy.com/jobs/173348-senior-backend-engineer"
+  },
+  {
+    "company": "Pinterest",
+    "id": "0d83b00b50ff1483",
+    "location": "San Francisco, CA, US; Remote, US",
+    "posted_at": "2026-12-21T13:14:19-05:00",
+    "published_at": "2026-12-30T17:41:17.079306+00:00",
+    "receipts": {
+      "telegram": "216"
+    },
+    "regions": [
+      "remote_us"
+    ],
+    "remote": true,
+    "signal": "Relocation assistance",
+    "source": "ats:greenhouse",
+    "tags": [],
+    "title": "Sr. Systems Engineer, Procurement Team",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8470928"
+  },
+  {
+    "company": "Pinterest",
+    "id": "76bb43ffd7b4914e",
+    "location": "New York, NY, US; Remote, NY, US",
+    "posted_at": "2026-12-21T15:44:32-05:00",
+    "published_at": "2026-12-30T10:07:26.840314+00:00",
+    "receipts": {
+      "telegram": "215"
+    },
+    "regions": [
+      "remote_us"
+    ],
+    "remote": true,
+    "signal": "Relocation assistance",
+    "source": "ats:greenhouse",
+    "tags": [],
+    "title": "HRBP Sr. Lead",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8477738"
   },
   {
     "company": "Anthropic",
@@ -1489,43 +1452,5 @@
     ],
     "title": "Lead Data Scientist",
     "url": "https://jobicy.com/jobs/156125-lead-data-scientist-3"
-  },
-  {
-    "company": "Catawiki",
-    "id": "1b37427b3ce8eaa3",
-    "location": "Amsterdam, Netherlands",
-    "posted_at": "2026-11-20T01:07:45-05:00",
-    "published_at": "2026-11-28T18:58:11.966685+00:00",
-    "receipts": {
-      "telegram": "166"
-    },
-    "regions": [
-      "europe"
-    ],
-    "remote": false,
-    "signal": "Visa sponsorship",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "Platform Engineer",
-    "url": "https://job-boards.greenhouse.io/catawiki/jobs/8405079"
-  },
-  {
-    "company": "Catawiki",
-    "id": "69b533e0025f2a06",
-    "location": "Lisbon, Portugal",
-    "posted_at": "2026-11-20T01:14:37-05:00",
-    "published_at": "2026-11-28T11:09:51.658886+00:00",
-    "receipts": {
-      "telegram": "165"
-    },
-    "regions": [
-      "europe"
-    ],
-    "remote": false,
-    "signal": "Visa sponsorship",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "Platform Engineer",
-    "url": "https://job-boards.greenhouse.io/catawiki/jobs/8405087"
   }
 ]
