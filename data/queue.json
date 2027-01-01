@@ -1,6 +1,25 @@
 {
   "history": [
     {
+      "company": "Pinterest",
+      "id": "7eecc74608636999",
+      "location": "Toronto, ON, CA",
+      "posted_at": "2026-12-23T11:24:03-05:00",
+      "published_at": "2027-01-01T18:28:07.908466+00:00",
+      "receipts": {
+        "telegram": "220"
+      },
+      "regions": [
+        "canada"
+      ],
+      "remote": false,
+      "signal": "Relocation assistance",
+      "source": "ats:greenhouse",
+      "tags": [],
+      "title": "Client Account Manager II",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510429"
+    },
+    {
       "company": "Anteris Technologies",
       "id": "714af57dc38aec75",
       "location": "USA",
@@ -4214,21 +4233,6 @@
   "items": [
     {
       "company": "Pinterest",
-      "id": "7eecc74608636999",
-      "location": "Toronto, ON, CA",
-      "posted_at": "2026-12-23T11:24:03-05:00",
-      "regions": [
-        "canada"
-      ],
-      "remote": false,
-      "signal": "Relocation assistance",
-      "source": "ats:greenhouse",
-      "tags": [],
-      "title": "Client Account Manager II",
-      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510429"
-    },
-    {
-      "company": "Pinterest",
       "id": "adccff3c5db128bf",
       "location": "Toronto, ON, CA",
       "posted_at": "2026-12-23T11:14:46-05:00",
@@ -4591,7 +4595,7 @@
       "url": "https://n26.com/en-eu/careers/positions/8500585?gh_jid=8500585"
     }
   ],
-  "last_posted_at": "2027-01-01T10:29:31.745532+00:00",
+  "last_posted_at": "2027-01-01T18:28:07.908466+00:00",
   "posted": {
     "2026-12-18": 2,
     "2026-12-19": 2,
@@ -4607,6 +4611,6 @@
     "2026-12-29": 2,
     "2026-12-30": 2,
     "2026-12-31": 2,
-    "2027-01-01": 1
+    "2027-01-01": 2
   }
 }
