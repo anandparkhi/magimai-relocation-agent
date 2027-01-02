@@ -2,6 +2,25 @@
   "history": [
     {
       "company": "Pinterest",
+      "id": "64ee4f707bf5c8fc",
+      "location": "Dublin, IE",
+      "posted_at": "2026-12-24T16:28:29-05:00",
+      "published_at": "2027-01-02T09:45:59.425664+00:00",
+      "receipts": {
+        "telegram": "221"
+      },
+      "regions": [
+        "europe"
+      ],
+      "remote": false,
+      "signal": "Relocation assistance",
+      "source": "ats:greenhouse",
+      "tags": [],
+      "title": "Client Account Manager, Mid-Market, Germany",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510441"
+    },
+    {
+      "company": "Pinterest",
       "id": "7eecc74608636999",
       "location": "Toronto, ON, CA",
       "posted_at": "2026-12-23T11:24:03-05:00",
@@ -4233,21 +4252,6 @@
   "items": [
     {
       "company": "Pinterest",
-      "id": "64ee4f707bf5c8fc",
-      "location": "Dublin, IE",
-      "posted_at": "2026-12-24T16:28:29-05:00",
-      "regions": [
-        "europe"
-      ],
-      "remote": false,
-      "signal": "Relocation assistance",
-      "source": "ats:greenhouse",
-      "tags": [],
-      "title": "Client Account Manager, Mid-Market, Germany",
-      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510441"
-    },
-    {
-      "company": "Pinterest",
       "id": "993d0c6556ff2c9b",
       "location": "Dublin, IE",
       "posted_at": "2026-12-24T16:27:01-05:00",
@@ -4565,9 +4569,8 @@
       "url": "https://n26.com/en-eu/careers/positions/8500440?gh_jid=8500440"
     }
   ],
-  "last_posted_at": "2027-01-01T18:28:07.908466+00:00",
+  "last_posted_at": "2027-01-02T09:45:59.425664+00:00",
   "posted": {
-    "2026-12-18": 2,
     "2026-12-19": 2,
     "2026-12-20": 2,
     "2026-12-21": 2,
@@ -4581,6 +4584,7 @@
     "2026-12-29": 2,
     "2026-12-30": 2,
     "2026-12-31": 2,
-    "2027-01-01": 2
+    "2027-01-01": 2,
+    "2027-01-02": 1
   }
 }
