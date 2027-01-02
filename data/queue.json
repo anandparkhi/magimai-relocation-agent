@@ -4233,66 +4233,6 @@
   "items": [
     {
       "company": "Pinterest",
-      "id": "adccff3c5db128bf",
-      "location": "Toronto, ON, CA",
-      "posted_at": "2026-12-23T11:14:46-05:00",
-      "regions": [
-        "canada"
-      ],
-      "remote": false,
-      "signal": "Relocation assistance",
-      "source": "ats:greenhouse",
-      "tags": [],
-      "title": "Sr. Client Partner, Mid-Market",
-      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510403"
-    },
-    {
-      "company": "Pinterest",
-      "id": "9be04c2cd4bd9f13",
-      "location": "Toronto, ON, CA",
-      "posted_at": "2026-12-23T11:08:42-05:00",
-      "regions": [
-        "canada"
-      ],
-      "remote": false,
-      "signal": "Relocation assistance",
-      "source": "ats:greenhouse",
-      "tags": [],
-      "title": "Industry Manager II, Mid-Market",
-      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510427"
-    },
-    {
-      "company": "Pinterest",
-      "id": "f82a27666693ae7d",
-      "location": "Toronto, ON, CA",
-      "posted_at": "2026-12-23T10:59:49-05:00",
-      "regions": [
-        "canada"
-      ],
-      "remote": false,
-      "signal": "Relocation assistance",
-      "source": "ats:greenhouse",
-      "tags": [],
-      "title": "Client Partner II",
-      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510415"
-    },
-    {
-      "company": "Pinterest",
-      "id": "1a4a74bf95624b72",
-      "location": "Toronto, ON, CA",
-      "posted_at": "2026-12-23T09:36:59-05:00",
-      "regions": [
-        "canada"
-      ],
-      "remote": false,
-      "signal": "Relocation assistance",
-      "source": "ats:greenhouse",
-      "tags": [],
-      "title": "Senior Manager, Engineering, Business Integrity",
-      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8403647"
-    },
-    {
-      "company": "Pinterest",
       "id": "64ee4f707bf5c8fc",
       "location": "Dublin, IE",
       "posted_at": "2026-12-24T16:28:29-05:00",
@@ -4593,6 +4533,36 @@
       "tags": [],
       "title": "Vendor Management Specialist",
       "url": "https://n26.com/en-eu/careers/positions/8500585?gh_jid=8500585"
+    },
+    {
+      "company": "N26",
+      "id": "4477922a9d857837",
+      "location": "Barcelona",
+      "posted_at": "2027-01-01T16:16:00-05:00",
+      "regions": [
+        "europe"
+      ],
+      "remote": false,
+      "signal": "Relocation package",
+      "source": "ats:greenhouse",
+      "tags": [],
+      "title": "Senior Product Manager - Screening & Alerts Platform",
+      "url": "https://n26.com/en-eu/careers/positions/8523740?gh_jid=8523740"
+    },
+    {
+      "company": "N26",
+      "id": "283385abdcbb7b93",
+      "location": "Berlin",
+      "posted_at": "2027-01-01T16:15:57-05:00",
+      "regions": [
+        "europe"
+      ],
+      "remote": false,
+      "signal": "Relocation package",
+      "source": "ats:greenhouse",
+      "tags": [],
+      "title": "Senior Product Manager - Screening & Alerts Platform",
+      "url": "https://n26.com/en-eu/careers/positions/8500440?gh_jid=8500440"
     }
   ],
   "last_posted_at": "2027-01-01T18:28:07.908466+00:00",

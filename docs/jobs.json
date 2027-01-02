@@ -1,97 +1,5 @@
 [
   {
-    "company": "Anteris Technologies",
-    "id": "714af57dc38aec75",
-    "location": "USA",
-    "posted_at": "2026-12-24T02:56:53+00:00",
-    "regions": [
-      "remote_us"
-    ],
-    "remote": true,
-    "signal": "Visa sponsorship",
-    "source": "jobicy",
-    "tags": [
-      "Healthcare & Medical"
-    ],
-    "title": "Senior Clinical Research Associate - Medical Devices",
-    "url": "https://jobicy.com/jobs/171027-senior-clinical-research-associate-medical-devices"
-  },
-  {
-    "company": "Pinterest",
-    "id": "7eecc74608636999",
-    "location": "Toronto, ON, CA",
-    "posted_at": "2026-12-23T11:24:03-05:00",
-    "regions": [
-      "canada"
-    ],
-    "remote": false,
-    "signal": "Relocation assistance",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "Client Account Manager II",
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510429"
-  },
-  {
-    "company": "Pinterest",
-    "id": "adccff3c5db128bf",
-    "location": "Toronto, ON, CA",
-    "posted_at": "2026-12-23T11:14:46-05:00",
-    "regions": [
-      "canada"
-    ],
-    "remote": false,
-    "signal": "Relocation assistance",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "Sr. Client Partner, Mid-Market",
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510403"
-  },
-  {
-    "company": "Pinterest",
-    "id": "9be04c2cd4bd9f13",
-    "location": "Toronto, ON, CA",
-    "posted_at": "2026-12-23T11:08:42-05:00",
-    "regions": [
-      "canada"
-    ],
-    "remote": false,
-    "signal": "Relocation assistance",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "Industry Manager II, Mid-Market",
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510427"
-  },
-  {
-    "company": "Pinterest",
-    "id": "f82a27666693ae7d",
-    "location": "Toronto, ON, CA",
-    "posted_at": "2026-12-23T10:59:49-05:00",
-    "regions": [
-      "canada"
-    ],
-    "remote": false,
-    "signal": "Relocation assistance",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "Client Partner II",
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510415"
-  },
-  {
-    "company": "Pinterest",
-    "id": "1a4a74bf95624b72",
-    "location": "Toronto, ON, CA",
-    "posted_at": "2026-12-23T09:36:59-05:00",
-    "regions": [
-      "canada"
-    ],
-    "remote": false,
-    "signal": "Relocation assistance",
-    "source": "ats:greenhouse",
-    "tags": [],
-    "title": "Senior Manager, Engineering, Business Integrity",
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8403647"
-  },
-  {
     "company": "Pinterest",
     "id": "64ee4f707bf5c8fc",
     "location": "Dublin, IE",
@@ -380,11 +288,26 @@
     "url": "https://jobicy.com/jobs/173348-senior-backend-engineer"
   },
   {
-    "title": "Vendor Management Specialist",
     "company": "N26",
-    "url": "https://n26.com/en-eu/careers/positions/8500585?gh_jid=8500585",
+    "id": "4ff07b44e0540173",
     "location": "Madrid",
     "posted_at": "2026-12-31T05:49:15-05:00",
+    "regions": [
+      "europe"
+    ],
+    "remote": false,
+    "signal": "Relocation package",
+    "source": "ats:greenhouse",
+    "tags": [],
+    "title": "Vendor Management Specialist",
+    "url": "https://n26.com/en-eu/careers/positions/8500585?gh_jid=8500585"
+  },
+  {
+    "title": "Senior Product Manager - Screening & Alerts Platform",
+    "company": "N26",
+    "url": "https://n26.com/en-eu/careers/positions/8523740?gh_jid=8523740",
+    "location": "Barcelona",
+    "posted_at": "2027-01-01T16:16:00-05:00",
     "source": "ats:greenhouse",
     "remote": false,
     "tags": [],
@@ -392,7 +315,62 @@
       "europe"
     ],
     "signal": "Relocation package",
-    "id": "4ff07b44e0540173"
+    "id": "4477922a9d857837"
+  },
+  {
+    "title": "Senior Product Manager - Screening & Alerts Platform",
+    "company": "N26",
+    "url": "https://n26.com/en-eu/careers/positions/8500440?gh_jid=8500440",
+    "location": "Berlin",
+    "posted_at": "2027-01-01T16:15:57-05:00",
+    "source": "ats:greenhouse",
+    "remote": false,
+    "tags": [],
+    "regions": [
+      "europe"
+    ],
+    "signal": "Relocation package",
+    "id": "283385abdcbb7b93"
+  },
+  {
+    "company": "Pinterest",
+    "id": "7eecc74608636999",
+    "location": "Toronto, ON, CA",
+    "posted_at": "2026-12-23T11:24:03-05:00",
+    "published_at": "2027-01-01T18:28:07.908466+00:00",
+    "receipts": {
+      "telegram": "220"
+    },
+    "regions": [
+      "canada"
+    ],
+    "remote": false,
+    "signal": "Relocation assistance",
+    "source": "ats:greenhouse",
+    "tags": [],
+    "title": "Client Account Manager II",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510429"
+  },
+  {
+    "company": "Anteris Technologies",
+    "id": "714af57dc38aec75",
+    "location": "USA",
+    "posted_at": "2026-12-24T02:56:53+00:00",
+    "published_at": "2027-01-01T10:29:31.745532+00:00",
+    "receipts": {
+      "telegram": "219"
+    },
+    "regions": [
+      "remote_us"
+    ],
+    "remote": true,
+    "signal": "Visa sponsorship",
+    "source": "jobicy",
+    "tags": [
+      "Healthcare & Medical"
+    ],
+    "title": "Senior Clinical Research Associate - Medical Devices",
+    "url": "https://jobicy.com/jobs/171027-senior-clinical-research-associate-medical-devices"
   },
   {
     "company": "Pinterest",
@@ -1358,47 +1336,5 @@
     ],
     "title": "Senior Software Engineer",
     "url": "https://jobicy.com/jobs/164038-senior-software-engineer-30"
-  },
-  {
-    "company": "YipitData",
-    "id": "8e379e3836a7037a",
-    "location": "USA",
-    "posted_at": "2026-11-23T03:40:36+00:00",
-    "published_at": "2026-12-01T20:10:25.170497+00:00",
-    "receipts": {
-      "telegram": "170"
-    },
-    "regions": [
-      "remote_us"
-    ],
-    "remote": true,
-    "signal": "Visa sponsorship",
-    "source": "jobicy",
-    "tags": [
-      "Data Science & Analytics"
-    ],
-    "title": "Insights Associate - Retail",
-    "url": "https://jobicy.com/jobs/156625-insights-associate-retail"
-  },
-  {
-    "company": "Pear VC",
-    "id": "ef41aab3dab6f613",
-    "location": "USA",
-    "posted_at": "2026-11-22T04:27:10+00:00",
-    "published_at": "2026-11-30T12:40:59.991417+00:00",
-    "receipts": {
-      "telegram": "169"
-    },
-    "regions": [
-      "remote_us"
-    ],
-    "remote": true,
-    "signal": "LLM: Relocation compensation offered; remote US role",
-    "source": "jobicy",
-    "tags": [
-      "Software Engineering"
-    ],
-    "title": "Founding Software Engineer - Vimes",
-    "url": "https://jobicy.com/jobs/163768-founding-software-engineer-vimes"
   }
 ]
