@@ -2,6 +2,25 @@
   "history": [
     {
       "company": "Pinterest",
+      "id": "993d0c6556ff2c9b",
+      "location": "Dublin, IE",
+      "posted_at": "2026-12-24T16:27:01-05:00",
+      "published_at": "2027-01-02T16:42:39.648535+00:00",
+      "receipts": {
+        "telegram": "222"
+      },
+      "regions": [
+        "europe"
+      ],
+      "remote": false,
+      "signal": "Relocation assistance",
+      "source": "ats:greenhouse",
+      "tags": [],
+      "title": "Client Partner, Mid-Marker, Germany",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510445"
+    },
+    {
+      "company": "Pinterest",
       "id": "64ee4f707bf5c8fc",
       "location": "Dublin, IE",
       "posted_at": "2026-12-24T16:28:29-05:00",
@@ -4252,21 +4271,6 @@
   "items": [
     {
       "company": "Pinterest",
-      "id": "993d0c6556ff2c9b",
-      "location": "Dublin, IE",
-      "posted_at": "2026-12-24T16:27:01-05:00",
-      "regions": [
-        "europe"
-      ],
-      "remote": false,
-      "signal": "Relocation assistance",
-      "source": "ats:greenhouse",
-      "tags": [],
-      "title": "Client Partner, Mid-Marker, Germany",
-      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510445"
-    },
-    {
-      "company": "Pinterest",
       "id": "d070ab1f7549efd6",
       "location": "Dublin, IE",
       "posted_at": "2026-12-24T16:25:52-05:00",
@@ -4569,7 +4573,7 @@
       "url": "https://n26.com/en-eu/careers/positions/8500440?gh_jid=8500440"
     }
   ],
-  "last_posted_at": "2027-01-02T09:45:59.425664+00:00",
+  "last_posted_at": "2027-01-02T16:42:39.648535+00:00",
   "posted": {
     "2026-12-19": 2,
     "2026-12-20": 2,
@@ -4585,6 +4589,6 @@
     "2026-12-30": 2,
     "2026-12-31": 2,
     "2027-01-01": 2,
-    "2027-01-02": 1
+    "2027-01-02": 2
   }
 }
